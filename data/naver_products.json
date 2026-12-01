@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-02T00:22:43+09:00",
+  "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
+  "items": [
+    {
+      "id": "coupang-46135b8799",
+      "shop": "coupang",
+      "product_id": null,
+      "name": "곰곰 신선한 저지방우유, 900ml, 2개ㅣ",
+      "url": "https://link.coupang.com/a/i8csabkhgW",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    }
+  ],
+  "removed": []
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:10:00+09:00",
+  "updatedAt": "2026-12-02T00:22:44+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -39,31 +39,27 @@
     ]
   },
   "stats": {
-    "collectedTotal": 63,
-    "linkedCount": 63,
+    "collectedTotal": 0,
+    "linkedCount": 0,
     "unlinkedCount": 0,
-    "autoLinkedCount": 57,
-    "manualInListCount": 6,
+    "autoLinkedCount": 0,
+    "manualInListCount": 0,
     "manualOnlyCount": 6,
     "tossTotal": 69,
-    "affiliateTotal": 109,
+    "naverTotal": 20,
+    "coupangTotal": 21,
+    "otherTotal": 0,
+    "preservedTotal": 41,
+    "storeAdded": 1,
+    "affiliateTotal": 110,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 15,
       "인기 BEST": 5,
       "가격혜택": 19,
       "TD PICK": 4,
-      "기타": 12
-    },
-    "linkApi": {
-      "issued": 0,
-      "cached": 57,
-      "failed": 0
-    },
-    "coupangTotal": 20,
-    "coupangUpdatedAt": "2026-12-01T23:10:00+09:00",
-    "naverTotal": 20,
-    "naverUpdatedAt": "2026-12-01T23:24:50+09:00"
+      "기타": 6
+    }
   },
   "shops": {
     "toss": {
@@ -1879,7 +1875,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -1903,7 +1898,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -1952,7 +1946,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -1976,7 +1969,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2000,7 +1992,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2024,7 +2015,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2048,7 +2038,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2122,7 +2111,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2146,7 +2134,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2195,7 +2182,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2219,7 +2205,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2243,7 +2228,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2317,7 +2301,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2341,7 +2324,6 @@
       "affiliate": true,
       "custom": true,
       "pick": false,
-      "rank": null,
       "badges": [
         "골드박스"
       ],
@@ -2375,7 +2357,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.89,
@@ -2401,7 +2382,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.8,
@@ -2427,7 +2407,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.89,
@@ -2453,7 +2432,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.61,
@@ -2479,7 +2457,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.93,
@@ -2505,7 +2482,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.86,
@@ -2531,7 +2507,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.83,
@@ -2557,7 +2532,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.83,
@@ -2583,7 +2557,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "commissionExtraRate": 3,
@@ -2610,7 +2583,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.71,
@@ -2636,7 +2608,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.87,
@@ -2662,7 +2633,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인"
     },
@@ -2686,7 +2656,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.81,
@@ -2712,7 +2681,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.86,
@@ -2738,7 +2706,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.76,
@@ -2764,7 +2731,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.88,
@@ -2790,7 +2756,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.93,
@@ -2816,7 +2781,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.88
@@ -2841,7 +2805,6 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.88,
@@ -2867,11 +2830,23 @@
       "affiliate": true,
       "custom": false,
       "pick": false,
-      "rank": null,
       "priceCheckedAt": "2026-12-01",
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.68,
       "reviews": 45735
+    },
+    {
+      "id": "coupang-46135b8799",
+      "shop": "coupang",
+      "name": "곰곰 신선한 저지방우유, 900ml, 2개ㅣ",
+      "url": "https://link.coupang.com/a/i8csabkhgW",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [],
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
     }
   ],
   "hidden": []
