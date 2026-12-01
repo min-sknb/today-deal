@@ -215,6 +215,7 @@ function bindImageFallback(root) {
 function render() {
   if (!DATA) return;
   renderTabs();
+  renderMeta();
 
   // 토스쇼핑 특가 모음 바로가기(오늘특가·신선식품·뷰티): 토스 계열 탭(전체·토스쇼핑·추천픽)에서만 노출
   const quickBanners = $("#quickBanners");
@@ -265,11 +266,21 @@ function render() {
 function renderMeta() {
   const updated = formatDateTime(DATA?.updatedAt);
   $("#updatedAt").textContent = updated ? `최종 업데이트 ${updated}` : "";
+  const line = $("#sourceLine");
+  if (!line) return;
+  // 쿠팡 탭에서는 토스쇼핑 출처가 아니라 쿠팡파트너스 골드박스 수집 시점을 보여준다
+  if (state.shop === "coupang" && (DATA?.deals || []).some((d) => d.shop === "coupang")) {
+    const stamp = formatDateTime(DATA?.stats?.coupangUpdatedAt || DATA?.updatedAt);
+    line.innerHTML = `출처: <a href="https://partners.coupang.com/" target="_blank" rel="noopener noreferrer">쿠팡파트너스 골드박스</a>${
+      stamp ? ` · 수집 ${escapeHtml(stamp)}` : ""
+    }`;
+    return;
+  }
   const source = DATA?.source;
   if (source) {
     const parts = [`출처: <a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.name)}</a>`];
     if (source.sourceUpdatedAt) parts.push(`원본 갱신 ${escapeHtml(source.sourceUpdatedAt)}`);
-    $("#sourceLine").innerHTML = parts.join(" · ");
+    line.innerHTML = parts.join(" · ");
   }
 }
 
