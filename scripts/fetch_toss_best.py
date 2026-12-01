@@ -1,23 +1,28 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-오늘특가 픽 — 매일 토스쇼핑 인기 BEST 목록을 확인해 **현기 님 제휴 링크가 연결된 상품만** 갱신합니다.
+오늘특가 픽 — 매일 토스쇼핑 인기 BEST 전체를 **현기 님 토스쇼핑 쉐어링크**로 바꿔 갱신합니다.
 
 노출 정책 (2026-12-01 변경)
-- 사이트에 나가는 상품은 data/share_links.json 의 현기 님 토스쇼핑 쉐어(제휴)링크 상품뿐입니다.
-  · 앞으로 링크를 추가하면 다음 갱신 때 자동으로 카드가 생깁니다.
-  · 쿠팡파트너스·네이버 등 다른 판매처 상품(shop != toss)은 손대지 않고 그대로 유지합니다.
-- 수집원 https://todaydeal.brandkr.com/toss/best-selling/ (투데모아, 매일 07:00 갱신)에서
-  BEST 20개를 읽어, 제휴 상품과 같은 상품이 목록에 있으면 그 카드의
-  가격·할인율·순위·별점·리뷰·썸네일을 최신 값으로 덮어씁니다.
-- 제휴 링크가 없는 일반 BEST 상품은 사이트에 넣지 않습니다.
-  개수(unlinkedBestCount)와 상품명만 로그·stats 에 내부 참고용으로 남깁니다.
-- 제휴 상품이 그날 BEST 목록에 없으면 카드는 그대로 두고, 상품 페이지(toss.shopping/t/<번호>)의
-  제목·별점·리뷰·이미지만 새로 읽습니다. 가격은 앱에서만 보이므로 지어내지 않고 비워 둡니다.
+- 수집원 https://todaydeal.brandkr.com/toss/best-selling/ (투데모아, 하루 여러 번 갱신)에서
+  BEST 목록(20개)을 읽고, 각 상품의 토스 상품 ID(`tacaId`)로 토스 쉐어링크 Open API
+  (`POST /openapi/links`)를 호출해 현기 님 추적 링크(`shortUrl`, https://toss.shopping/_m/... )를 발급합니다.
+- 발급에 성공한 BEST 상품은 **전부** 사이트에 노출하고, 셀러·정책 제한 등으로 발급이 안 된 상품만 뺍니다
+  (개수는 `stats.unlinkedBestCount`, 상품명은 로그에 남김).
+- `data/share_links.json` 에 현기 님이 직접 넣은 링크(수기 추천픽)는 그대로 유지합니다.
+  · 같은 상품이 그날 BEST 에 있으면 새 링크를 만들지 않고 그 링크를 그 카드에 붙입니다(중복 카드 방지).
+  · BEST 밖 상품은 예전처럼 추천픽 카드로 남고, 상품 페이지에서 제목·별점·리뷰·이미지만 새로 읽습니다.
+- 쿠팡·네이버 등 다른 판매처 상품(`shop != toss`)은 손대지 않고 그대로 유지합니다.
+- index.html 의 토스쇼핑 특가 모음 배너 3종(오늘특가·신선식품·뷰티)은 정적 링크라 이 스크립트가 건드리지 않습니다.
 
 링크 처리
 - 투데모아의 '구매하기' 링크(/go/...)는 투데모아 제휴 키가 붙어 있어 쓰지 않습니다.
 - 현기 님 쉐어링크(https://toss.shopping/_m/...)는 절대 덮어쓰지 않습니다.
+
+보안
+- Open API 키(`keys.json`)·토큰 캐시·발급 링크 캐시는 **공개 저장소 밖**(`../toss-openapi/`)에만 둡니다.
+  저장소 안으로 복사하지 마세요. 경로는 환경변수 `TOSS_OPENAPI_DIR` / `TOSS_OPENAPI_KEYS` 로 바꿀 수 있습니다.
+- 키가 없는 환경(예: GitHub Actions)에서는 링크 발급을 건너뛰고 share_links.json 상품만 갱신합니다.
 
 외부 라이브러리 없이 파이썬 표준 라이브러리만 사용합니다(GitHub Actions 기본 환경에서 바로 실행).
 """
@@ -30,6 +35,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -44,6 +50,267 @@ UA = (
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 KST = timezone(timedelta(hours=9))
+
+# ---------------------------------------------------------------- 토스 쉐어링크 Open API
+# 키·토큰·링크 캐시는 저장소 밖(work/toss-openapi)에 둔다. 절대 data/ 로 복사하지 말 것.
+TOSS_DIR = os.path.abspath(
+    os.environ.get("TOSS_OPENAPI_DIR", os.path.join(BASE_DIR, "..", "toss-openapi"))
+)
+KEYS_PATH = os.environ.get("TOSS_OPENAPI_KEYS", os.path.join(TOSS_DIR, "keys.json"))
+TOKEN_CACHE_PATH = os.environ.get(
+    "TOSS_OPENAPI_TOKEN_CACHE", os.path.join(TOSS_DIR, "token_cache.json")
+)
+LINK_CACHE_PATH = os.environ.get(
+    "TOSS_OPENAPI_LINK_CACHE", os.path.join(TOSS_DIR, "link_cache.json")
+)
+TOSS_TOKEN_URL = "https://oauth2.cert.toss.im/token"
+TOSS_LINK_URL = "https://sharelink.toss.im/openapi/links"
+TOKEN_SAFETY_SEC = 120  # 만료 2분 전부터는 미리 새로 받는다
+
+
+def _post(url, body, headers, timeout=25):
+    req = urllib.request.Request(
+        url, data=body, headers={"User-Agent": UA, **(headers or {})}, method="POST"
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status, resp.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as exc:
+        return exc.code, exc.read().decode("utf-8", "replace")
+    except Exception as exc:  # noqa: BLE001
+        return None, f"요청 실패: {exc}"
+
+
+class TossLinkClient:
+    """tacaId → 현기 님 쉐어링크(shortUrl) 발급기.
+
+    - 액세스 토큰은 1시간짜리라 캐시에 남은 유효시간을 보고 만료 전에 자동 재발급한다.
+    - 이미 발급한 tacaId 는 로컬 캐시에서 바로 돌려주고(API 호출·한도 절약),
+      같은 tacaId 재호출은 토스가 같은 링크를 돌려주므로 안전하다.
+    """
+
+    def __init__(self, verbose=True):
+        self.verbose = verbose
+        self.keys = None
+        self.token = None
+        self.token_expires_at = 0
+        self.links = {}
+        self.issued = 0
+        self.cached = 0
+        self.failed = 0
+        self._load_keys()
+        self._load_link_cache()
+
+    # -- 키·캐시 ---------------------------------------------------------
+    def _load_keys(self):
+        try:
+            with open(KEYS_PATH, encoding="utf-8") as fp:
+                keys = json.load(fp)
+        except FileNotFoundError:
+            self._log("쉐어링크 Open API 키가 없어 자동 링크 발급을 건너뜁니다")
+            return
+        except Exception as exc:  # noqa: BLE001
+            self._log(f"쉐어링크 Open API 키를 읽지 못했습니다: {exc}")
+            return
+        if not (keys.get("access_key") and keys.get("secret_key") and keys.get("publisher_id")):
+            self._log("keys.json 에 access_key/secret_key/publisher_id 가 없습니다")
+            return
+        self.keys = keys
+        self._load_token_cache()
+
+    def _load_token_cache(self):
+        try:
+            with open(TOKEN_CACHE_PATH, encoding="utf-8") as fp:
+                cache = json.load(fp)
+        except Exception:  # noqa: BLE001
+            return
+        tok = cache.get("access_token")
+        try:
+            expires_at = int(cache.get("saved_at") or 0) + int(cache.get("expires_in") or 0)
+        except (TypeError, ValueError):
+            expires_at = 0
+        if tok and expires_at - TOKEN_SAFETY_SEC > time.time():
+            self.token = tok
+            self.token_expires_at = expires_at
+
+    def _save_token_cache(self, token, expires_in):
+        try:
+            os.makedirs(os.path.dirname(TOKEN_CACHE_PATH), exist_ok=True)
+            with open(TOKEN_CACHE_PATH, "w", encoding="utf-8") as fp:
+                json.dump(
+                    {"access_token": token, "saved_at": int(time.time()), "expires_in": expires_in},
+                    fp,
+                )
+            os.chmod(TOKEN_CACHE_PATH, 0o600)
+        except Exception as exc:  # noqa: BLE001
+            self._log(f"토큰 캐시 저장 실패(무시하고 계속): {exc}")
+
+    def _load_link_cache(self):
+        try:
+            with open(LINK_CACHE_PATH, encoding="utf-8") as fp:
+                self.links = (json.load(fp) or {}).get("links") or {}
+        except Exception:  # noqa: BLE001
+            self.links = {}
+
+    def save_link_cache(self):
+        try:
+            os.makedirs(os.path.dirname(LINK_CACHE_PATH), exist_ok=True)
+            with open(LINK_CACHE_PATH, "w", encoding="utf-8") as fp:
+                json.dump(
+                    {"updatedAt": datetime.now(KST).isoformat(timespec="seconds"),
+                     "links": self.links},
+                    fp, ensure_ascii=False, indent=2, sort_keys=True)
+                fp.write("\n")
+            os.chmod(LINK_CACHE_PATH, 0o600)
+        except Exception as exc:  # noqa: BLE001
+            self._log(f"링크 캐시 저장 실패(무시하고 계속): {exc}")
+
+    # -- 토큰 ------------------------------------------------------------
+    def _ensure_token(self, force=False):
+        if not force and self.token and self.token_expires_at - TOKEN_SAFETY_SEC > time.time():
+            return self.token
+        body = urllib.parse.urlencode(
+            {
+                "grant_type": "client_credentials",
+                "client_id": self.keys["access_key"],
+                "client_secret": self.keys["secret_key"],
+                "scope": "sharelink:read sharelink:write",
+            }
+        ).encode()
+        status, raw = _post(
+            TOSS_TOKEN_URL, body, {"Content-Type": "application/x-www-form-urlencoded"}
+        )
+        try:
+            payload = json.loads(raw)
+        except Exception:  # noqa: BLE001
+            self._log(f"[토큰] HTTP {status} 응답을 읽지 못했습니다: {str(raw)[:200]}")
+            return None
+        token = payload.get("access_token")
+        if not token:
+            self._log(f"[토큰] 발급 실패 HTTP {status}: {str(raw)[:200]}")
+            return None
+        self.token = token
+        try:
+            expires_in = int(payload.get("expires_in") or 3600)
+        except (TypeError, ValueError):
+            expires_in = 3600
+        self.token_expires_at = int(time.time()) + expires_in
+        self._save_token_cache(token, expires_in)
+        self._log(f"[토큰] 새로 발급 (유효 {expires_in}초)")
+        return token
+
+    # -- 링크 발급 -------------------------------------------------------
+    def _resolve_live_taca_id(self, taca_id):
+        """상품 페이지에 박힌 현재 tacaId 를 읽는다.
+
+        투데모아가 준 번호가 오래된 그룹 번호라 '상품 정보를 찾을 수 없습니다'로 거절될 때 쓴다.
+        (예: 2560758099 → 페이지 안 실제 그룹 805182907)
+        """
+        try:
+            page = http_get(f"https://toss.shopping/t/{taca_id}", timeout=20, retries=1)
+        except Exception:  # noqa: BLE001
+            return None
+        hits = re.findall(r'"tacaId\\\\?":(\d+)', page) or re.findall(r'"tacaId":(\d+)', page)
+        for hit in hits:
+            if hit != str(taca_id):
+                return hit
+        return hits[0] if hits else None
+
+    def _issue(self, key, token, payload_field, value):
+        payload = {
+            "landingType": "PRODUCT",
+            "publisherId": self.keys["publisher_id"],
+            payload_field: int(value),
+        }
+        return _post(
+            TOSS_LINK_URL,
+            json.dumps(payload).encode(),
+            {"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        )
+
+    def link_for(self, taca_id):
+        """BEST 상품의 tacaId 로 쉐어링크를 얻는다. 실패하면 None."""
+        if self.keys is None:
+            return None
+        key = str(taca_id).strip()
+        if not key:
+            return None
+        hit = self.links.get(key)
+        if hit and hit.get("shortUrl"):
+            self.cached += 1
+            return hit
+
+        token = self._ensure_token()
+        if not token:
+            self.failed += 1
+            return None
+
+        status, raw = self._issue(key, token, "tacaId", key)
+        body = self._parse(raw)
+        success = body.get("success") if isinstance(body, dict) else None
+        short_url = (success or {}).get("shortUrl") if isinstance(success, dict) else None
+        reason = self._reason(body)
+
+        # 오래된 그룹 번호로 거절되면 상품 페이지의 현재 tacaId 로 한 번 더 시도
+        if not short_url and "상품 정보를 찾을 수 없습니다" in reason:
+            live_id = self._resolve_live_taca_id(key)
+            if live_id and live_id != key:
+                self._log(f"[링크] tacaId {key} → 페이지 기준 {live_id} 로 재시도")
+                status, raw = self._issue(live_id, token, "tacaId", live_id)
+                body = self._parse(raw)
+                success = body.get("success") if isinstance(body, dict) else None
+                short_url = (success or {}).get("shortUrl") if isinstance(success, dict) else None
+                reason = self._reason(body)
+                if short_url:
+                    key = live_id
+
+        if status == 401:  # 토큰 만료 → 한 번만 새로 받아 재시도
+            token = self._ensure_token(force=True)
+            if token:
+                status, raw = self._issue(key, token, "tacaId", key)
+                body = self._parse(raw)
+                success = body.get("success") if isinstance(body, dict) else None
+                short_url = (success or {}).get("shortUrl") if isinstance(success, dict) else None
+                reason = self._reason(body)
+
+        if status == 200 and short_url:
+            entry = {
+                "shortUrl": short_url,
+                "tacaId": key,
+                "tacaItemId": success.get("tacaItemId"),
+                "requestedTacaId": str(taca_id),
+                "issuedAt": datetime.now(KST).isoformat(timespec="seconds"),
+            }
+            self.links[key] = entry
+            self.links.setdefault(str(taca_id), entry)
+            self.issued += 1
+            return entry
+        self.failed += 1
+        self._log(f"[링크 실패] tacaId {key} HTTP {status} {reason or str(raw)[:160]}")
+        return None
+
+    @staticmethod
+    def _parse(raw):
+        try:
+            return json.loads(raw)
+        except Exception:  # noqa: BLE001
+            return {}
+
+    @staticmethod
+    def _reason(body):
+        if not isinstance(body, dict):
+            return ""
+        err = body.get("reason") or body.get("errorCode") or body.get("message") or ""
+        if not err and isinstance(body.get("error"), dict):
+            err = body["error"].get("reason") or body["error"].get("errorCode") or ""
+        success = body.get("success")
+        if not err and isinstance(success, dict):
+            err = success.get("errorCode") or ""
+        return err or ""
+
+    def _log(self, message):
+        if self.verbose:
+            print(message, file=sys.stderr)
 
 
 # ---------------------------------------------------------------- HTTP 도우미
@@ -212,14 +479,18 @@ def load_share_links():
     return payload.get("links", []) if isinstance(payload, dict) else payload
 
 
-def build_picks(previous_items):
-    """쉐어링크 → 제휴 상품 카드. 링크 주소는 그대로 두고 상품 정보만 새로 읽는다."""
+def previous_items(previous):
+    return list(previous.get("deals") or []) + list(previous.get("hidden") or [])
+
+
+def build_existing_links(previous):
+    """share_links.json 의 수기 링크 + 이전 카드 정보(이름·수기 가격)를 묶는다."""
     prev_by_url = {
         (item.get("url") or "").strip(): item
-        for item in previous_items
+        for item in previous_items(previous)
         if (item.get("url") or "").strip()
     }
-    picks = []
+    existing = []
     for link in load_share_links():
         url = (link.get("url") or "").strip()
         if not url:
@@ -231,93 +502,49 @@ def build_picks(previous_items):
                 file=sys.stderr,
             )
             continue
+        old = prev_by_url.get(url) or {}
         pid = str(link.get("product_id") or "").strip() or product_id_from(
             resolve_location(url)
         )
-        old = prev_by_url.get(url) or {}
-        item = {
-            "id": f"pick-{pid or url[-8:]}",
-            "shop": "toss",
-            "product_id": pid or None,
-            "url": url,
-            "affiliate": True,
-            "custom": True,
-            "pick": True,
-            "rank": None,
-            "badges": old.get("badges") or ["추천픽"],
-        }
-        if old.get("hidden"):
-            item["hidden"] = True
-        # 수기로 넣은 가격만 유지한다(자동 수집값은 BEST 목록에서 새로 채우므로 여기서 이어받지 않음)
-        if old.get("priceManual"):
-            for key in (
-                "priceManual",
-                "price",
-                "originalPrice",
-                "discountRate",
-                "priceCheckedAt",
-            ):
-                if key in old:
-                    item[key] = old[key]
-        # share_links.json 에 적어 둔 가격이 있으면 그 값을 우선한다(사람이 확인한 실제 판매가)
-        if isinstance(link.get("price"), (int, float)):
-            item["priceManual"] = True
-            item["price"] = int(link["price"])
-            item["originalPrice"] = link.get("originalPrice")
-            item["discountRate"] = link.get("discountRate")
-            if link.get("priceCheckedAt"):
-                item["priceCheckedAt"] = link["priceCheckedAt"]
-        if pid:
-            try:
-                meta = fetch_product_meta(pid)
-                for key in ("name", "rating", "reviews", "image", "note"):
-                    if meta.get(key):
-                        item[key] = meta[key]
-            except Exception as exc:  # noqa: BLE001
-                print(f"[경고] 상품 정보 확인 실패 {pid}: {exc}", file=sys.stderr)
-        for key, value in old.items():
-            if key in ("name", "note") and not item.get(key):
-                item[key] = value
-        item.setdefault("name", old.get("name"))
-        if not item.get("name"):
-            print(
-                f"[경고] 상품명을 확인하지 못했습니다: {url} — 카드가 표시되지 않을 수 있습니다.",
-                file=sys.stderr,
-            )
-        item.setdefault("price", None)
-        item.setdefault("originalPrice", None)
-        item.setdefault("discountRate", None)
-        picks.append(item)
-        print(f"[제휴] {item.get('name') or pid} ← {url}")
-    return picks
+        existing.append(
+            {
+                "url": url,
+                "product_id": pid or "",
+                "name": old.get("name"),
+                "note": old.get("note"),
+                "link": link,
+                "old": old,
+            }
+        )
+    return existing
+
+
+def manual_price(link, old):
+    """share_links.json 에 적힌 가격(사람이 확인한 실제 판매가)을 카드에 옮긴다."""
+    fields = {}
+    if isinstance(link.get("price"), (int, float)):
+        fields.update(
+            priceManual=True,
+            price=int(link["price"]),
+            originalPrice=link.get("originalPrice"),
+            discountRate=link.get("discountRate"),
+        )
+        if link.get("priceCheckedAt"):
+            fields["priceCheckedAt"] = link["priceCheckedAt"]
+    elif old.get("priceManual") and old.get("price") is not None:
+        for key in (
+            "priceManual",
+            "price",
+            "originalPrice",
+            "discountRate",
+            "priceCheckedAt",
+        ):
+            if key in old:
+                fields[key] = old[key]
+    return fields
 
 
 # ---------------------------------------------------------------- 병합
-def pick_index(picks):
-    """제휴 상품을 상품번호/상품명으로 찾을 수 있게 색인한다."""
-    by_pid, by_name = {}, {}
-    for pick in picks:
-        pid = str(pick.get("product_id") or "").strip()
-        if pid:
-            by_pid[pid] = pick
-        name_key = normalize_name(pick.get("name"))
-        if name_key:
-            by_name[name_key] = pick
-    return by_pid, by_name
-
-
-def previous_index(previous):
-    idx = {}
-    for item in (previous.get("deals") or []) + (previous.get("hidden") or []):
-        pid = str(item.get("product_id") or "").strip()
-        if pid:
-            idx[("pid", pid)] = item
-        name_key = normalize_name(item.get("name"))
-        if name_key:
-            idx[("name", name_key)] = item
-    return idx
-
-
 def find_previous(idx, item):
     pid = str(item.get("product_id") or "").strip()
     if pid and ("pid", pid) in idx:
@@ -328,81 +555,139 @@ def find_previous(idx, item):
     return None
 
 
-def build_deals(best_items, picks, previous):
-    """제휴 링크 상품만 남긴다. BEST 는 가격·순위 등 최신 값을 채우는 데만 쓴다."""
-    by_pid, by_name = pick_index(picks)
-    prev_idx = previous_index(previous)
+def build_previous_index(previous):
+    idx = {}
+    for item in previous_items(previous):
+        pid = str(item.get("product_id") or "").strip()
+        if pid:
+            idx[("pid", pid)] = item
+        name_key = normalize_name(item.get("name"))
+        if name_key:
+            idx[("name", name_key)] = item
+    return idx
 
-    deals, hidden, matched = [], [], set()
-    unlinked = []
+
+def build_deals(best_items, existing, previous, client):
+    """BEST 전 상품을 쉐어링크 카드로 만든다. 링크를 못 받은 상품만 뺀다."""
+    by_pid = {link["product_id"]: link for link in existing if link.get("product_id")}
+    by_name = {
+        normalize_name(link["name"]): link for link in existing if link.get("name")
+    }
+    prev_idx = build_previous_index(previous)
+
+    deals, hidden, unlinked, used = [], [], [], set()
+    linked_best = 0
 
     for item in best_items:  # BEST 순위 순서
         pid = str(item.get("product_id") or "").strip()
         name_key = normalize_name(item.get("name"))
-        pick = by_pid.get(pid) if pid else None
-        if pick is None:
-            pick = by_name.get(name_key)
-        if pick is None:
-            unlinked.append(item)
-            continue
+        link = by_pid.get(pid) if pid else None
+        if link is None and name_key:
+            link = by_name.get(name_key)
+        is_manual = link is not None
+
+        if link is not None:
+            url = link["url"]
+            card_pid = link["product_id"] or pid
+            used.add(id(link))
+            cached = True
+        else:
+            entry = client.link_for(pid) if (client and pid) else None
+            if not entry:
+                unlinked.append(item)
+                continue
+            url = entry["shortUrl"]
+            card_pid = str(entry.get("tacaId") or pid)
+            cached = False
 
         card = dict(item)
         card.update(
             {
-                "id": pick["id"],
-                # 상품번호는 현기 님 쉐어링크가 열리는 상품을 그대로 둔다
+                "id": f"pick-{card_pid}" if is_manual else f"toss-{card_pid}",
+                # 링크가 열리는 상품 번호를 그대로 둔다
                 # (BEST 목록이 같은 이름의 다른 판매상품 번호로 잡히는 경우가 있음)
-                "product_id": pick.get("product_id") or pid,
-                "name": item.get("name") or pick.get("name"),
-                "url": pick["url"],
+                "product_id": card_pid or pid,
+                "name": item.get("name") or (link or {}).get("name"),
+                "url": url,
                 "affiliate": True,
-                "custom": True,
-                "pick": True,
+                "custom": is_manual,
+                "pick": is_manual,
                 "rank": item.get("rank"),
-                "badges": item.get("badges") or ["추천픽"],
+                "badges": item.get("badges") or ([ "추천픽" ] if is_manual else []),
             }
         )
-        if pick.get("note"):
-            card["note"] = pick["note"]
-        elif item.get("note"):
-            card["note"] = item["note"]
-        # 이미지·별점·리뷰는 BEST 값이 있으면 BEST, 없으면 상품 페이지 값
-        for key in ("rating", "reviews", "image"):
-            if not card.get(key) and pick.get(key):
-                card[key] = pick[key]
-        # BEST 목록에 가격이 없을 때만 확인해 둔 가격으로 메운다
-        # (BEST 값이 있으면 그날 수집가를 그대로 쓰고, 없으면 빈칸 대신 수기 가격을 노출)
-        if card.get("price") is None and pick.get("price") is not None:
-            for key in (
-                "price",
-                "originalPrice",
-                "discountRate",
-                "priceManual",
-                "priceCheckedAt",
-            ):
-                if key in pick:
-                    card[key] = pick[key]
-        matched.add(pick["id"])
-        deals.append(card)
+        if not is_manual:
+            card["autoLink"] = True
+            if cached:
+                card["linkCached"] = True
 
-    for pick in picks:  # BEST 목록에 없는 제휴 상품
-        if pick["id"] in matched:
+        if is_manual:
+            fields = manual_price(link["link"], link["old"])
+            # BEST 값이 비어 있을 때만 수기 가격으로 메운다
+            if card.get("price") is None and fields.get("price") is not None:
+                card.update(fields)
+            elif fields.get("priceManual") and card.get("price") is not None:
+                # BEST 수집가가 있으면 그 값을 쓰되, 수기 확인 이력은 표시로 남긴다
+                card["priceCheckedAt"] = fields.get("priceCheckedAt")
+            for key in ("rating", "reviews", "image"):
+                if not card.get(key) and link["old"].get(key):
+                    card[key] = link["old"][key]
+            if not card.get("note") and (link.get("note") or link["old"].get("note")):
+                card["note"] = link.get("note") or link["old"].get("note")
+
+        if card.get("hidden"):
+            card.pop("hidden", None)
+        deals.append(card)
+        linked_best += 1
+
+    # BEST 목록에 없는 수기 추천픽은 그대로 유지(상품 정보만 새로 읽는다)
+    for link in existing:
+        if id(link) in used:
             continue
-        card = dict(pick)
-        prev = find_previous(prev_idx, card)
-        if prev and prev.get("priceManual") and prev.get("price") is not None:
-            for key in ("price", "originalPrice", "discountRate", "priceManual"):
-                if key in prev:
-                    card[key] = prev[key]
-        card["rank"] = None
-        card["badges"] = card.get("badges") or ["추천픽"]
+        pid = link["product_id"]
+        old = link["old"]
+        card = {
+            "id": f"pick-{pid or link['url'][-8:]}",
+            "shop": "toss",
+            "product_id": pid or None,
+            "url": link["url"],
+            "affiliate": True,
+            "custom": True,
+            "pick": True,
+            "rank": None,
+            "badges": old.get("badges") or ["추천픽"],
+        }
+        card.update(manual_price(link["link"], old))
+        if old.get("hidden"):
+            card["hidden"] = True
+        if pid:
+            try:
+                meta = fetch_product_meta(pid)
+                for key in ("name", "rating", "reviews", "image", "note"):
+                    if meta.get(key):
+                        card[key] = meta[key]
+            except Exception as exc:  # noqa: BLE001
+                print(f"[경고] 상품 정보 확인 실패 {pid}: {exc}", file=sys.stderr)
+        for key in ("name", "note"):
+            if not card.get(key) and old.get(key):
+                card[key] = old[key]
+        if not card.get("name"):
+            print(
+                f"[경고] 상품명을 확인하지 못했습니다: {link['url']} — 카드가 표시되지 않을 수 있습니다.",
+                file=sys.stderr,
+            )
+        card.setdefault("price", None)
+        card.setdefault("originalPrice", None)
+        card.setdefault("discountRate", None)
         deals.append(card)
+        print(f"[수기 추천픽] {card.get('name') or pid} ← {link['url']}")
 
-    # 수기로 숨긴 상품은 목록에서 빼고 hidden 에 보존
+    # 숨김 처리(이전에 수기로 숨긴 상품)는 그대로 존중
     visible = []
     for item in deals:
         prev = find_previous(prev_idx, item)
         if (prev and prev.get("hidden")) or item.get("hidden"):
+            item.pop("hidden", None)
             hidden.append(item)
         else:
             visible.append(item)
@@ -417,19 +702,32 @@ def build_deals(best_items, picks, previous):
         print(f"[유지] 다른 판매처 제휴 상품 {len(keep_shops)}개")
     visible.extend(keep_shops)
 
+    auto = [item for item in visible if item.get("autoLink")]
+    manual_in_best = [item for item in visible if item.get("pick") and item.get("rank")]
     stats = {
         "bestTotal": len(best_items),
-        "bestLinked": len(matched),
+        "bestLinked": linked_best,
         "unlinkedBestCount": len(unlinked),
+        "autoLinkedCount": len(auto),
+        "manualInBestCount": len(manual_in_best),
         "tossTotal": len([item for item in visible if item.get("shop") == "toss"]),
         "affiliateTotal": len(visible),
     }
+    if client:
+        stats["linkApi"] = {
+            "issued": client.issued,
+            "cached": client.cached,
+            "failed": client.failed,
+        }
     return visible, hidden, stats, unlinked
 
 
 def main():
-    parser = argparse.ArgumentParser(description="제휴 링크 상품만 골라 갱신")
+    parser = argparse.ArgumentParser(description="토스쇼핑 BEST 전체를 쉐어링크로 바꿔 갱신")
     parser.add_argument("--dry-run", action="store_true", help="파일을 쓰지 않고 결과만 출력")
+    parser.add_argument(
+        "--no-links", action="store_true", help="쉐어링크 발급 없이 share_links.json 상품만 갱신"
+    )
     args = parser.parse_args()
 
     previous = {}
@@ -437,25 +735,32 @@ def main():
         with open(DEALS_PATH, encoding="utf-8") as fp:
             previous = json.load(fp)
 
+    client = None if args.no_links else TossLinkClient(verbose=True)
+
     best_items, source_updated = fetch_best_selling()
-    picks = build_picks(
-        list(previous.get("deals") or []) + list(previous.get("hidden") or [])
-    )
-    if not picks:
+    existing = build_existing_links(previous)
+    if not existing and client is None:
         raise RuntimeError(
-            "data/share_links.json 에 제휴 링크가 없습니다. 노출할 상품이 없어 갱신을 중단합니다."
+            "쉐어링크 발급도, data/share_links.json 수기 링크도 없습니다. 노출할 상품이 없어 갱신을 중단합니다."
         )
 
-    deals, hidden, stats, unlinked = build_deals(best_items, picks, previous)
+    deals, hidden, stats, unlinked = build_deals(best_items, existing, previous, client)
+    if client:
+        client.save_link_cache()
 
     print(
-        f"[노출] 제휴 링크 상품 {stats['affiliateTotal']}개 "
-        f"(토스쇼핑 {stats['tossTotal']}개 · BEST 매칭 {stats['bestLinked']}개)"
+        f"[노출] 상품 {stats['affiliateTotal']}개 (토스쇼핑 {stats['tossTotal']}개 · "
+        f"BEST 자동링크 {stats.get('autoLinkedCount', 0)}개 · "
+        f"BEST 안 수기 추천픽 {stats.get('manualInBestCount', 0)}개)"
     )
+    if client:
+        print(
+            f"[쉐어링크] 새 발급 {client.issued} · 캐시 재사용 {client.cached} · 실패 {client.failed}"
+        )
     if unlinked:
-        print(f"[참고] 제휴 링크 없는 BEST {len(unlinked)}개는 노출하지 않음")
-        for item in unlinked[:5]:
-            print(f"   - {item['rank']}위 {item['name']}")
+        print(f"[참고] 링크를 받지 못해 뺀 BEST {len(unlinked)}개")
+        for item in unlinked:
+            print(f"   - {item['rank']}위 {item['name']} (tacaId {item.get('product_id')})")
 
     shops = previous.get("shops") or {}
     shops.setdefault("toss", {"label": "토스쇼핑", "enabled": True})
@@ -493,7 +798,7 @@ def main():
     }
 
     if args.dry_run:
-        print(json.dumps(payload, ensure_ascii=False, indent=2)[:4000])
+        print(json.dumps(payload, ensure_ascii=False, indent=2)[:6000])
         return
 
     os.makedirs(DATA_DIR, exist_ok=True)

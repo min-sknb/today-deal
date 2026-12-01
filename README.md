@@ -3,8 +3,9 @@
 토스쇼핑 인기 특가를 매일 아침 자동으로 모아 보여주는 **정적 웹사이트**입니다.
 GitHub Pages에 그대로 올려 쓸 수 있고, 매일 07:00(KST)에 상품 목록이 자동으로 갱신됩니다.
 
-- 실제 수집 데이터: 현기 님 토스쇼핑 쉐어링크 상품 **6개만 노출** (제휴 링크가 없는 일반 BEST 상품은 사이트에 올리지 않음)
-- 수집원: `https://todaydeal.brandkr.com/toss/best-selling/` (투데모아, 매일 07:00 갱신) — 제휴 상품이 BEST 에 있으면 그 카드의 가격·할인율·순위·별점·리뷰·썸네일을 최신 값으로 갱신하는 데만 사용
+- 실제 수집 데이터: 투데모아 토스쇼핑 인기 **BEST 20개 전부**를 현기 님 토스쇼핑 쉐어링크로 자동 변환해 노출 (링크 발급만 실패한 상품은 제외) + 현기 님이 직접 넣은 추천픽 + 쿠팡 골드박스 6개
+- 수집원: `https://todaydeal.brandkr.com/toss/best-selling/` (투데모아, 하루 여러 번 갱신) — 상품 목록·가격·할인율·순위·별점·리뷰·썸네일
+- 링크: 토스 쉐어링크 Open API `POST /openapi/links` (키는 저장소 밖 `work/toss-openapi/`)
 - 디자인: 화이트·네이비·코랄 / 모바일 2열 ~ PC 4열 카드형
 
 ## 폴더 구조
@@ -53,11 +54,21 @@ Pickle GitHub 연결(깃허브 앱)에는 `workflows`·`pages` 쓰기 권한이 
 
 `scripts/daily_update.sh` (Pickle 예약 작업 `🛒 오늘특가 픽 데이터 갱신` 이 매일 07:20 KST 실행)
 
-1. `scripts/fetch_toss_best.py` 로 **제휴 링크가 연결된 상품의 최신 정보**를 새로 받고
+1. `scripts/fetch_toss_best.py` 로 **BEST 20개 전체에 현기 님 쉐어링크를 자동 발급**하고 최신 정보를 새로 받고
 2. 바뀐 내용을 커밋해 `main`·`gh-pages` 에 푸시하고
 3. `https://min-sknb.github.io/today-deal/` 이 200이고 배포된 `updatedAt` 이 방금 값과 같아질 때까지 확인합니다.
 
 로컬에서 미리 확인: `python3 scripts/fetch_toss_best.py --dry-run`
+링크 발급 없이(수기 링크만) 돌리려면: `python3 scripts/fetch_toss_best.py --no-links`
+
+### 쉐어링크 자동 발급 (2026-12-01 추가)
+
+- 각 BEST 상품의 `tacaId` 로 `POST https://sharelink.toss.im/openapi/links` 를 호출해 `toss.shopping/_m/...` 링크를 받습니다.
+- 키·토큰 캐시·발급 링크 캐시는 **공개 저장소 밖** `work/toss-openapi/` 에만 둡니다(`keys.json`, `token_cache.json`, `link_cache.json`). 저장소 안에 복사하지 마세요.
+  경로는 `TOSS_OPENAPI_DIR` / `TOSS_OPENAPI_KEYS` 환경변수로 바꿀 수 있습니다.
+- 토큰은 1시간짜리라 만료 2분 전에 자동 재발급하고, 발급한 `tacaId → shortUrl` 은 캐시에 남겨 재호출을 줄입니다(같은 상품 재호출은 같은 링크가 돌아와 안전).
+- 투데모아가 오래된 상품 그룹 번호를 줄 때는 상품 페이지에 박힌 현재 `tacaId` 로 한 번 더 시도합니다(예: 2560758099 → 805182907).
+- 키가 없는 환경(예: GitHub Actions)에서는 자동 발급을 건너뛰고 `data/share_links.json` 상품만 갱신합니다.
 
 ### GitHub 쪽에서 직접 갱신하고 싶다면
 
@@ -67,8 +78,8 @@ Pickle GitHub 연결(깃허브 앱)에는 `workflows`·`pages` 쓰기 권한이 
 
 ## 링크 처리 원칙
 
-- **노출 상품은 제휴 링크가 연결된 것뿐입니다.** 토스쇼핑 일반 BEST 상품(`isAffiliate: false`)은
-  화면에 올리지 않고, `data/deals.json` 의 `stats.unlinkedBestCount` 와 실행 로그에 개수만 남깁니다.
+- **노출 상품은 제휴 링크가 연결된 것뿐입니다.** BEST 상품은 스크립트가 쉐어링크를 자동 발급해 연결하고,
+  발급이 안 된 상품만 빼서 `data/deals.json` 의 `stats.unlinkedBestCount` 와 실행 로그에 남깁니다.
 - **투데모아의 `구매하기` 링크(`/go/...`)는 쓰지 않습니다.** 그 링크에는 투데모아의 제휴 키가 붙어 있어
   수수료가 엉뚱한 곳으로 가기 때문입니다. 대신 상품 고유 주소 `https://toss.shopping/t/<상품번호>` 로 바꿔 넣습니다.
 - 현기 님 쉐어링크(`https://toss.shopping/_m/...`)는 `data/share_links.json` 에서 읽어 **추천픽**으로 붙이며,
