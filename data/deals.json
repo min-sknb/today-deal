@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T11:39:07+09:00",
+  "updatedAt": "2026-12-01T12:39:05+09:00",
   "source": {
     "name": "투데모아 토스쇼핑 인기 BEST",
     "url": "https://todaydeal.brandkr.com/toss/best-selling/",
-    "sourceUpdatedAt": "2026.12.01 11:37 KST"
+    "sourceUpdatedAt": "2026.12.01 12:01 KST"
   },
   "shops": {
     "toss": {
@@ -437,8 +437,8 @@
         "추천픽"
       ],
       "name": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
-      "rating": 4.7,
-      "reviews": 410,
+      "rating": 4.8,
+      "reviews": 412,
       "image": "https://shopping.toss.im/live/temp/2024-10-23/af0ccd09-8226-4b11-8c26-ff28e61f4ebd.jpeg",
       "price": null,
       "originalPrice": null,
@@ -458,7 +458,7 @@
       ],
       "name": "광천김 곱창 도시락김, 5g, 27봉",
       "rating": 4.7,
-      "reviews": 1923,
+      "reviews": 1925,
       "image": "https://shopping.toss.im/live/taca/ai/NTNmNTJh/Y2Zob2NuWjg5YlAyZExabjNaeGgrWVdjUHc4dEFUeHB3NVR5US9aQlQ3dz0.png",
       "note": "조미김 2위",
       "price": null,
@@ -541,7 +541,7 @@
       ],
       "name": "스파클 생수, 무라벨, 2L, 24개",
       "rating": 4.8,
-      "reviews": 97382,
+      "reviews": 97384,
       "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
       "note": "국산생수 4위",
       "price": null,
