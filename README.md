@@ -3,8 +3,8 @@
 토스쇼핑 인기 특가를 매일 아침 자동으로 모아 보여주는 **정적 웹사이트**입니다.
 GitHub Pages에 그대로 올려 쓸 수 있고, 매일 07:00(KST)에 상품 목록이 자동으로 갱신됩니다.
 
-- 실제 수집 데이터: 토스쇼핑 인기 BEST 20개 + 현기 님의 토스쇼핑 쉐어링크 상품 6개 = **26개**
-- 수집원: `https://todaydeal.brandkr.com/toss/best-selling/` (투데모아, 매일 07:00 갱신)
+- 실제 수집 데이터: 현기 님 토스쇼핑 쉐어링크 상품 **6개만 노출** (제휴 링크가 없는 일반 BEST 상품은 사이트에 올리지 않음)
+- 수집원: `https://todaydeal.brandkr.com/toss/best-selling/` (투데모아, 매일 07:00 갱신) — 제휴 상품이 BEST 에 있으면 그 카드의 가격·할인율·순위·별점·리뷰·썸네일을 최신 값으로 갱신하는 데만 사용
 - 디자인: 화이트·네이비·코랄 / 모바일 2열 ~ PC 4열 카드형
 
 ## 폴더 구조
@@ -53,7 +53,7 @@ Pickle GitHub 연결(깃허브 앱)에는 `workflows`·`pages` 쓰기 권한이 
 
 `scripts/daily_update.sh` (Pickle 예약 작업 `🛒 오늘특가 픽 데이터 갱신` 이 매일 07:20 KST 실행)
 
-1. `scripts/fetch_toss_best.py` 로 상품 데이터를 새로 받고
+1. `scripts/fetch_toss_best.py` 로 **제휴 링크가 연결된 상품의 최신 정보**를 새로 받고
 2. 바뀐 내용을 커밋해 `main`·`gh-pages` 에 푸시하고
 3. `https://min-sknb.github.io/today-deal/` 이 200이고 배포된 `updatedAt` 이 방금 값과 같아질 때까지 확인합니다.
 
@@ -65,8 +65,10 @@ Pickle GitHub 연결(깃허브 앱)에는 `workflows`·`pages` 쓰기 권한이 
 내용을 그대로 붙여넣으면 매일 07:00 KST 에 GitHub Actions 가 갱신합니다.
 (이때는 저장소 Settings → Pages → Source 를 `GitHub Actions` 로 바꾸면 됩니다.)
 
-### 링크 처리 원칙
+## 링크 처리 원칙
 
+- **노출 상품은 제휴 링크가 연결된 것뿐입니다.** 토스쇼핑 일반 BEST 상품(`isAffiliate: false`)은
+  화면에 올리지 않고, `data/deals.json` 의 `stats.unlinkedBestCount` 와 실행 로그에 개수만 남깁니다.
 - **투데모아의 `구매하기` 링크(`/go/...`)는 쓰지 않습니다.** 그 링크에는 투데모아의 제휴 키가 붙어 있어
   수수료가 엉뚱한 곳으로 가기 때문입니다. 대신 상품 고유 주소 `https://toss.shopping/t/<상품번호>` 로 바꿔 넣습니다.
 - 현기 님 쉐어링크(`https://toss.shopping/_m/...`)는 `data/share_links.json` 에서 읽어 **추천픽**으로 붙이며,

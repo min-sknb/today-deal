@@ -89,8 +89,13 @@ function applyConfig() {
 }
 
 /* ------------------------------------------------------------------ 필터·정렬 */
+/* 제휴 링크가 연결된 상품만 노출한다(데이터에 일반 상품이 섞여도 화면에는 올리지 않음) */
+function visibleItems() {
+  return (DATA?.deals || []).filter((item) => item && item.name && item.affiliate === true);
+}
+
 function itemsForCurrentShop() {
-  const all = (DATA?.deals || []).filter((item) => item && item.name);
+  const all = visibleItems();
   if (state.shop === "all") return all;
   if (state.shop === "pick") return all.filter((item) => item.pick);
   return all.filter((item) => item.shop === state.shop);
@@ -135,8 +140,7 @@ function tabsOf(items) {
 }
 
 function renderTabs() {
-  const all = (DATA?.deals || []).filter((item) => item && item.name);
-  const counts = tabsOf(all);
+  const counts = tabsOf(visibleItems());
   $$("#shopTabs .tab").forEach((tab) => {
     const key = tab.dataset.tab;
     const badge = $(".tab-count", tab);

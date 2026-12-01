@@ -59,4 +59,4 @@ if [ "$CODE" != "200" ]; then
   echo "[실패] 사이트 응답 ${CODE}"
   exit 6
 fi
-echo "[완료] ${SITE_URL} · ${UPDATED}"
+echo "[완료] ${SITE_URL} · ${LOCAL_TS}"
