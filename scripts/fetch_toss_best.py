@@ -224,6 +224,13 @@ def build_picks(previous_items):
         url = (link.get("url") or "").strip()
         if not url:
             continue
+        if "toss.shopping" not in url and "toss.im" not in url:
+            print(
+                f"[건너뜀] 토스쇼핑 링크가 아님: {url} — "
+                "다른 판매처 제휴 상품은 data/deals.json 에 직접 추가하세요.",
+                file=sys.stderr,
+            )
+            continue
         pid = str(link.get("product_id") or "").strip() or product_id_from(
             resolve_location(url)
         )
@@ -258,6 +265,11 @@ def build_picks(previous_items):
             if key in ("name", "note") and not item.get(key):
                 item[key] = value
         item.setdefault("name", old.get("name"))
+        if not item.get("name"):
+            print(
+                f"[경고] 상품명을 확인하지 못했습니다: {url} — 카드가 표시되지 않을 수 있습니다.",
+                file=sys.stderr,
+            )
         item.setdefault("price", None)
         item.setdefault("originalPrice", None)
         item.setdefault("discountRate", None)
