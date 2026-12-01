@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T13:15:32+09:00",
+  "updatedAt": "2026-12-01T13:37:32+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 인기 BEST",
     "url": "https://todaydeal.brandkr.com/toss/best-selling/",
-    "sourceUpdatedAt": "2026.12.01 12:01 KST"
+    "sourceUpdatedAt": "2026.12.01 13:31 KST"
   },
   "stats": {
     "bestTotal": 20,
     "bestLinked": 0,
     "unlinkedBestCount": 20,
     "tossTotal": 6,
-    "affiliateTotal": 6
+    "affiliateTotal": 12
   },
   "shops": {
     "toss": {
@@ -20,7 +20,7 @@
     },
     "coupang": {
       "label": "쿠팡",
-      "enabled": false,
+      "enabled": true,
       "emptyTitle": "쿠팡 특가를 준비하고 있어요",
       "emptyText": "쿠팡파트너스 상품이 연결되면 이 자리에 바로 표시됩니다."
     },
@@ -50,8 +50,8 @@
       "discountRate": 45,
       "priceCheckedAt": "2026-12-01",
       "name": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
-      "rating": 4.8,
-      "reviews": 415,
+      "rating": 4.7,
+      "reviews": 421,
       "image": "https://shopping.toss.im/live/temp/2024-10-23/af0ccd09-8226-4b11-8c26-ff28e61f4ebd.jpeg"
     },
     {
@@ -73,7 +73,7 @@
       "priceCheckedAt": "2026-12-01",
       "name": "광천김 곱창 도시락김, 5g, 27봉",
       "rating": 4.7,
-      "reviews": 1929,
+      "reviews": 1930,
       "image": "https://shopping.toss.im/live/taca/ai/NTNmNTJh/Y2Zob2NuWjg5YlAyZExabjNaeGgrWVdjUHc4dEFUeHB3NVR5US9aQlQ3dz0.png",
       "note": "조미김 2위"
     },
@@ -118,7 +118,7 @@
       "priceCheckedAt": "2026-12-01",
       "name": "베베앙 시그니처 물티슈 캡형, 100매, 10팩",
       "rating": 4.8,
-      "reviews": 18576,
+      "reviews": 18577,
       "image": "https://shopping.toss.im/live/temp/2026-06-09/3d168097-a6da-4f99-9e12-5b8d3121e04e.jpeg",
       "note": "유아물티슈 1위"
     },
@@ -164,9 +164,165 @@
       "priceCheckedAt": "2026-12-01",
       "name": "스파클 생수, 무라벨, 2L, 24개",
       "rating": 4.8,
-      "reviews": 97391,
+      "reviews": 97393,
       "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
       "note": "국산생수 4위"
+    },
+    {
+      "id": "coupang-344528374",
+      "shop": "coupang",
+      "product_id": "344528374",
+      "item_id": "25296880895",
+      "vendor_item_id": "3335127006",
+      "url": "https://link.coupang.com/a/i7r1odUny8",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [
+        "골드박스"
+      ],
+      "name": "일리윤 울트라 리페어 바디로션, 528ml, 1개",
+      "price": 12750,
+      "originalPrice": 24900,
+      "discountRate": 48,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 13:35~13:45 KST 판매가·정가·할인율",
+      "rating": 4.8,
+      "reviews": 52118,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1957009326676-89bacc20-56db-4e0c-aae3-6256966f8e8a.jpg",
+      "note": "쿠팡 골드박스 특가"
+    },
+    {
+      "id": "coupang-9354349642",
+      "shop": "coupang",
+      "product_id": "9354349642",
+      "item_id": "27972548084",
+      "vendor_item_id": "94930448028",
+      "url": "https://link.coupang.com/a/i7sbmtqcJo",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [
+        "골드박스"
+      ],
+      "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 1개",
+      "price": 7160,
+      "originalPrice": 21200,
+      "discountRate": 66,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 13:35~13:45 KST 판매가·정가·할인율",
+      "rating": 4.8,
+      "reviews": 22229,
+      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/42211068249280-1ffef9ec-4be9-4981-8d7f-64ab07894bb9.jpg",
+      "note": "쿠팡 골드박스 특가"
+    },
+    {
+      "id": "coupang-307020051",
+      "shop": "coupang",
+      "product_id": "307020051",
+      "item_id": "20484538120",
+      "vendor_item_id": "5375350783",
+      "url": "https://link.coupang.com/a/i7scyd3XvU",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [
+        "골드박스"
+      ],
+      "name": "크리넥스 데코 앤 소프트 화장지 3겹, 37m, 24개입, 1개",
+      "price": 16910,
+      "originalPrice": 22320,
+      "discountRate": 24,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 13:35~13:45 KST 판매가·정가·할인율",
+      "rating": 4.7,
+      "reviews": 316464,
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/13788868253264-bf4b5354-e2d6-4aad-9f3a-047d37cbf888.png",
+      "note": "쿠팡 골드박스 특가"
+    },
+    {
+      "id": "coupang-9371774",
+      "shop": "coupang",
+      "product_id": "9371774",
+      "item_id": "22420087522",
+      "vendor_item_id": "88377301407",
+      "url": "https://link.coupang.com/a/i7sdm0MIYm",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [
+        "골드박스"
+      ],
+      "name": "코카콜라 오리지널, 350ml, 24개",
+      "price": 18980,
+      "originalPrice": 30900,
+      "discountRate": 38,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 13:35~13:45 KST 판매가·정가·할인율",
+      "rating": 4.8,
+      "reviews": 361383,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/45775547563672-e9b83757-fd28-4a5d-92de-7ce0af9bf330.jpg",
+      "note": "쿠팡 골드박스 특가"
+    },
+    {
+      "id": "coupang-166996432",
+      "shop": "coupang",
+      "product_id": "166996432",
+      "item_id": "478240933",
+      "vendor_item_id": "4200250100",
+      "url": "https://link.coupang.com/a/i7sedW10rA",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [
+        "골드박스"
+      ],
+      "name": "곰곰 2026년산 햅쌀 소중한 우리쌀 상등급, 10kg, 1개",
+      "price": 32990,
+      "originalPrice": 42800,
+      "discountRate": 22,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 13:35~13:45 KST 판매가·정가·할인율",
+      "rating": 4.7,
+      "reviews": 656451,
+      "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/104668365196847-23c1fd12-c627-4504-a4a1-15642b9de4bb.jpg",
+      "note": "쿠팡 골드박스 특가"
+    },
+    {
+      "id": "coupang-6784667843",
+      "shop": "coupang",
+      "product_id": "6784667843",
+      "item_id": "21313453066",
+      "vendor_item_id": "93543576920",
+      "url": "https://link.coupang.com/a/i7se1Cgzts",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [
+        "골드박스"
+      ],
+      "name": "피지오겔 데일리 모이스쳐 테라피 마일드 립밤, 혼합색상, 4.2g, 2개",
+      "price": 10220,
+      "originalPrice": 19800,
+      "discountRate": 48,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 13:35~13:45 KST 판매가·정가·할인율",
+      "rating": 4.8,
+      "reviews": 3598,
+      "image": "https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/09/10/9/7/5cf6b30d-c478-4483-aa4d-09d5d63096ca.jpg",
+      "note": "쿠팡 골드박스 특가"
     }
   ],
   "hidden": []
