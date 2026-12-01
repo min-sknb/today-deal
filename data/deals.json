@@ -1,0 +1,553 @@
+{
+  "updatedAt": "2026-12-01T11:39:07+09:00",
+  "source": {
+    "name": "투데모아 토스쇼핑 인기 BEST",
+    "url": "https://todaydeal.brandkr.com/toss/best-selling/",
+    "sourceUpdatedAt": "2026.12.01 11:37 KST"
+  },
+  "shops": {
+    "toss": {
+      "label": "토스쇼핑",
+      "enabled": true
+    },
+    "coupang": {
+      "label": "쿠팡",
+      "enabled": false,
+      "emptyTitle": "쿠팡 특가를 준비하고 있어요",
+      "emptyText": "쿠팡파트너스 상품이 연결되면 이 자리에 바로 표시됩니다."
+    },
+    "naver": {
+      "label": "네이버",
+      "enabled": false,
+      "emptyTitle": "네이버 특가를 준비하고 있어요",
+      "emptyText": "네이버 쇼핑 커넥트 상품이 연결되면 이 자리에 바로 표시됩니다."
+    }
+  },
+  "deals": [
+    {
+      "id": "toss-2533572257",
+      "shop": "toss",
+      "product_id": "2533572257",
+      "name": "오즈랜드 리얼 생감자스틱, 20g, 18봉, 1박스",
+      "price": 6900,
+      "originalPrice": 15900,
+      "discountRate": 56,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.7,
+      "reviews": 1768,
+      "image": "https://shopping.toss.im/live/taca/ai/v2/MWU3ZjEy/Y2VRNW1qTFozck91YkszaEhXbXpjYWFSMXFOVDBsOGVKS1Y2SExWTTk3UT0.png",
+      "url": "https://toss.shopping/t/2533572257",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 1
+    },
+    {
+      "id": "toss-777528209",
+      "shop": "toss",
+      "product_id": "777528209",
+      "name": "쁘띠루쥬 70평량 프리미엄 엠보싱 물티슈 캡형, 72매, 10팩",
+      "price": 10900,
+      "originalPrice": 17900,
+      "discountRate": 39,
+      "badges": [],
+      "rating": 4.7,
+      "reviews": 599,
+      "image": "https://shopping.toss.im/live/taca/ai/NjNhZjI0/ZVlaR004a2tOSlBqZERUVHkyTXp6TTNqTXN5TkV4SU1lY3VGTE1yUGFTYz0.png",
+      "url": "https://toss.shopping/t/777528209",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 2
+    },
+    {
+      "id": "toss-2385516257",
+      "shop": "toss",
+      "product_id": "2385516257",
+      "name": "꿀돼지 삼겹살, 1kg, 3팩",
+      "price": 23900,
+      "originalPrice": 52900,
+      "discountRate": 54,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.4,
+      "reviews": 2058,
+      "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
+      "url": "https://toss.shopping/t/2385516257",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 3
+    },
+    {
+      "id": "toss-2299375421",
+      "shop": "toss",
+      "product_id": "2299375421",
+      "name": "못난이 모짜렐라치즈, 800g, 1개",
+      "price": 11150,
+      "originalPrice": 24900,
+      "discountRate": 55,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.6,
+      "reviews": 1202,
+      "image": "https://shopping.toss.im/live/taca/ai/MWRhMzcw/QUtTenNzMlUyY0tFZ0tsZlNZY0FPeGtlZEJ1YWZIUDFUS3JUUitjdFR4dzg.png",
+      "url": "https://toss.shopping/t/2299375421",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 4
+    },
+    {
+      "id": "toss-130651141",
+      "shop": "toss",
+      "product_id": "130651141",
+      "name": "스파클 생수 무라벨, 500ml, 40병",
+      "price": 6890,
+      "originalPrice": 12000,
+      "discountRate": 42,
+      "badges": [],
+      "rating": 4.8,
+      "reviews": 14577,
+      "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+      "url": "https://toss.shopping/t/130651141",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 5
+    },
+    {
+      "id": "toss-2274662769",
+      "shop": "toss",
+      "product_id": "2274662769",
+      "name": "소소락 시대 순살 돈까스, 130g, 5개",
+      "price": 7900,
+      "originalPrice": 17900,
+      "discountRate": 55,
+      "badges": [
+        "선착순특가",
+        "바로완성"
+      ],
+      "rating": 4.5,
+      "reviews": 387,
+      "image": "https://shopping.toss.im/live/temp/2026-07-08/2d0f1d19-a39d-4ecb-bf56-3837d9f9f8d1.jpeg",
+      "url": "https://toss.shopping/t/2274662769",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 6
+    },
+    {
+      "id": "toss-56324035",
+      "shop": "toss",
+      "product_id": "56324035",
+      "name": "스파클 생수 무라벨, 1L, 36개",
+      "price": 10300,
+      "originalPrice": 18000,
+      "discountRate": 42,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.8,
+      "reviews": 2504,
+      "image": "https://shopping.toss.im/live/temp/2026-03-09/ea1e9597-f8e7-4ba2-8811-35b1e338fafa.jpeg",
+      "url": "https://toss.shopping/t/56324035",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 7
+    },
+    {
+      "id": "toss-2560758099",
+      "shop": "toss",
+      "product_id": "2560758099",
+      "name": "웨이크비 콜드브루 원액 브라질 세하도, 1L, 1병",
+      "price": 5780,
+      "originalPrice": 12900,
+      "discountRate": 55,
+      "badges": [
+        "선착순특가",
+        "후기가 증명"
+      ],
+      "rating": 4.8,
+      "reviews": 5725,
+      "image": "https://shopping.toss.im/live/temp/2026-09-04/32f7cf27-c736-4acc-9c0d-552e882e6102.jpeg",
+      "url": "https://toss.shopping/t/2560758099",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 8
+    },
+    {
+      "id": "toss-179228321",
+      "shop": "toss",
+      "product_id": "179228321",
+      "name": "잘말려 단단한 최상급 무안 일반양파, 소, 5kg, 1박스",
+      "price": 6610,
+      "originalPrice": 22000,
+      "discountRate": 69,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.5,
+      "reviews": 10678,
+      "image": "https://shopping.toss.im/live/taca/ai/N2E0YzY0/VXB3SG1YQ3c1eVlQRFRTSnBZV05tWGpKK0hRUFMxZ1lteEtuTkdERDZtRT0.png",
+      "url": "https://toss.shopping/t/179228321",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 9
+    },
+    {
+      "id": "toss-2714996925",
+      "shop": "toss",
+      "product_id": "2714996925",
+      "name": "서귀포 조생 감귤, 최고15Brix, 10kg, 1개",
+      "price": 11800,
+      "originalPrice": 40000,
+      "discountRate": 70,
+      "badges": [],
+      "rating": 4.3,
+      "reviews": 2623,
+      "image": "https://shopping.toss.im/live/temp/2026-11-12/825daeff-7676-4ebe-9877-62eea3834a46.jpeg",
+      "url": "https://toss.shopping/t/2714996925",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 10
+    },
+    {
+      "id": "toss-120852333",
+      "shop": "toss",
+      "product_id": "120852333",
+      "name": "오즈랜드 우리곡물 크리스피롤 23곡, 660g, 1박스",
+      "price": 8300,
+      "originalPrice": 17800,
+      "discountRate": 53,
+      "badges": [
+        "선착순특가",
+        "당일출발.후기보증"
+      ],
+      "rating": 4.8,
+      "reviews": 15427,
+      "image": "https://shopping.toss.im/live/temp/2025-07-25/7ca9d4c9-fb69-4a3e-bd3d-58c5a6980da7.jpeg",
+      "url": "https://toss.shopping/t/120852333",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 11
+    },
+    {
+      "id": "toss-524191933",
+      "shop": "toss",
+      "product_id": "524191933",
+      "name": "면사랑 얼큰짬뽕수제비, 197g, 6개",
+      "price": 13900,
+      "originalPrice": 24900,
+      "discountRate": 44,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.6,
+      "reviews": 561,
+      "image": "https://shopping.toss.im/live/temp/2025-12-31/0eb86ebe-c5c6-41e4-aa9e-8ded735151da.png",
+      "url": "https://toss.shopping/t/524191933",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 12
+    },
+    {
+      "id": "toss-116781819",
+      "shop": "toss",
+      "product_id": "116781819",
+      "name": "익스트림 슬림쉐이크, 그레인, 45g, 7포, 1세트",
+      "price": 9900,
+      "originalPrice": 35000,
+      "discountRate": 71,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.8,
+      "reviews": 1258,
+      "image": "https://shopping.toss.im/live/temp/2026-10-12/ad5c00c5-8aac-4ca6-96ff-3d1e175352aa.png",
+      "url": "https://toss.shopping/t/116781819",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 13
+    },
+    {
+      "id": "toss-480590587",
+      "shop": "toss",
+      "product_id": "480590587",
+      "name": "이든농수산 자숙 연지홍게, 8kg, 1박스",
+      "price": 18830,
+      "originalPrice": 45000,
+      "discountRate": 58,
+      "badges": [
+        "선착순특가",
+        "8kg 초특가"
+      ],
+      "rating": 4.0,
+      "reviews": 1177,
+      "image": "https://shopping.toss.im/live/taca/ai/ZjRhYzhi/VmhaK0dzSjI1RFcwNVE2ZVEwTUpkWFV2N0xqQ1V5WDVCVzk2cHVnYjlZbz0.png",
+      "url": "https://toss.shopping/t/480590587",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 14
+    },
+    {
+      "id": "toss-2338607205",
+      "shop": "toss",
+      "product_id": "2338607205",
+      "name": "뼈 없는 수비드 순살 통족발, 650g, 2개",
+      "price": 19110,
+      "originalPrice": 27900,
+      "discountRate": 31,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.5,
+      "reviews": 1915,
+      "image": "https://shopping.toss.im/live/taca/ai/ODdmNTY3/QUx0aE5LSGk1c2ptNWJPTmxqc1puamJaTTJ6bEJzYXpScFVOa0VzVzdoWjg.png",
+      "url": "https://toss.shopping/t/2338607205",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 15
+    },
+    {
+      "id": "toss-2251173749",
+      "shop": "toss",
+      "product_id": "2251173749",
+      "name": "아이제나흐 스테넬 양면 도마, 260x365mm, 1개",
+      "price": 9110,
+      "originalPrice": 39900,
+      "discountRate": 77,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.6,
+      "reviews": 454,
+      "image": "https://shopping.toss.im/live/taca/ai/v2/YTVkMTli/QUtsUzhIN1hxdzg4U2w3NFVsK0RwNndHUEh4Qk9VSEhyWVdzSDZHNFVlQmU.png",
+      "url": "https://toss.shopping/t/2251173749",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 16
+    },
+    {
+      "id": "toss-758220523",
+      "shop": "toss",
+      "product_id": "758220523",
+      "name": "한미 완전두유 뼈건강엔 검은콩 고칼슘, 190ml, 32팩",
+      "price": 10980,
+      "originalPrice": 21760,
+      "discountRate": 49,
+      "badges": [
+        "선착순특가",
+        "32팩에 이 가격"
+      ],
+      "rating": 4.8,
+      "reviews": 342,
+      "image": "https://shopping.toss.im/live/taca/ai/v2/ZjM3YTVi/QUplYm1XMWttMW50VWN1Rys4OCt6cmsrVGZ0R1pKWWttc3MwdTBaYTFFQ3Q.png",
+      "url": "https://toss.shopping/t/758220523",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 17
+    },
+    {
+      "id": "toss-104077311",
+      "shop": "toss",
+      "product_id": "104077311",
+      "name": "을지로 연탄불고기식 돼지불고기, 250g, 3개",
+      "price": 10900,
+      "originalPrice": 13000,
+      "discountRate": 16,
+      "badges": [
+        "선착순특가",
+        "오늘만 초특가"
+      ],
+      "rating": 4.5,
+      "reviews": 1481,
+      "image": "https://shopping.toss.im/live/taca/ai/NWQ1N2I4/TXBSeCt3NlEzOGNCSk5acjFBb0UvUDFBQVBuL3diUURwL3J4a3BTL2U4UT0.png",
+      "url": "https://toss.shopping/t/104077311",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 18
+    },
+    {
+      "id": "toss-1918030107",
+      "shop": "toss",
+      "product_id": "1918030107",
+      "name": "앙쥬 노니콜라겐 에멀젼, 210ml, 1개",
+      "price": 4350,
+      "originalPrice": 28000,
+      "discountRate": 84,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.5,
+      "reviews": 485,
+      "image": "https://shopping.toss.im/live/temp/2025-06-19/8bb2ee46-1d13-43b5-9bd9-891b17070d0a.jpeg",
+      "url": "https://toss.shopping/t/1918030107",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 19
+    },
+    {
+      "id": "toss-179228315",
+      "shop": "toss",
+      "product_id": "179228315",
+      "name": "잘말려 단단한 최상급 무안 일반양파, 소, 3kg, 1박스",
+      "price": 5230,
+      "originalPrice": 11000,
+      "discountRate": 52,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.5,
+      "reviews": 2513,
+      "image": "https://shopping.toss.im/live/taca/ai/N2E0YzY0/VXB3SG1YQ3c1eVlQRFRTSnBZV05tWGpKK0hRUFMxZ1lteEtuTkdERDZtRT0.png",
+      "url": "https://toss.shopping/t/179228315",
+      "affiliate": false,
+      "custom": false,
+      "pick": false,
+      "rank": 20
+    },
+    {
+      "id": "pick-2427756971",
+      "shop": "toss",
+      "product_id": "2427756971",
+      "url": "https://toss.shopping/_m/RagsAf3o",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": null,
+      "badges": [
+        "추천픽"
+      ],
+      "name": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
+      "rating": 4.7,
+      "reviews": 410,
+      "image": "https://shopping.toss.im/live/temp/2024-10-23/af0ccd09-8226-4b11-8c26-ff28e61f4ebd.jpeg",
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "pick-54630459",
+      "shop": "toss",
+      "product_id": "54630459",
+      "url": "https://toss.shopping/_m/xyZP9ukt",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": null,
+      "badges": [
+        "추천픽"
+      ],
+      "name": "광천김 곱창 도시락김, 5g, 27봉",
+      "rating": 4.7,
+      "reviews": 1923,
+      "image": "https://shopping.toss.im/live/taca/ai/NTNmNTJh/Y2Zob2NuWjg5YlAyZExabjNaeGgrWVdjUHc4dEFUeHB3NVR5US9aQlQ3dz0.png",
+      "note": "조미김 2위",
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "pick-2718697687",
+      "shop": "toss",
+      "product_id": "2718697687",
+      "url": "https://toss.shopping/_m/5Fi7o2l1",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": null,
+      "badges": [
+        "추천픽"
+      ],
+      "name": "99VITAL 비타민C 3000, 150포, 1개",
+      "rating": 4.7,
+      "reviews": 55,
+      "image": "https://shopping.toss.im/live/temp/2026-11-17/18816713-99c2-4800-b9c1-39b5c13bbcaa.png",
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "pick-83588153",
+      "shop": "toss",
+      "product_id": "83588153",
+      "url": "https://toss.shopping/_m/7zRMp0Kq",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": null,
+      "badges": [
+        "추천픽"
+      ],
+      "name": "베베앙 시그니처 물티슈 캡형, 100매, 10팩",
+      "rating": 4.8,
+      "reviews": 18573,
+      "image": "https://shopping.toss.im/live/temp/2026-06-09/3d168097-a6da-4f99-9e12-5b8d3121e04e.jpeg",
+      "note": "유아물티슈 1위",
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "pick-1980630409",
+      "shop": "toss",
+      "product_id": "1980630409",
+      "url": "https://toss.shopping/_m/Bo9Vl9m6",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": null,
+      "badges": [
+        "추천픽"
+      ],
+      "name": "데데리트 사운드 고양이 부엉이 인형 키링, 1개",
+      "rating": 4.6,
+      "reviews": 14,
+      "image": "https://shopping.toss.im/live/taca/ai/v2/MTY0MmUy/S1dNV1h1YTkyVW8wdFAxaDQ1em1Hc3hTd2kzRWorbFVnbzBCV3REY00xMD0.png",
+      "note": "열쇠고리·키홀더 4위",
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "pick-56199215",
+      "shop": "toss",
+      "product_id": "56199215",
+      "url": "https://toss.shopping/_m/pVWyWlA6",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": null,
+      "badges": [
+        "추천픽"
+      ],
+      "name": "스파클 생수, 무라벨, 2L, 24개",
+      "rating": 4.8,
+      "reviews": 97382,
+      "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
+      "note": "국산생수 4위",
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    }
+  ],
+  "hidden": []
+}

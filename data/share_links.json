@@ -1,0 +1,11 @@
+{
+  "note": "현기 님 토스쇼핑 쉐어링크 목록입니다. 새 링크를 받으면 url만 추가하세요(상품 번호는 자동 확인). 다음 갱신 때 추천픽으로 자동 반영되고, BEST 목록에 그 상품이 들어오면 해당 카드에 그대로 붙습니다. 이 파일의 링크는 갱신 스크립트가 절대 지우거나 바꾸지 않습니다.",
+  "links": [
+    { "url": "https://toss.shopping/_m/RagsAf3o", "product_id": "2427756971" },
+    { "url": "https://toss.shopping/_m/xyZP9ukt", "product_id": "54630459" },
+    { "url": "https://toss.shopping/_m/5Fi7o2l1", "product_id": "2718697687" },
+    { "url": "https://toss.shopping/_m/7zRMp0Kq", "product_id": "83588153" },
+    { "url": "https://toss.shopping/_m/Bo9Vl9m6", "product_id": "1980630409" },
+    { "url": "https://toss.shopping/_m/pVWyWlA6", "product_id": "56199215" }
+  ]
+}

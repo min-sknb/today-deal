@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘특가 픽 · 토스쇼핑 인기 특가 모음</title>
+<meta name="description" content="매일 아침 업데이트되는 토스쇼핑 인기 특가와 할인율 높은 상품을 한눈에. 가격·별점·리뷰를 함께 확인하세요.">
+<meta name="theme-color" content="#0d2340">
+<meta property="og:type" content="website">
+<meta property="og:title" content="오늘특가 픽 · 토스쇼핑 인기 특가 모음">
+<meta property="og:description" content="매일 아침 업데이트되는 토스쇼핑 인기 특가를 한눈에 모았습니다.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://shopping.toss.im" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5a3c'/%3E%3Cpath d='M20 26h24l-2.5 20a4 4 0 0 1-4 3.5H26.5a4 4 0 0 1-4-3.5L20 26z' fill='%23fff'/%3E%3Cpath d='M26 26a6 6 0 0 1 12 0' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#deals">상품 목록으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4.5 8h15l-1.4 11.2A2.6 2.6 0 0 1 15.5 21h-7A2.6 2.6 0 0 1 5.9 19.2L4.5 8Z" fill="#fff"/><path d="M8.6 8V6.6a3.4 3.4 0 0 1 6.8 0V8" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/></svg>
+      </span>
+      <div class="brand-text">
+        <h1 class="brand-title" id="siteTitle">오늘특가 픽</h1>
+        <p class="brand-tagline" id="siteTagline">매일 아침 확인하는 토스쇼핑 인기 특가</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>매일 오전 7시 자동 업데이트</span>
+      <span class="updated-line" id="updatedAt">불러오는 중…</span>
+    </div>
+  </div>
+</header>
+
+<div class="disclosure-bar" role="note">
+  <div class="wrap disclosure-inner">
+    <span class="disclosure-badge">제휴 안내</span>
+    <p id="disclosureText">이 페이지의 일부 링크는 제휴 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
+  </div>
+</div>
+
+<main class="wrap" id="main">
+  <section class="toolbar" aria-label="상품 필터와 검색">
+    <div class="tabs" role="tablist" id="shopTabs">
+      <button class="tab is-active" role="tab" aria-selected="true" data-tab="all">전체 <span class="tab-count" data-count="all"></span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="toss">토스쇼핑 <span class="tab-count" data-count="toss"></span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="pick">추천픽 <span class="tab-count" data-count="pick"></span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="coupang">쿠팡 <span class="tab-count" data-count="coupang"></span></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="naver">네이버 <span class="tab-count" data-count="naver"></span></button>
+    </div>
+    <div class="controls">
+      <div class="search-field">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <label class="sr-only" for="searchInput">상품 검색</label>
+        <input id="searchInput" type="search" placeholder="상품명 검색 (예: 생수, 감귤)" autocomplete="off">
+        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>&times;</button>
+      </div>
+      <div class="sort-field">
+        <label class="sr-only" for="sortSelect">정렬 기준</label>
+        <select id="sortSelect">
+          <option value="popular">인기순</option>
+          <option value="discount">할인율순</option>
+          <option value="reviews">리뷰많은순</option>
+          <option value="price">낮은가격순</option>
+        </select>
+        <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="result-line">
+    <p id="resultCount" class="result-count">상품을 불러오는 중…</p>
+    <p class="source-line" id="sourceLine"></p>
+  </div>
+
+  <section id="deals" class="grid" aria-label="특가 상품 목록" aria-live="polite"></section>
+
+  <div id="emptyState" class="panel empty-panel" hidden>
+    <span class="panel-emoji" aria-hidden="true">🔍</span>
+    <h2 id="emptyTitle">조건에 맞는 상품이 없어요</h2>
+    <p id="emptyText">검색어를 바꾸거나 다른 탭을 눌러 보세요.</p>
+    <button class="ghost-button" id="resetFilters" type="button">필터 초기화</button>
+  </div>
+
+  <section id="shopNotice" class="panel notice-panel" hidden>
+    <div class="notice-head">
+      <span class="notice-badge">준비 중</span>
+      <h2 id="noticeTitle">쿠팡 특가를 준비하고 있어요</h2>
+    </div>
+    <p id="noticeText">쿠팡파트너스 상품이 연결되면 이 자리에 바로 표시됩니다.</p>
+    <ul class="notice-list">
+      <li>이 사이트는 토스쇼핑 인기 상품을 먼저 정리해 보여드립니다.</li>
+      <li>쿠팡·네이버 상품은 제휴 채널이 연결되는 대로 같은 카드 형식으로 추가됩니다.</li>
+      <li>지금은 상단의 <b>토스쇼핑</b>·<b>추천픽</b> 탭에서 특가를 확인하실 수 있어요.</li>
+    </ul>
+  </section>
+
+  <section class="info-strip" aria-label="이용 안내">
+    <div class="info-card">
+      <span class="info-icon" aria-hidden="true">⏰</span>
+      <div>
+        <h3>매일 오전 7시 갱신</h3>
+        <p>토스쇼핑 인기 BEST 목록을 자동으로 받아 가격과 순위를 새로 고칩니다.</p>
+      </div>
+    </div>
+    <div class="info-card">
+      <span class="info-icon" aria-hidden="true">📉</span>
+      <div>
+        <h3>가격은 바뀔 수 있어요</h3>
+        <p>선착순 특가는 일찍 품절되거나 가격이 오를 수 있으니 결제 전 판매처에서 확인하세요.</p>
+      </div>
+    </div>
+    <div class="info-card">
+      <span class="info-icon" aria-hidden="true">🤝</span>
+      <div>
+        <h3>제휴 링크 안내</h3>
+        <p>일부 링크로 구매하시면 저희가 소정의 수수료를 받지만, 결제 금액은 똑같습니다.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <strong id="footerTitle">오늘특가 픽</strong>
+      <p id="footerNote">표시된 가격·재고·배송 조건은 수집 시점 기준이며 실시간으로 바뀔 수 있습니다.</p>
+    </div>
+    <div class="footer-links">
+      <button type="button" class="link-button" data-dialog="termsDialog">이용약관</button>
+      <button type="button" class="link-button" data-dialog="privacyDialog">개인정보처리방침</button>
+      <button type="button" class="link-button" data-scroll-top>맨 위로</button>
+    </div>
+    <p class="footer-disclosure" id="footerDisclosure">이 페이지의 일부 링크는 제휴 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
+    <p class="footer-copy">© <span id="copyYear">2026</span> 오늘특가 픽 · 상품 정보 출처: 토스쇼핑</p>
+  </div>
+</footer>
+
+<dialog id="termsDialog" class="modal">
+  <div class="modal-inner">
+    <div class="modal-head">
+      <h2>이용약관</h2>
+      <button type="button" class="modal-close" data-close aria-label="닫기">&times;</button>
+    </div>
+    <div class="modal-body">
+      <h3>1. 목적 및 서비스 성격</h3>
+      <p>이 사이트는 상품을 직접 판매하는 쇼핑몰이 아니라, 여러 판매처의 특가·인기 상품 정보를 정리해 보여주는 정보 제공 서비스입니다. 상품의 판매·결제·배송·환불은 연결된 판매처에서 진행됩니다.</p>
+
+      <h3>2. 상품 정보와 거래</h3>
+      <ul>
+        <li>표시된 가격·재고·할인·배송 조건은 수집 시점의 정보이며 실시간으로 달라질 수 있습니다.</li>
+        <li>최종 상품 정보와 결제 금액은 구매 전 판매처 페이지에서 확인해야 합니다.</li>
+        <li>주문·결제·배송·교환·환불과 상품 문의는 실제 판매처의 정책과 책임에 따라 처리됩니다.</li>
+      </ul>
+
+      <h3>3. 제휴 링크</h3>
+      <p>일부 구매 링크는 제휴 링크입니다. 이용자가 해당 링크를 통해 구매하면 이 사이트 운영자가 일정 수수료를 받을 수 있으며, 이로 인해 이용자의 구매 가격이 올라가지는 않습니다.</p>
+
+      <h3>4. 정보의 정확성과 책임</h3>
+      <p>정보의 정확성과 최신성을 유지하기 위해 노력하지만, 판매처의 변경·통신 장애·수집 시차로 실제와 차이가 발생할 수 있습니다. 외부 판매처에서 이루어진 거래에 대한 책임은 해당 판매처에 있으며, 관계 법령에 따라 부담해야 하는 책임까지 배제하지 않습니다.</p>
+
+      <h3>5. 권리침해 및 삭제 요청</h3>
+      <p>이미지·상품 정보·게시 내용이 권리를 침해한다고 판단되면 대상 URL과 사유를 알려 주세요. 확인 후 필요한 조치를 진행합니다.</p>
+
+      <h3>6. 약관의 변경</h3>
+      <p>약관이 바뀌면 이 페이지에 시행일과 함께 게시합니다.</p>
+      <p class="modal-updated">시행일: 2026년 12월 1일</p>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="privacyDialog" class="modal">
+  <div class="modal-inner">
+    <div class="modal-head">
+      <h2>개인정보처리방침</h2>
+      <button type="button" class="modal-close" data-close aria-label="닫기">&times;</button>
+    </div>
+    <div class="modal-body">
+      <h3>1. 수집하는 개인정보</h3>
+      <p>이 사이트는 회원가입·주문·결제 기능이 없으며, 이름·연락처·결제 정보를 직접 입력받아 수집하지 않습니다.</p>
+
+      <h3>2. 자동으로 처리될 수 있는 정보</h3>
+      <p>페이지를 제공하는 호스팅 사업자(예: GitHub Pages)가 서비스 제공과 보안을 위해 접속 시각·접속한 페이지·브라우저 정보·IP 주소를 서버 기록으로 처리할 수 있습니다. 이 사이트는 별도의 회원 식별 쿠키나 광고 추적 쿠키를 사용하지 않습니다.</p>
+
+      <h3>3. 이용 목적</h3>
+      <p>서비스 운영, 오류 확인, 방문 통계 등 서비스 제공에 필요한 범위에서만 사용합니다.</p>
+
+      <h3>4. 보유 및 파기</h3>
+      <p>직접 수집하는 개인정보가 없으므로 별도로 보관하는 정보가 없습니다. 호스팅 사업자가 처리하는 접속 기록은 해당 사업자의 정책과 보유 기간을 따릅니다.</p>
+
+      <h3>5. 외부 링크</h3>
+      <p>상품 보기 버튼을 누르면 토스쇼핑 등 외부 판매처로 이동합니다. 이동한 뒤의 정보 처리는 각 판매처의 개인정보처리방침이 적용됩니다.</p>
+
+      <h3>6. 이용자의 권리</h3>
+      <p>직접 수집·보관하는 개인정보가 없어 열람·정정·삭제를 요청할 대상이 제한적입니다. 문의가 있으면 아래 연락처로 알려 주세요.</p>
+
+      <h3>7. 문의처</h3>
+      <p id="privacyContact">문의: 사이트 운영자</p>
+      <p class="modal-updated">시행일: 2026년 12월 1일</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
