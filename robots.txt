@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://min-sknb.github.io/today-deal/sitemap.xml
