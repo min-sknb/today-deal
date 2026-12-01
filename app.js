@@ -216,6 +216,10 @@ function render() {
   if (!DATA) return;
   renderTabs();
 
+  // 토스쇼핑 특가 모음 바로가기(오늘특가·신선식품·뷰티): 토스 계열 탭(전체·토스쇼핑·추천픽)에서만 노출
+  const quickBanners = $("#quickBanners");
+  if (quickBanners) quickBanners.hidden = state.shop === "coupang" || state.shop === "naver";
+
   const base = itemsForCurrentShop();
   const filtered = sortItems(base.filter((item) => matchesQuery(item, state.query.trim())));
 

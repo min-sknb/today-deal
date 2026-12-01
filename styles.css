@@ -285,6 +285,82 @@ button { font-family: inherit; cursor: pointer; }
 .source-line { margin: 0; font-size: 12px; color: var(--muted); }
 .source-line a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 
+/* ---------------------------------------------------------------- 특가 모음 바로가기 */
+.quick-banners {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 18px;
+}
+.quick-banners[hidden] { display: none; }
+
+.quick-banner {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 14px;
+  background: var(--qb-bg, #fff);
+  border: 1px solid var(--qb-line, var(--line));
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.quick-banner:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--qb-accent, var(--navy));
+}
+
+.qb-emoji {
+  flex: 0 0 auto;
+  width: 38px; height: 38px;
+  display: grid; place-items: center;
+  background: #fff;
+  border: 1px solid rgba(13, 35, 64, .07);
+  border-radius: 11px;
+  font-size: 19px;
+  line-height: 1;
+}
+
+.qb-text { flex: 1 1 auto; min-width: 0; display: grid; gap: 2px; }
+.qb-title {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 13.5px; font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -.01em;
+}
+.qb-tag {
+  flex: 0 0 auto;
+  font-size: 10px; font-weight: 700;
+  color: var(--muted);
+  background: rgba(13, 35, 64, .06);
+  border-radius: 5px;
+  padding: 1px 5px;
+}
+.qb-desc {
+  font-size: 11.8px;
+  color: var(--muted);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.qb-arrow { flex: 0 0 auto; width: 16px; height: 16px; color: var(--qb-accent, var(--navy)); }
+
+.quick-banner.is-deal {
+  --qb-bg: linear-gradient(115deg, #fff2ee, #ffffff 70%);
+  --qb-line: #f6d8d0;
+  --qb-accent: var(--coral);
+}
+.quick-banner.is-fresh {
+  --qb-bg: linear-gradient(115deg, #edf8f1, #ffffff 70%);
+  --qb-line: #d5e8db;
+  --qb-accent: #2f8f5b;
+}
+.quick-banner.is-beauty {
+  --qb-bg: linear-gradient(115deg, #f5eeff, #ffffff 70%);
+  --qb-line: #e2d6f4;
+  --qb-accent: #7a4fd0;
+}
+
 /* ---------------------------------------------------------------- 카드 그리드 */
 .grid {
   display: grid;
@@ -612,6 +688,20 @@ button { font-family: inherit; cursor: pointer; }
   .panel { padding: 26px 18px; }
   .result-line { margin-bottom: 12px; }
   .source-line { display: none; }
+  .quick-banners {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin: 0 -16px 14px;
+    padding: 2px 16px 6px;
+  }
+  .quick-banners::-webkit-scrollbar { display: none; }
+  .quick-banner { flex: 0 0 82%; scroll-snap-align: start; padding: 10px 12px; }
+  .qb-emoji { width: 34px; height: 34px; flex-basis: 34px; font-size: 17px; }
+  .qb-title { font-size: 13px; }
+  .qb-desc { font-size: 11.5px; }
 }
 
 @media (max-width: 380px) {

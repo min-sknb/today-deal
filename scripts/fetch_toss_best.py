@@ -350,7 +350,9 @@ def build_deals(best_items, picks, previous):
         card.update(
             {
                 "id": pick["id"],
-                "product_id": pid or pick.get("product_id"),
+                # 상품번호는 현기 님 쉐어링크가 열리는 상품을 그대로 둔다
+                # (BEST 목록이 같은 이름의 다른 판매상품 번호로 잡히는 경우가 있음)
+                "product_id": pick.get("product_id") or pid,
                 "name": item.get("name") or pick.get("name"),
                 "url": pick["url"],
                 "affiliate": True,

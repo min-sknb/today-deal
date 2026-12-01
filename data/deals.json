@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T13:37:32+09:00",
+  "updatedAt": "2026-12-01T21:45:25+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 인기 BEST",
     "url": "https://todaydeal.brandkr.com/toss/best-selling/",
-    "sourceUpdatedAt": "2026.12.01 13:31 KST"
+    "sourceUpdatedAt": "2026.12.01 21:01 KST"
   },
   "stats": {
     "bestTotal": 20,
-    "bestLinked": 0,
-    "unlinkedBestCount": 20,
-    "tossTotal": 6,
-    "affiliateTotal": 12
+    "bestLinked": 6,
+    "unlinkedBestCount": 14,
+    "tossTotal": 12,
+    "affiliateTotal": 18
   },
   "shops": {
     "toss": {
@@ -33,6 +33,131 @@
   },
   "deals": [
     {
+      "id": "pick-2385516257",
+      "shop": "toss",
+      "product_id": "2385516257",
+      "name": "꿀돼지 삼겹살, 1kg, 3팩",
+      "price": 23900,
+      "originalPrice": 52900,
+      "discountRate": 54,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.4,
+      "reviews": 2059,
+      "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
+      "url": "https://toss.shopping/_m/nQKqxiMB",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": 2
+    },
+    {
+      "id": "pick-2299375421",
+      "shop": "toss",
+      "product_id": "2299375421",
+      "name": "못난이 모짜렐라치즈, 800g, 1개",
+      "price": 11150,
+      "originalPrice": 24900,
+      "discountRate": 55,
+      "badges": [
+        "선착순특가"
+      ],
+      "rating": 4.6,
+      "reviews": 1203,
+      "image": "https://shopping.toss.im/live/taca/ai/MWRhMzcw/QUtTenNzMlUyY0tFZ0tsZlNZY0FPeGtlZEJ1YWZIUDFUS3JUUitjdFR4dzg.png",
+      "url": "https://toss.shopping/_m/d0ES9nl9",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": 3,
+      "note": "프레시치즈 3위"
+    },
+    {
+      "id": "pick-130651141",
+      "shop": "toss",
+      "product_id": "130651141",
+      "name": "스파클 생수 무라벨, 500ml, 40병",
+      "price": 6890,
+      "originalPrice": 12000,
+      "discountRate": 42,
+      "badges": [
+        "추천픽"
+      ],
+      "rating": 4.8,
+      "reviews": 14614,
+      "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+      "url": "https://toss.shopping/_m/zACac4L2",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": 5,
+      "note": "국산생수 1위"
+    },
+    {
+      "id": "pick-120852333",
+      "shop": "toss",
+      "product_id": "120852333",
+      "name": "오즈랜드 우리곡물 크리스피롤 23곡, 660g, 1박스",
+      "price": 8300,
+      "originalPrice": 17800,
+      "discountRate": 53,
+      "badges": [
+        "선착순특가",
+        "당일출발.후기보증"
+      ],
+      "rating": 4.8,
+      "reviews": 15437,
+      "image": "https://shopping.toss.im/live/temp/2025-07-25/7ca9d4c9-fb69-4a3e-bd3d-58c5a6980da7.jpeg",
+      "url": "https://toss.shopping/_m/p5U4sA0s",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": 10,
+      "note": "스틱·빼빼로·막대과자 1위"
+    },
+    {
+      "id": "pick-2702578577",
+      "shop": "toss",
+      "product_id": "2702578577",
+      "name": "제주 타이벡 감귤, 중대, 3kg, 1박스",
+      "price": 5900,
+      "originalPrice": 20000,
+      "discountRate": 70,
+      "badges": [
+        "추천픽"
+      ],
+      "rating": 3.4,
+      "reviews": 4078,
+      "image": "https://shopping.toss.im/live/temp/2026-01-27/e9b57a5a-52df-4b42-954f-e9411e7586eb.png",
+      "url": "https://toss.shopping/_m/7SMwqB0n",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": 11
+    },
+    {
+      "id": "pick-104077311",
+      "shop": "toss",
+      "product_id": "104077311",
+      "name": "을지로 연탄불고기식 돼지불고기, 250g, 3개",
+      "price": 10900,
+      "originalPrice": 13000,
+      "discountRate": 16,
+      "badges": [
+        "선착순특가",
+        "오늘만 초특가"
+      ],
+      "rating": 4.5,
+      "reviews": 1482,
+      "image": "https://shopping.toss.im/live/taca/ai/NWQ1N2I4/TXBSeCt3NlEzOGNCSk5acjFBb0UvUDFBQVBuL3diUURwL3J4a3BTL2U4UT0.png",
+      "url": "https://toss.shopping/_m/zmyfdW54",
+      "affiliate": true,
+      "custom": true,
+      "pick": true,
+      "rank": 17
+    },
+    {
       "id": "pick-2427756971",
       "shop": "toss",
       "product_id": "2427756971",
@@ -51,7 +176,7 @@
       "priceCheckedAt": "2026-12-01",
       "name": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
       "rating": 4.7,
-      "reviews": 421,
+      "reviews": 601,
       "image": "https://shopping.toss.im/live/temp/2024-10-23/af0ccd09-8226-4b11-8c26-ff28e61f4ebd.jpeg"
     },
     {
@@ -73,7 +198,7 @@
       "priceCheckedAt": "2026-12-01",
       "name": "광천김 곱창 도시락김, 5g, 27봉",
       "rating": 4.7,
-      "reviews": 1930,
+      "reviews": 2125,
       "image": "https://shopping.toss.im/live/taca/ai/NTNmNTJh/Y2Zob2NuWjg5YlAyZExabjNaeGgrWVdjUHc4dEFUeHB3NVR5US9aQlQ3dz0.png",
       "note": "조미김 2위"
     },
@@ -118,7 +243,7 @@
       "priceCheckedAt": "2026-12-01",
       "name": "베베앙 시그니처 물티슈 캡형, 100매, 10팩",
       "rating": 4.8,
-      "reviews": 18577,
+      "reviews": 18601,
       "image": "https://shopping.toss.im/live/temp/2026-06-09/3d168097-a6da-4f99-9e12-5b8d3121e04e.jpeg",
       "note": "유아물티슈 1위"
     },
@@ -164,7 +289,7 @@
       "priceCheckedAt": "2026-12-01",
       "name": "스파클 생수, 무라벨, 2L, 24개",
       "rating": 4.8,
-      "reviews": 97393,
+      "reviews": 97445,
       "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
       "note": "국산생수 4위"
     },
