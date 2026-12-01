@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:45:15+09:00",
+  "updatedAt": "2026-12-01T12:46:34+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 인기 BEST",
@@ -10,6 +10,7 @@
     "bestTotal": 20,
     "bestLinked": 0,
     "unlinkedBestCount": 20,
+    "tossTotal": 6,
     "affiliateTotal": 6
   },
   "shops": {
