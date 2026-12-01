@@ -1,11 +1,65 @@
 {
-  "note": "현기 님 토스쇼핑 쉐어링크 목록입니다. 새 링크를 받으면 url만 추가하세요(상품 번호는 자동 확인). 다음 갱신 때 추천픽으로 자동 반영되고, BEST 목록에 그 상품이 들어오면 해당 카드에 그대로 붙습니다. 이 파일의 링크는 갱신 스크립트가 절대 지우거나 바꾸지 않습니다.",
+  "note": "현기 님 토스쇼핑 쉐어링크 목록입니다. 새 링크를 받으면 url만 추가하세요(상품 번호는 자동 확인). 다음 갱신 때 추천픽으로 자동 반영되고, BEST 목록에 그 상품이 들어오면 해당 카드에 그대로 붙습니다. 이 파일의 링크는 갱신 스크립트가 절대 지우거나 바꾸지 않습니다. price 가 적힌 항목은 갱신 스크립트가 priceManual 로 보고 비우지 않습니다(BEST 목록에 같은 상품이 있으면 그날 수집가가 우선).",
   "links": [
-    { "url": "https://toss.shopping/_m/RagsAf3o", "product_id": "2427756971" },
-    { "url": "https://toss.shopping/_m/xyZP9ukt", "product_id": "54630459" },
-    { "url": "https://toss.shopping/_m/5Fi7o2l1", "product_id": "2718697687" },
-    { "url": "https://toss.shopping/_m/7zRMp0Kq", "product_id": "83588153" },
-    { "url": "https://toss.shopping/_m/Bo9Vl9m6", "product_id": "1980630409" },
-    { "url": "https://toss.shopping/_m/pVWyWlA6", "product_id": "56199215" }
+    {
+      "url": "https://toss.shopping/_m/RagsAf3o",
+      "product_id": "2427756971",
+      "price": 13900,
+      "originalPrice": 25500,
+      "discountRate": 45,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "딜바고(dealbago.com/toss/2415668793) 2026-12-01 기록 · 11/30 하루특가 11,900원 → 12/01 13,900원(정가 25,500원, 45%)"
+    },
+    {
+      "url": "https://toss.shopping/_m/xyZP9ukt",
+      "product_id": "54630459",
+      "price": 14900,
+      "originalPrice": null,
+      "discountRate": null,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "딜바고(dealbago.com/toss/2690214789, 리뷰 1,925개 일치) 12/01 14,900원 + 세이보 12/01 인기 BEST 1위 14,900원(구매링크가 상품 54630459로 연결됨). 정가·할인율은 확인되지 않아 비움"
+    },
+    {
+      "url": "https://toss.shopping/_m/5Fi7o2l1",
+      "product_id": "2718697687",
+      "price": 9900,
+      "originalPrice": null,
+      "discountRate": null,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "토스쇼핑은 웹에 가격을 노출하지 않고 가격 추적 사이트에도 등록 전 → 제조사 공식몰(99vital.co.kr 상품번호 72) 9,900원 + 쿠팡(위하다글로벌 판매) 9,900원으로 확인. 토스 판매가 자체는 확인 불가라 정가·할인율은 비움"
+    },
+    {
+      "url": "https://toss.shopping/_m/7zRMp0Kq",
+      "product_id": "83588153",
+      "price": 11400,
+      "originalPrice": 22300,
+      "discountRate": 48,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "딜바고(dealbago.com/toss/13017669) 2026-12-01 기준 11,400원 · 랭킹박스 현재가 11,400원(정가 22,300원, 48%) · 리뷰 18,566개로 이 상품과 일치"
+    },
+    {
+      "url": "https://toss.shopping/_m/Bo9Vl9m6",
+      "product_id": "1980630409",
+      "price": 6900,
+      "originalPrice": 8000,
+      "discountRate": 13,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "랭킹박스(rankingbox.kr/toss/1969818663) 현재 6,900원(정가 8,000원, 13% 할인) · 리뷰 14개·평점 4.6·키홀더 4위로 이 상품과 일치"
+    },
+    {
+      "url": "https://toss.shopping/_m/pVWyWlA6",
+      "product_id": "56199215",
+      "price": 11400,
+      "originalPrice": 20000,
+      "discountRate": 43,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "priceSource": "싸당께 12/01 생필품 특가 '토스 하루특가 11,400원(정가 20,000원, 43%)' — 구매링크가 상품 56199215로 연결됨. 하루특가라 12/02 이후 13,480원(32%)대로 돌아갈 수 있음"
+    }
   ]
 }

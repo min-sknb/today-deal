@@ -250,9 +250,23 @@ def build_picks(previous_items):
             item["hidden"] = True
         # 수기로 넣은 가격만 유지한다(자동 수집값은 BEST 목록에서 새로 채우므로 여기서 이어받지 않음)
         if old.get("priceManual"):
-            for key in ("priceManual", "price", "originalPrice", "discountRate"):
+            for key in (
+                "priceManual",
+                "price",
+                "originalPrice",
+                "discountRate",
+                "priceCheckedAt",
+            ):
                 if key in old:
                     item[key] = old[key]
+        # share_links.json 에 적어 둔 가격이 있으면 그 값을 우선한다(사람이 확인한 실제 판매가)
+        if isinstance(link.get("price"), (int, float)):
+            item["priceManual"] = True
+            item["price"] = int(link["price"])
+            item["originalPrice"] = link.get("originalPrice")
+            item["discountRate"] = link.get("discountRate")
+            if link.get("priceCheckedAt"):
+                item["priceCheckedAt"] = link["priceCheckedAt"]
         if pid:
             try:
                 meta = fetch_product_meta(pid)
@@ -354,6 +368,18 @@ def build_deals(best_items, picks, previous):
         for key in ("rating", "reviews", "image"):
             if not card.get(key) and pick.get(key):
                 card[key] = pick[key]
+        # BEST 목록에 가격이 없을 때만 확인해 둔 가격으로 메운다
+        # (BEST 값이 있으면 그날 수집가를 그대로 쓰고, 없으면 빈칸 대신 수기 가격을 노출)
+        if card.get("price") is None and pick.get("price") is not None:
+            for key in (
+                "price",
+                "originalPrice",
+                "discountRate",
+                "priceManual",
+                "priceCheckedAt",
+            ):
+                if key in pick:
+                    card[key] = pick[key]
         matched.add(pick["id"])
         deals.append(card)
 
