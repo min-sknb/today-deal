@@ -1,0 +1,56 @@
+{
+  "updatedAt": "2026-12-01T23:20:29+09:00",
+  "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
+  "items": [
+    {
+      "id": "naver-63e47bdd60",
+      "shop": "naver",
+      "product_id": null,
+      "name": "더후 립세린",
+      "url": "https://naver.me/xXniStpH",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": 39900,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "coupang-399f1338c1",
+      "shop": "coupang",
+      "product_id": null,
+      "name": "일리윤 바디로션",
+      "url": "https://link.coupang.com/a/i75vFq7xRY",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": 15120,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-01",
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "naver-6fee895e92",
+      "shop": "naver",
+      "product_id": null,
+      "name": "이름만",
+      "url": "",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    }
+  ],
+  "removed": []
+}
