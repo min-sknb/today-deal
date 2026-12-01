@@ -1,0 +1,71 @@
+# 이 파일은 GitHub Actions로 스스로 갱신하고 싶을 때 쓰는 워크플로 원본입니다.
+# Pickle GitHub 연결에는 workflows 쓰기 권한이 없어 저장소의 .github/workflows/ 로 바로 올릴 수 없습니다.
+# GitHub 웹에서 .github/workflows/update-deals.yml 파일을 새로 만들고 이 내용을 그대로 붙여넣으면
+# 매일 07:00 KST 자동 갱신이 GitHub 쪽에서 돌아갑니다. (그 전까지는 Pickle 예약 작업이 대신 갱신합니다.)
+name: 상품 정보 갱신 (매일 07:00 KST)
+
+on:
+  schedule:
+    # GitHub Actions 의 cron 은 UTC 기준입니다. 22:00 UTC = 다음 날 07:00 KST
+    - cron: "0 22 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "data/share_links.json"
+      - "index.html"
+      - "styles.css"
+      - "app.js"
+      - "config.json"
+      - ".github/workflows/update-deals.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v4
+
+      - name: 파이썬 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 상품 데이터 갱신
+        run: python scripts/fetch_toss_best.py
+
+      - name: 바뀐 내용 저장
+        run: |
+          git config user.name "today-deal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if git diff --quiet -- data/deals.json; then
+            echo "변경 없음"
+          else
+            git add data/deals.json
+            git commit -m "chore: 특가 목록 갱신 $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M KST') [skip ci]"
+            git push
+          fi
+
+      - name: GitHub Pages 설정
+        uses: actions/configure-pages@v5
+
+      - name: 배포 파일 묶기
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: 배포
+        id: deployment
+        uses: actions/deploy-pages@v4

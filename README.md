@@ -34,26 +34,36 @@ python3 -m http.server 8765
 # 브라우저에서 http://localhost:8765 접속
 ```
 
-## GitHub Pages에 올리기
+## 배포 상태 (2026-12-01 기준)
 
-1. GitHub에 새 저장소를 만듭니다(Public 권장).
-2. 이 폴더의 **안쪽 내용물 전체**를 저장소 최상단에 올립니다.
-   (`.github`, `.nojekyll` 처럼 점으로 시작하는 파일도 반드시 포함)
-3. 저장소 **Settings → Pages → Build and deployment → Source: GitHub Actions** 로 바꿉니다.
-4. **Actions** 탭에서 `상품 정보 갱신 (매일 07:00 KST)` 워크플로를 한 번 수동 실행(`Run workflow`)하면
-   데이터가 새로 받아지고 사이트가 배포됩니다.
+- **사이트**: https://min-sknb.github.io/today-deal/
+- **저장소**: https://github.com/min-sknb/today-deal (Public)
+- **Pages 설정**: `Deploy from a branch` → `gh-pages` 브랜치 `/` (build_type: legacy)
+- `main` 과 `gh-pages` 는 항상 같은 내용입니다. 사이트가 서비스되는 쪽은 `gh-pages` 입니다.
 
-> 사이트를 저장소 하위 폴더에 두었다면 워크플로의 `upload-pages-artifact` 단계 `path:` 값을
-> 그 폴더로 바꿔 주세요. (예: `path: ./work/today-deal-site`)
+### 왜 GitHub Actions 를 쓰지 않나
+
+Pickle GitHub 연결(깃허브 앱)에는 `workflows`·`pages` 쓰기 권한이 없어서
+`.github/workflows/update-deals.yml` 을 푸시하면
+`refusing to allow a GitHub App to create or update workflow ... without 'workflows' permission`
+으로 거부되고, Pages 설정 API 도 403 이 납니다. 그래서 Pages 는 브랜치 배포로 켰고(그 브랜치를 푸시하면 자동 활성화됨),
+매일 갱신은 GitHub Actions 대신 Pickle 예약 작업이 `scripts/daily_update.sh` 로 처리합니다.
 
 ## 매일 자동 갱신
 
-`.github/workflows/update-deals.yml`
+`scripts/daily_update.sh` (Pickle 예약 작업 `🛒 오늘특가 픽 데이터 갱신` 이 매일 07:20 KST 실행)
 
-- 매일 **22:00 UTC = 07:00 KST** 에 `scripts/fetch_toss_best.py` 를 실행합니다.
-- 상품명·할인가·정가·할인율·배지·별점·리뷰 수·썸네일을 다시 받아 `data/deals.json` 을 새로 쓰고,
-  바뀐 내용이 있으면 자동 커밋 후 Pages로 다시 배포합니다.
-- 로컬에서 미리 확인: `python3 scripts/fetch_toss_best.py --dry-run`
+1. `scripts/fetch_toss_best.py` 로 상품 데이터를 새로 받고
+2. 바뀐 내용을 커밋해 `main`·`gh-pages` 에 푸시하고
+3. `https://min-sknb.github.io/today-deal/` 이 200이고 배포된 `updatedAt` 이 방금 값과 같아질 때까지 확인합니다.
+
+로컬에서 미리 확인: `python3 scripts/fetch_toss_best.py --dry-run`
+
+### GitHub 쪽에서 직접 갱신하고 싶다면
+
+`deploy/update-deals.yml` 을 GitHub 웹에서 `.github/workflows/update-deals.yml` 로 새로 만들어
+내용을 그대로 붙여넣으면 매일 07:00 KST 에 GitHub Actions 가 갱신합니다.
+(이때는 저장소 Settings → Pages → Source 를 `GitHub Actions` 로 바꾸면 됩니다.)
 
 ### 링크 처리 원칙
 
