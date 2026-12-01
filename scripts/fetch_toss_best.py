@@ -642,13 +642,25 @@ def build(collected, previous, link_stats=None):
         if item.get("shop") and item.get("shop") != "toss" and item.get("affiliate")
     ]
     if keep:
-        print(f"[유지] 다른 판매처 제휴 상품 {len(keep)}개")
+        by_shop = {}
+        for item in keep:
+            by_shop[item.get("shop")] = by_shop.get(item.get("shop"), 0) + 1
+        print(f"[유지] 다른 판매처 제휴 상품 {len(keep)}개 "
+              f"({', '.join(f'{k} {v}개' for k, v in by_shop.items())})")
     visible.extend(keep)
 
     sections = {}
     for card in visible:
         label = card.get("sectionLabel") or "기타"
         sections[label] = sections.get(label, 0) + 1
+
+    # 쿠팡·네이버 요약 지표(개수·수집 시각)는 이 스크립트가 만들지 않으므로 이전 값을 이어받는다
+    prev_stats = previous.get("stats") or {}
+    carried = {
+        key: prev_stats.get(key)
+        for key in ("coupangTotal", "coupangUpdatedAt", "naverTotal", "naverUpdatedAt")
+        if prev_stats.get(key) is not None
+    }
 
     stats = {
         "collectedTotal": len(collected),
@@ -660,7 +672,11 @@ def build(collected, previous, link_stats=None):
         "tossTotal": len([d for d in visible if d.get("shop") == "toss"]),
         "affiliateTotal": len(visible),
         "sections": sections,
+        **carried,
     }
+    naver_total = len([d for d in visible if d.get("shop") == "naver"])
+    if naver_total:
+        stats["naverTotal"] = naver_total
     if link_stats:
         stats["linkApi"] = {
             "issued": link_stats.get("issued"),

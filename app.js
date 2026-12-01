@@ -3,8 +3,8 @@
 
 const DEFAULT_CONFIG = {
   title: "오늘특가 픽",
-  tagline: "매일 아침 확인하는 토스쇼핑·쿠팡 인기 특가",
-  disclosure: "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 토스쇼핑 쉐어링크 활동으로도 일정액의 수수료를 제공받으며, 구매 가격에는 영향이 없습니다.",
+  tagline: "매일 아침 확인하는 토스쇼핑·쿠팡·네이버 인기 특가",
+  disclosure: "이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 토스쇼핑 쉐어링크 활동으로도 일정액의 수수료를 제공받으며, 구매 가격에는 영향이 없습니다.",
   priceUnknownLabel: "가격은 링크에서 확인",
   footerNote: "표시된 가격·재고·배송 조건은 수집 시점 기준이며 실시간으로 바뀔 수 있습니다. 구매 전 판매처 페이지에서 꼭 확인해 주세요.",
   contactEmail: ""
@@ -73,7 +73,7 @@ async function loadData() {
 }
 
 function applyConfig() {
-  document.title = `${CONFIG.title} · 토스쇼핑·쿠팡 인기 특가 모음`;
+  document.title = `${CONFIG.title} · 토스쇼핑·쿠팡·네이버 인기 특가 모음`;
   $("#siteTitle").textContent = CONFIG.title;
   $("#siteTagline").textContent = CONFIG.tagline;
   $("#footerTitle").textContent = CONFIG.title;
@@ -268,6 +268,14 @@ function renderMeta() {
   $("#updatedAt").textContent = updated ? `최종 업데이트 ${updated}` : "";
   const line = $("#sourceLine");
   if (!line) return;
+  // 네이버 탭에서는 네이버 쇼핑 커넥트에서 발급한 링크의 수집 시점을 보여준다
+  if (state.shop === "naver" && (DATA?.deals || []).some((d) => d.shop === "naver")) {
+    const stamp = formatDateTime(DATA?.stats?.naverUpdatedAt || DATA?.updatedAt);
+    line.innerHTML = `출처: <a href="https://brandconnect.naver.com/" target="_blank" rel="noopener noreferrer">네이버 쇼핑 커넥트</a>${
+      stamp ? ` · 수집 ${escapeHtml(stamp)}` : ""
+    }`;
+    return;
+  }
   // 쿠팡 탭에서는 토스쇼핑 출처가 아니라 쿠팡파트너스 골드박스 수집 시점을 보여준다
   if (state.shop === "coupang" && (DATA?.deals || []).some((d) => d.shop === "coupang")) {
     const stamp = formatDateTime(DATA?.stats?.coupangUpdatedAt || DATA?.updatedAt);
