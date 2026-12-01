@@ -1,19 +1,23 @@
 {
-  "collectedAt": "2026-12-01 22:50 KST",
-  "source": "https://partners.coupang.com/#affiliate/ws/best/goldbox (골드박스 20건 목록) + 링크 생성 화면",
+  "collectedAt": "2026-12-01 23:05 KST",
+  "source": "https://partners.coupang.com/#affiliate/ws/best/goldbox (골드박스 20건 목록) → 각 상품 '링크 생성' 화면",
   "partnerId": "AF2687507",
+  "excludedExisting": ["일리윤 바디로션", "퍼실 세탁세제", "크리넥스 화장지", "코카콜라", "곰곰 우리쌀", "피지오겔 립밤"],
+  "skipped": ["[양양] 플럼바고", "[평창] 모나 용평리조트"],
   "items": [
-    {
-      "rank": 5,
-      "product_id": "8595678254",
-      "item_id": "19790394966",
-      "vendor_item_id": "86262117317",
-      "name": "미스터추추 강아지 배변패드 무향 45g, 50개입, 4개",
-      "price": 27620,
-      "originalPrice": 40900,
-      "discountRate": 32,
-      "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/306796881428709-07a0260b-af81-46e2-a1c0-14cf9b45bdd1.jpg",
-      "url": "https://link.coupang.com/a/i75tMliM7U"
-    }
+    {"grid":"5","product_id":"8595678254","item_id":"19790394966","vendor_item_id":"86262117317","name":"미스터추추 강아지 배변패드 무향 45g, 50개입, 4개","price":27620,"originalPrice":40900,"discountRate":32,"image":"https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/306796881428709-07a0260b-af81-46e2-a1c0-14cf9b45bdd1.jpg","url":"https://link.coupang.com/a/i75tMliM7U"},
+    {"grid":"6","product_id":"9015937573","item_id":"26431487330","vendor_item_id":"93407256243","name":"뉴에라 아동용 MLB 빅로고 후디 LA 다저스","price":19900,"originalPrice":79000,"discountRate":74,"image":"https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/08/25/11/4/8d4f5662-bb0e-452b-a915-8d3ae5760738.jpg","url":"https://link.coupang.com/a/i75vFq7xRY"},
+    {"grid":"7","product_id":"9394666815","item_id":"28085032329","vendor_item_id":"94208637832","name":"[공식몰] WHIFF 위프 탈취제 화장실 집안 방 홀애비 실내 악취 냄새 탈취제 제거제 편백 오일 함유 300g, 300ml, 2개","price":29900,"originalPrice":37900,"discountRate":21,"image":"https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/images/214dfe6b-e89a-477a-a9a8-887366def78412773470926396262211.png","url":"https://link.coupang.com/a/i75xZHBBAW"},
+    {"grid":"8","product_id":"9223224872","item_id":"27257109657","vendor_item_id":"93246276446","name":"쏘픽 일회용 마스크 대형, 50매입, 2개, 화이트","price":4670,"originalPrice":12000,"discountRate":61,"image":"https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1777280912869422-f7d4a0fb-bb17-4ae2-8cf2-17544dd45c91.jpg","url":"https://link.coupang.com/a/i75zdFChNc"},
+    {"grid":"9","product_id":"8166599379","item_id":"23304742614","vendor_item_id":"90336772549","name":"피죤 건조기용 오리지널 드라이시트 섬유유연제 옐로미모사 본품, 120개입, 1개","price":7970,"originalPrice":21000,"discountRate":62,"image":"https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/454988473085748-275c2c41-6e01-499d-9b78-5091937a0790.png","url":"https://link.coupang.com/a/i75z4dDR7c"},
+    {"grid":"11","product_id":"6956566517","item_id":"20269452960","vendor_item_id":"87356635257","name":"곰곰 고소한 보리차 무라벨, 12개, 1.5L","price":10330,"originalPrice":24000,"discountRate":56,"image":"https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/44017695813525-8aeb99df-6f10-466f-b553-6f11ec21c2ff.jpg","url":"https://link.coupang.com/a/i75BdkqDVQ"},
+    {"grid":"12","product_id":"9066566956","item_id":"26625392899","vendor_item_id":"94484025626","name":"Seonsi 크리스피 4 in 1 포터블 글라스 쿠킹 시스템 에어프라이어 세트 4L+1.5L, 그레이, AF531T","price":89900,"originalPrice":173000,"discountRate":48,"image":"https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/5f00/dc9a2eccb5b633859f07f007cfbf560f7e9f9315310984e157be411dedd4.png","url":"https://link.coupang.com/a/i75BUjw2pM"},
+    {"grid":"13","product_id":"8106313335","item_id":"19704418892","vendor_item_id":"90861669040","name":"파워에이드 퍼플스톰, 600ml, 20개","price":15800,"originalPrice":30400,"discountRate":48,"image":"https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5392629616744-370c312d-9587-4e93-8cc4-572119bb16fc.jpg","url":"https://link.coupang.com/a/i75CIVOau4"},
+    {"grid":"14","product_id":"8466035425","item_id":"24495587313","vendor_item_id":"91508759661","name":"리벤스 퓨어워터 아기물티슈 엠보싱 캡형, 50g, 100매, 10개","price":8980,"originalPrice":18900,"discountRate":52,"image":"https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/21318199188004-9a5117d7-1a2a-4721-8a20-1f1e8a74e5d1.jpg","url":"https://link.coupang.com/a/i75Dv4oRzw"},
+    {"grid":"15","product_id":"183396161","item_id":"23914456986","vendor_item_id":"90936781966","name":"인룸 플레인 소프트 러그","price":14800,"originalPrice":33000,"discountRate":55,"image":"https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/hwj6rrnr/ddbf7db1805143e887bea001b0b9f579.jpg","url":"https://link.coupang.com/a/i75Eecdn64"},
+    {"grid":"16","product_id":"9531514933","item_id":"28425125257","vendor_item_id":"95376106284","name":"피지 모락셀라 실내건조 섬유유연제 뽀송한 코튼향, 1개, 2L","price":12900,"originalPrice":20930,"discountRate":38,"image":"https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/51426161512551-b1f64f16-4f72-43b6-87a9-b9a03ff8419c.jpg","url":"https://link.coupang.com/a/i75EWKFBYW"},
+    {"grid":"17","product_id":"5221721596","item_id":"20914116725","vendor_item_id":"87981035302","name":"필립스 SkinIQ 5000 시리즈 전기면도기, S5887/29, 카본 그레이","price":109000,"originalPrice":119000,"discountRate":8,"image":"https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/413910405199822-2de5fc12-5a00-49c3-af64-5c636d5f86b6.jpg","url":"https://link.coupang.com/a/i75FDxv4Ka"},
+    {"grid":"18","product_id":"7925483056","item_id":"21787007370","vendor_item_id":"88835705792","name":"팬톤 PD 22.5W 초고속충전 대용량 케이블 일체형 미러 보조배터리 10000mAh PGB-20, Lily Cream","price":17900,"originalPrice":24900,"discountRate":28,"image":"https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/b06f/01714f83bbddd22c6286effdd9633f4f1a25ae6de5a7637d78323537d13d.jpg","url":"https://link.coupang.com/a/i75GAfD0Nw"},
+    {"grid":"20","product_id":"78474819","item_id":"20002267235352","vendor_item_id":"70000322679928","name":"[사천] 아르떼리조트 스파&풀빌라 ★다신없을 단 하루 단독 특가★","price":75650,"originalPrice":269000,"discountRate":71,"image":"https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/travel_reactor/travelSeller/hotel/A00146184/4aadced1-c21c-4a45-86f4-195a71bdd355.jpg","url":"https://link.coupang.com/a/i75HtRkeUm","travel":true}
   ]
 }
