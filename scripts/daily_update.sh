@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 오늘특가 픽 — 매일 데이터 갱신 + GitHub push + 배포 확인
 # 사용: bash scripts/daily_update.sh
-# 동작: 토스쇼핑 BEST 수집 → data/deals.json 갱신 → main·gh-pages 브랜치 push
+# 동작: 투데모아 토스쇼핑 목록 5종 수집 → 쉐어링크 발급 → data/deals.json 갱신 → main·gh-pages 브랜치 push
 #       → https://min-sknb.github.io/today-deal/ 이 200이고 갱신 시각이 반영될 때까지 확인
 set -uo pipefail
 
@@ -11,7 +11,7 @@ GIT_ID=(-c user.name="min-sknb" -c user.email="min.sknb@gmail.com")
 
 cd "$REPO_DIR" || { echo "[실패] 저장소 폴더 없음: $REPO_DIR"; exit 2; }
 
-echo "[1/5] 상품 데이터 수집"
+echo "[1/5] 투데모아 토스쇼핑 5개 코너 수집 + 쉐어링크 발급"
 if ! python3 scripts/fetch_toss_best.py; then
   echo "[실패] 수집 스크립트 오류 — 사이트는 이전 데이터로 유지됨"
   exit 3
