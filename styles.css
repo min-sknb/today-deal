@@ -697,7 +697,7 @@ button { font-family: inherit; cursor: pointer; }
 /* ---------------------------------------------------------------- 반응형 */
 @media (max-width: 1000px) {
   .filter-row-top { grid-template-columns: 40px minmax(0, 1fr); }
-  .filter-row-top .controls { grid-column: 1 / -1; justify-content: stretch; margin-top: 2px; }
+  .filter-row-top .controls { grid-column: 1 / -1; order: -1; justify-content: stretch; margin-bottom: 4px; }
   .search-field { flex: 1 1 auto; width: auto; }
 }
 
