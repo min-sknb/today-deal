@@ -46,12 +46,12 @@
     "manualInListCount": 0,
     "manualOnlyCount": 9,
     "tossTotal": 85,
-    "naverTotal": 21,
+    "naverTotal": 20,
     "coupangTotal": 21,
     "otherTotal": 0,
     "preservedTotal": 42,
     "storeAdded": 1,
-    "affiliateTotal": 127,
+    "affiliateTotal": 126,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 3,
@@ -3217,22 +3217,6 @@
       "price": null,
       "originalPrice": null,
       "discountRate": null
-    },
-    {
-      "id": "naver-13740738980",
-      "shop": "naver",
-      "product_id": "13740738980",
-      "name": "네이버 브랜드 커넥트",
-      "url": "https://naver.me/GqfC41If",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null,
-      "image": "https://brandconnect.naver.com/og.png",
-      "note": "브랜드커넥트 자동 연결 · https://brandconnect.naver.com/1023317335689184/affiliate/products/809827692399174"
     }
   ],
   "hidden": []
