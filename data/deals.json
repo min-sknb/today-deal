@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-02T07:27:07+09:00",
+  "updatedAt": "2026-12-02T09:48:03+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
     "url": "https://todaydeal.brandkr.com/toss/",
-    "sourceUpdatedAt": "2026.12.02 07:11 KST",
+    "sourceUpdatedAt": "2026.12.02 09:11 KST",
     "pages": [
       {
         "key": "epic-deal",
         "label": "선착순특가",
         "cards": 20,
-        "updated": "2026.12.02 07:11 KST"
+        "updated": "2026.12.02 09:11 KST"
       },
       {
         "key": "today-deal",
         "label": "오늘특가",
         "cards": 20,
-        "updated": "2026.12.02 07:11 KST"
+        "updated": "2026.12.02 09:11 KST"
       },
       {
         "key": "best-selling",
         "label": "인기 BEST",
         "cards": 20,
-        "updated": "2026.12.02 07:11 KST"
+        "updated": "2026.12.02 09:11 KST"
       },
       {
         "key": "good-price",
         "label": "가격혜택",
         "cards": 20,
-        "updated": "2026.12.02 07:11 KST"
+        "updated": "2026.12.02 09:11 KST"
       },
       {
         "key": "td-pick",
         "label": "TD PICK",
         "cards": 20,
-        "updated": "2026.12.02 07:11 KST"
+        "updated": "2026.12.02 09:11 KST"
       }
     ]
   },
@@ -46,24 +46,24 @@
     "manualInListCount": 2,
     "manualOnlyCount": 10,
     "tossTotal": 74,
-    "affiliateTotal": 115,
+    "affiliateTotal": 114,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 16,
       "인기 BEST": 4,
       "가격혜택": 14,
       "TD PICK": 10,
-      "기타": 51
+      "기타": 50
     },
-    "coupangTotal": 21,
+    "coupangTotal": 20,
+    "coupangUpdatedAt": "2026-12-02T09:47:43+09:00",
     "naverTotal": 20,
+    "naverUpdatedAt": "2026-12-01T23:24:50+09:00",
     "linkApi": {
       "issued": 0,
       "cached": 62,
       "failed": 0
-    },
-    "coupangUpdatedAt": "2026-12-02T00:22:43+09:00",
-    "naverUpdatedAt": "2026-12-01T23:24:50+09:00"
+    }
   },
   "shops": {
     "toss": {
@@ -2005,6 +2005,31 @@
       "image": "https://shopping.toss.im/live/taca/ai/NWQ1N2I4/TXBSeCt3NlEzOGNCSk5acjFBb0UvUDFBQVBuL3diUURwL3J4a3BTL2U4UT0.png"
     },
     {
+      "id": "coupang-9774131617",
+      "shop": "coupang",
+      "product_id": "9774131617",
+      "item_id": "29258483394",
+      "vendor_item_id": "73731783973",
+      "url": "https://link.coupang.com/a/i8QPAT8QAC",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [
+        "골드박스"
+      ],
+      "name": "테팔 매트 프라이팬 세트, 그레이, 프라이팬 24cm + 프라이팬 28cm + 볶음팬 28cm, 1세트",
+      "price": 47490,
+      "originalPrice": 197500,
+      "discountRate": 75,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-02",
+      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-02 09:45 KST 판매가·정가·할인율, 상품 페이지 별점·리뷰 동시 확인",
+      "rating": 4.6,
+      "reviews": 8038,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/941245883729726-3ee81dfd-48fc-4563-8c06-04acfcfdf03d.jpg",
+      "note": "쿠팡 골드박스 특가"
+    },
+    {
       "id": "coupang-9015937573",
       "shop": "coupang",
       "product_id": "9015937573",
@@ -2451,29 +2476,6 @@
       "priceCheckedAt": "2026-12-01",
       "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 22:45~23:05 KST 판매가·정가·할인율",
       "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/images/214dfe6b-e89a-477a-a9a8-887366def78412773470926396262211.png",
-      "note": "쿠팡 골드박스 특가"
-    },
-    {
-      "id": "coupang-5221721596",
-      "shop": "coupang",
-      "product_id": "5221721596",
-      "item_id": "20914116725",
-      "vendor_item_id": "87981035302",
-      "url": "https://link.coupang.com/a/i75FDxv4Ka",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [
-        "골드박스"
-      ],
-      "name": "필립스 SkinIQ 5000 시리즈 전기면도기, S5887/29, 카본 그레이",
-      "price": 109000,
-      "originalPrice": 119000,
-      "discountRate": 8,
-      "priceManual": true,
-      "priceCheckedAt": "2026-12-01",
-      "priceSource": "쿠팡파트너스 링크 생성 화면(골드박스 카드) 2026-12-01 22:45~23:05 KST 판매가·정가·할인율",
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/413910405199822-2de5fc12-5a00-49c3-af64-5c636d5f86b6.jpg",
       "note": "쿠팡 골드박스 특가"
     },
     {
@@ -2973,19 +2975,6 @@
       "priceSource": "네이버 브랜드 커넥트 상품 찾기 2026-12-01 확인",
       "rating": 4.68,
       "reviews": 45735
-    },
-    {
-      "id": "coupang-46135b8799",
-      "shop": "coupang",
-      "name": "곰곰 신선한 저지방우유, 900ml, 2개ㅣ",
-      "url": "https://link.coupang.com/a/i8csabkhgW",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null
     }
   ],
   "hidden": []
