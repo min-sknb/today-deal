@@ -32,7 +32,7 @@
 </script>
 <link rel="preconnect" href="https://shopping.toss.im" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5a3c'/%3E%3Cpath d='M20 26h24l-2.5 20a4 4 0 0 1-4 3.5H26.5a4 4 0 0 1-4-3.5L20 26z' fill='%23fff'/%3E%3Cpath d='M26 26a6 6 0 0 1 12 0' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=20261201-2146">
+<link rel="stylesheet" href="styles.css?v=20261203-0340">
 </head>
 <body>
 <a class="skip-link" href="#deals">상품 목록으로 바로 가기</a>
@@ -64,12 +64,24 @@
 
 <main class="wrap" id="main">
   <section class="toolbar" aria-label="상품 필터와 검색">
-    <div class="tabs" role="tablist" id="shopTabs">
-      <button class="tab is-active" role="tab" aria-selected="true" data-tab="all">전체 <span class="tab-count" data-count="all"></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="toss">토스쇼핑 <span class="tab-count" data-count="toss"></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="pick">추천픽 <span class="tab-count" data-count="pick"></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="coupang">쿠팡 <span class="tab-count" data-count="coupang"></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="naver">네이버 <span class="tab-count" data-count="naver"></span></button>
+    <div class="filter-panel">
+      <div class="filter-row">
+        <span class="filter-label" id="filterShopLabel">판매처</span>
+        <div class="chip-scroll" id="shopTabs" role="group" aria-labelledby="filterShopLabel">
+          <button type="button" class="filter-chip is-active" data-shop="all" aria-pressed="true">전체 <span class="chip-count" data-shop-count="all"></span></button>
+          <button type="button" class="filter-chip" data-shop="toss" aria-pressed="false">토스쇼핑 <span class="chip-count" data-shop-count="toss"></span></button>
+          <button type="button" class="filter-chip" data-shop="coupang" aria-pressed="false">쿠팡 <span class="chip-count" data-shop-count="coupang"></span></button>
+          <button type="button" class="filter-chip" data-shop="naver" aria-pressed="false">네이버 <span class="chip-count" data-shop-count="naver"></span></button>
+        </div>
+      </div>
+      <div class="filter-row" id="dealRow" hidden>
+        <span class="filter-label" id="filterDealLabel">특가</span>
+        <div class="chip-scroll" id="dealFilters" role="group" aria-labelledby="filterDealLabel"></div>
+      </div>
+      <div class="filter-row" id="catRow" hidden>
+        <span class="filter-label" id="filterCatLabel">품목</span>
+        <div class="chip-scroll" id="catFilters" role="group" aria-labelledby="filterCatLabel"></div>
+      </div>
     </div>
     <div class="controls">
       <div class="search-field">
@@ -80,11 +92,11 @@
       </div>
       <div class="sort-field">
         <label class="sr-only" for="sortSelect">정렬 기준</label>
-        <select id="sortSelect">
-          <option value="popular">인기순</option>
-          <option value="discount">할인율순</option>
-          <option value="reviews">리뷰많은순</option>
-          <option value="price">낮은가격순</option>
+        <select id="sortSelect" aria-label="정렬 기준">
+          <option value="popular">추천순</option>
+          <option value="discount">할인율 높은순</option>
+          <option value="price">낮은 가격순</option>
+          <option value="reviews">리뷰 많은순</option>
         </select>
         <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
@@ -93,7 +105,10 @@
 
   <div class="result-line">
     <p id="resultCount" class="result-count">상품을 불러오는 중…</p>
-    <p class="source-line" id="sourceLine"></p>
+    <div class="result-aside">
+      <p class="source-line" id="sourceLine"></p>
+      <button class="reset-link" type="button" data-reset hidden>필터 초기화</button>
+    </div>
   </div>
 
   <nav class="quick-banners" id="quickBanners" aria-label="토스쇼핑 특가 모음 바로가기">
@@ -129,7 +144,7 @@
     <span class="panel-emoji" aria-hidden="true">🔍</span>
     <h2 id="emptyTitle">조건에 맞는 상품이 없어요</h2>
     <p id="emptyText">검색어를 바꾸거나 다른 탭을 눌러 보세요.</p>
-    <button class="ghost-button" id="resetFilters" type="button">필터 초기화</button>
+    <button class="ghost-button" type="button" data-reset>필터 초기화</button>
   </div>
 
   <section id="shopNotice" class="panel notice-panel" hidden>
@@ -251,6 +266,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=20261201-2315"></script>
+<script src="app.js?v=20261203-0340"></script>
 </body>
 </html>
