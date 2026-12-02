@@ -32,7 +32,7 @@
 </script>
 <link rel="preconnect" href="https://shopping.toss.im" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5a3c'/%3E%3Cpath d='M20 26h24l-2.5 20a4 4 0 0 1-4 3.5H26.5a4 4 0 0 1-4-3.5L20 26z' fill='%23fff'/%3E%3Cpath d='M26 26a6 6 0 0 1 12 0' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=20261203-0340">
+<link rel="stylesheet" href="styles.css?v=20261203-0325">
 </head>
 <body>
 <a class="skip-link" href="#deals">상품 목록으로 바로 가기</a>
@@ -65,13 +65,31 @@
 <main class="wrap" id="main">
   <section class="toolbar" aria-label="상품 필터와 검색">
     <div class="filter-panel">
-      <div class="filter-row">
+      <div class="filter-row filter-row-top">
         <span class="filter-label" id="filterShopLabel">판매처</span>
         <div class="chip-scroll" id="shopTabs" role="group" aria-labelledby="filterShopLabel">
           <button type="button" class="filter-chip is-active" data-shop="all" aria-pressed="true">전체 <span class="chip-count" data-shop-count="all"></span></button>
           <button type="button" class="filter-chip" data-shop="toss" aria-pressed="false">토스쇼핑 <span class="chip-count" data-shop-count="toss"></span></button>
           <button type="button" class="filter-chip" data-shop="coupang" aria-pressed="false">쿠팡 <span class="chip-count" data-shop-count="coupang"></span></button>
           <button type="button" class="filter-chip" data-shop="naver" aria-pressed="false">네이버 <span class="chip-count" data-shop-count="naver"></span></button>
+        </div>
+        <div class="controls">
+          <div class="search-field">
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <label class="sr-only" for="searchInput">상품 검색</label>
+            <input id="searchInput" type="search" placeholder="상품명 검색 (예: 생수, 감귤)" autocomplete="off">
+            <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>&times;</button>
+          </div>
+          <div class="sort-field">
+            <label class="sr-only" for="sortSelect">정렬 기준</label>
+            <select id="sortSelect">
+              <option value="popular">추천순</option>
+              <option value="discount">할인율 높은순</option>
+              <option value="price">낮은 가격순</option>
+              <option value="reviews">리뷰 많은순</option>
+            </select>
+            <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
         </div>
       </div>
       <div class="filter-row" id="dealRow" hidden>
@@ -81,24 +99,6 @@
       <div class="filter-row" id="catRow" hidden>
         <span class="filter-label" id="filterCatLabel">품목</span>
         <div class="chip-scroll" id="catFilters" role="group" aria-labelledby="filterCatLabel"></div>
-      </div>
-    </div>
-    <div class="controls">
-      <div class="search-field">
-        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <label class="sr-only" for="searchInput">상품 검색</label>
-        <input id="searchInput" type="search" placeholder="상품명 검색 (예: 생수, 감귤)" autocomplete="off">
-        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>&times;</button>
-      </div>
-      <div class="sort-field">
-        <label class="sr-only" for="sortSelect">정렬 기준</label>
-        <select id="sortSelect" aria-label="정렬 기준">
-          <option value="popular">추천순</option>
-          <option value="discount">할인율 높은순</option>
-          <option value="price">낮은 가격순</option>
-          <option value="reviews">리뷰 많은순</option>
-        </select>
-        <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
     </div>
   </section>
@@ -266,6 +266,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=20261203-0340"></script>
+<script src="app.js?v=20261203-0325"></script>
 </body>
 </html>

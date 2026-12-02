@@ -248,7 +248,7 @@ function sortItems(items) {
 
 /* ------------------------------------------------------------------ 필터 옵션 */
 function dealOptions(items) {
-  const options = [{ key: "all", label: "전체", count: items.length }];
+  const options = [{ key: "all", label: "전체 특가", count: items.length }];
   CORNER_ORDER.forEach((label) => {
     const n = items.filter((item) => cornersOf(item).has(label)).length;
     if (n) options.push({ key: label, label, count: n });
@@ -266,7 +266,7 @@ function categoryOptions(items) {
     const key = categoryOf(item);
     counts.set(key, (counts.get(key) || 0) + 1);
   });
-  const options = [{ key: "all", label: "전체", count: items.length }];
+  const options = [{ key: "all", label: "전체 품목", count: items.length }];
   CATS.forEach((cat) => {
     const n = counts.get(cat.key) || 0;
     if (n) options.push({ key: cat.key, label: cat.label, emoji: cat.emoji, count: n });
