@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:15:06+09:00",
+  "updatedAt": "2026-12-03T16:44:29+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -47,11 +47,11 @@
     "manualOnlyCount": 10,
     "tossTotal": 74,
     "naverTotal": 20,
-    "coupangTotal": 21,
+    "coupangTotal": 24,
     "otherTotal": 0,
     "preservedTotal": 41,
     "storeAdded": 0,
-    "affiliateTotal": 115,
+    "affiliateTotal": 118,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 16,
@@ -1953,6 +1953,74 @@
       "rating": 4.5,
       "reviews": 1482,
       "image": "https://shopping.toss.im/live/taca/ai/NWQ1N2I4/TXBSeCt3NlEzOGNCSk5acjFBb0UvUDFBQVBuL3diUURwL3J4a3BTL2U4UT0.png"
+    },
+    {
+      "id": "coupang-8879966713",
+      "shop": "coupang",
+      "product_id": "8879966713",
+      "item_id": "25914700513",
+      "vendor_item_id": "92900316402",
+      "url": "https://link.coupang.com/a/jaZmCwcQ57",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [
+        "특가"
+      ],
+      "name": "코멧 뽑아쓰는 키친타올 리필 2겹 2000매, 1박스, 1개",
+      "price": 10490,
+      "originalPrice": 15000,
+      "discountRate": 30,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-03",
+      "priceSource": "쿠팡파트너스 링크 생성 화면 2026-12-03 16:42 KST 판매가 10,490·정가 15,000·30%, 현기 님 쿠팡 앱 화면 리뷰 7,794",
+      "reviews": 7794,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/254733532160527-fac85611-7c53-4970-8228-718611e0f69e.jpg",
+      "note": "뽑아쓰는키친타월 구매 5위"
+    },
+    {
+      "id": "coupang-7230779632",
+      "shop": "coupang",
+      "product_id": "7230779632",
+      "item_id": "18347032018",
+      "vendor_item_id": "85491095723",
+      "url": "https://link.coupang.com/a/jaZnNpH57k",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [
+        "로켓프레시"
+      ],
+      "name": "신선한 대란, 30구, 1박스",
+      "price": 7680,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-03",
+      "priceSource": "쿠팡파트너스 링크 생성 화면 2026-12-03 16:42 KST 판매가 7,680(할인 없음)·로켓프레시, 현기 님 쿠팡 앱 화면 1구당 256원",
+      "image": "https://t4a.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/316d/6262fa64e13b4344cf33980399519eb5c7b2d25baac2bd9a33b7a5a7c762.jpg",
+      "note": "로켓프레시 · 품질보장 한달구매 30만+"
+    },
+    {
+      "id": "coupang-8254864471",
+      "shop": "coupang",
+      "product_id": "8254864471",
+      "item_id": "15065970548",
+      "vendor_item_id": "3000138235",
+      "url": "https://link.coupang.com/a/jaZy8MVBN6",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [
+        "로켓프레시"
+      ],
+      "name": "청정원순창 재래식 생된장, 1kg, 1개",
+      "price": 5390,
+      "originalPrice": 9100,
+      "discountRate": 40,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-03",
+      "priceSource": "쿠팡파트너스 링크 생성 화면 2026-12-03 16:43 KST 판매가 6,310·정가 9,100·30%, 현기 님 쿠팡 앱 장바구니 화면 920원 쿠팡할인 적용 5,390(40%)",
+      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/953956730036569-abe891bd-2b44-4668-9203-b5762fbabae9.jpg",
+      "note": "로켓프레시 · 920원 쿠팡할인 적용가"
     },
     {
       "id": "coupang-9774131617",
