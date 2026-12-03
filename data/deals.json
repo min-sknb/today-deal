@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:44:29+09:00",
+  "updatedAt": "2026-12-03T17:15:00+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -47,11 +47,11 @@
     "manualOnlyCount": 10,
     "tossTotal": 74,
     "naverTotal": 20,
-    "coupangTotal": 24,
+    "coupangTotal": 25,
     "otherTotal": 0,
     "preservedTotal": 41,
     "storeAdded": 0,
-    "affiliateTotal": 118,
+    "affiliateTotal": 119,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 16,
@@ -3006,6 +3006,30 @@
       "price": null,
       "originalPrice": null,
       "discountRate": null
+    },
+    {
+      "id": "coupang-8814752387",
+      "shop": "coupang",
+      "product_id": "8814752387",
+      "item_id": "25682831724",
+      "vendor_item_id": "92672138781",
+      "url": "https://link.coupang.com/a/ja1tMPgsOO",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [
+        "로켓프레시"
+      ],
+      "name": "오뚜기 LIGHT & JOY 1/2 하프 마요네스, 835g, 1개",
+      "price": 7700,
+      "originalPrice": 8600,
+      "discountRate": 10,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-03",
+      "priceSource": "쿠팡파트너스 간편 링크 2026-12-03 17:10 KST 발급, 상품 페이지 판매가 8,600원, 현기 님 장바구니 화면 와우쿠폰할인 7,700원(10%)·로켓프레시",
+      "reviews": 1016,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/03/05/10/6/067e676b-121f-40a9-9787-73c024154fc8.jpeg",
+      "note": "와우쿠폰할인 적용가"
     }
   ],
   "hidden": []
