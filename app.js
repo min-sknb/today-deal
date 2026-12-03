@@ -286,28 +286,7 @@ function chipsHtml(options, activeKey, dataAttr) {
 function renderMeta() {
   const updated = formatDateTime(DATA?.updatedAt);
   $("#updatedAt").textContent = updated ? `최종 업데이트 ${updated}` : "";
-  const line = $("#sourceLine");
-  if (!line) return;
-  if (state.shop === "naver" && (DATA?.deals || []).some((d) => d.shop === "naver")) {
-    const stamp = formatDateTime(DATA?.stats?.naverUpdatedAt || DATA?.updatedAt);
-    line.innerHTML = `출처: <a href="https://brandconnect.naver.com/" target="_blank" rel="noopener noreferrer">네이버 쇼핑 커넥트</a>${
-      stamp ? ` · 수집 ${escapeHtml(stamp)}` : ""}`;
-    return;
-  }
-  if (state.shop === "coupang" && (DATA?.deals || []).some((d) => d.shop === "coupang")) {
-    const stamp = formatDateTime(DATA?.stats?.coupangUpdatedAt || DATA?.updatedAt);
-    line.innerHTML = `출처: <a href="https://partners.coupang.com/" target="_blank" rel="noopener noreferrer">쿠팡파트너스 골드박스</a>${
-      stamp ? ` · 수집 ${escapeHtml(stamp)}` : ""}`;
-    return;
-  }
-  const source = DATA?.source;
-  if (source) {
-    const parts = [`출처: <a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.name)}</a>`];
-    if (source.sourceUpdatedAt) parts.push(`원본 갱신 ${escapeHtml(source.sourceUpdatedAt)}`);
-    line.innerHTML = parts.join(" · ");
-  }
 }
-
 /* 카드에 붙일 짧은 꼬리표: 특가 코너명·추천픽·수수료·판매처 분류명은 빼고 한 개만 */
 const NOTE_SKIP = new Set([
   "추천픽", "골드박스", "생활/건강", "뷰티", "가전·디지털", ...CORNER_ORDER
