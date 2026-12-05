@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:07:13+09:00",
+  "updatedAt": "2026-12-06T02:44:13+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -39,18 +39,18 @@
     ]
   },
   "stats": {
-    "collectedTotal": 0,
-    "linkedCount": 0,
-    "unlinkedCount": 0,
-    "autoLinkedCount": 0,
-    "manualInListCount": 0,
+    "collectedTotal": 77,
+    "linkedCount": 76,
+    "unlinkedCount": 1,
+    "autoLinkedCount": 74,
+    "manualInListCount": 2,
     "manualOnlyCount": 10,
     "tossTotal": 86,
     "naverTotal": 20,
     "coupangTotal": 28,
     "otherTotal": 0,
     "preservedTotal": 48,
-    "storeAdded": 3,
+    "storeAdded": 0,
     "affiliateTotal": 134,
     "sections": {
       "선착순특가": 20,
@@ -59,7 +59,15 @@
       "가격혜택": 19,
       "TD PICK": 11,
       "기타": 10
-    }
+    },
+    "linkApi": {
+      "issued": 75,
+      "cached": 0,
+      "failed": 2
+    },
+    "unlinkedNames": [
+      "호정가 하루에너지바, 25g, 20개"
+    ]
   },
   "shops": {
     "toss": {
