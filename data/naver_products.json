@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:28:51+09:00",
+  "updatedAt": "2026-12-06T04:33:28+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
     {
@@ -107,6 +107,23 @@
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/8341500512?itemId=24090354721&vendorItemId=91109826458&sourceType=gm_crm_sssp",
       "priceManual": true,
       "priceCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "coupang-d1a5ff2d70",
+      "shop": "coupang",
+      "product_id": null,
+      "name": "로켓배송",
+      "url": "https://link.coupang.com/a/je71sFomdw",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null,
+      "image": "https://www.coupang.com/np/campaigns/82",
+      "note": "직접 입력"
     }
   ],
   "removed": [
