@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:33:29+09:00",
+  "updatedAt": "2026-12-06T04:38:50+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -46,12 +46,12 @@
     "manualInListCount": 0,
     "manualOnlyCount": 10,
     "tossTotal": 86,
-    "naverTotal": 21,
-    "coupangTotal": 30,
+    "naverTotal": 20,
+    "coupangTotal": 29,
     "otherTotal": 0,
-    "preservedTotal": 51,
-    "storeAdded": 1,
-    "affiliateTotal": 137,
+    "preservedTotal": 49,
+    "storeAdded": 0,
+    "affiliateTotal": 135,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 6,
@@ -3339,39 +3339,6 @@
       "discountRate": 49,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/265483757339151-2d56515e-e934-4a41-b258-a968ecae4c36.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/1570155928?itemId=2189623049&src=1139000&spec=10799999&addtag=400&ctag=1570155928&lptag=AF2687507&itime=20261206024454&pageType=PRODUCT&pageValue=1570155928&wPcid=17961159708369081206455&wRef=127.0.0.1&wTime=20261206024454&redirect=landing&traceid=V0-101-1a476ef2d"
-    },
-    {
-      "id": "naver-11465763788",
-      "shop": "naver",
-      "product_id": "11465763788",
-      "name": "뷰티풀데코센스 PE 스탠다드 트리 + LED 세트 - 풀세트 트리 | 쿠팡",
-      "url": "https://naver.me/IIDLrv5e",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [],
-      "price": 7900,
-      "originalPrice": 22900,
-      "discountRate": 66,
-      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/21174717539771-85e4f80b-fa52-4f20-a1e0-5f0a8d01daab.jpg",
-      "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/8341500512?itemId=24090354721&vendorItemId=91109826458&sourceType=gm_crm_sssp",
-      "priceManual": true,
-      "priceCheckedAt": "2026-12-06"
-    },
-    {
-      "id": "coupang-d1a5ff2d70",
-      "shop": "coupang",
-      "name": "로켓배송",
-      "url": "https://link.coupang.com/a/je71sFomdw",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null,
-      "image": "https://www.coupang.com/np/campaigns/82",
-      "note": "직접 입력"
     }
   ],
   "hidden": []
