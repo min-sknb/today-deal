@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:07:13+09:00",
+  "updatedAt": "2026-12-06T03:44:39+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
     {
@@ -69,6 +69,25 @@
       "discountRate": null,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/71396698621347-6ec50130-40d6-4d15-b9be-f5d67c513650.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9725928327?itemId=29105043162"
+    },
+    {
+      "id": "coupang-5d2b628698",
+      "shop": "coupang",
+      "product_id": null,
+      "name": "곰곰 신선한 저지방우유, 900ml, 2개 - 저지방우유 | 쿠팡",
+      "url": "https://link.coupang.com/a/je4CMqHjxs",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": 7900,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-06",
+      "originalPrice": 15590,
+      "discountRate": 49,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/265483757339151-2d56515e-e934-4a41-b258-a968ecae4c36.jpg",
+      "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/1570155928?itemId=2189623049&src=1139000&spec=10799999&addtag=400&ctag=1570155928&lptag=AF2687507&itime=20261206024454&pageType=PRODUCT&pageValue=1570155928&wPcid=17961159708369081206455&wRef=127.0.0.1&wTime=20261206024454&redirect=landing&traceid=V0-101-1a476ef2d"
     }
   ],
   "removed": [
