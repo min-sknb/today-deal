@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:44:39+09:00",
+  "updatedAt": "2026-12-06T04:24:41+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
     {
@@ -88,6 +88,23 @@
       "discountRate": 49,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/265483757339151-2d56515e-e934-4a41-b258-a968ecae4c36.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/1570155928?itemId=2189623049&src=1139000&spec=10799999&addtag=400&ctag=1570155928&lptag=AF2687507&itime=20261206024454&pageType=PRODUCT&pageValue=1570155928&wPcid=17961159708369081206455&wRef=127.0.0.1&wTime=20261206024454&redirect=landing&traceid=V0-101-1a476ef2d"
+    },
+    {
+      "id": "naver-11465763788",
+      "shop": "naver",
+      "product_id": "11465763788",
+      "name": "네이버 브랜드 커넥트",
+      "url": "https://naver.me/IIDLrv5e",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null,
+      "image": "https://brandconnect.naver.com/og.png",
+      "note": "브랜드커넥트 자동 연결 · https://brandconnect.naver.com/1023317335689184/affiliate/products/916702475796288"
     }
   ],
   "removed": [
