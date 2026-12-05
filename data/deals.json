@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:38:50+09:00",
+  "updatedAt": "2026-12-06T04:47:16+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -47,11 +47,11 @@
     "manualOnlyCount": 10,
     "tossTotal": 86,
     "naverTotal": 20,
-    "coupangTotal": 29,
+    "coupangTotal": 27,
     "otherTotal": 0,
-    "preservedTotal": 49,
+    "preservedTotal": 47,
     "storeAdded": 0,
-    "affiliateTotal": 135,
+    "affiliateTotal": 133,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 6,
@@ -3239,19 +3239,6 @@
       "reviews": 45735
     },
     {
-      "id": "coupang-46135b8799",
-      "shop": "coupang",
-      "name": "곰곰 신선한 저지방우유, 900ml, 2개ㅣ",
-      "url": "https://link.coupang.com/a/i8csabkhgW",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null
-    },
-    {
       "id": "coupang-8814752387",
       "shop": "coupang",
       "product_id": "8814752387",
@@ -3274,20 +3261,6 @@
       "reviews": 1016,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/03/05/10/6/067e676b-121f-40a9-9787-73c024154fc8.jpeg",
       "note": "와우쿠폰할인 적용가"
-    },
-    {
-      "id": "coupang-9740508244",
-      "shop": "coupang",
-      "product_id": "9740508244",
-      "name": "남자 기모 트레이닝바지 와이드팬츠 벌룬 베이잉ㅣ11990ㅣ",
-      "url": "https://link.coupang.com/a/jeSyIzcIYC",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null
     },
     {
       "id": "coupang-977e3b0e23",

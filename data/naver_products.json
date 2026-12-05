@@ -1,37 +1,7 @@
 {
-  "updatedAt": "2026-12-06T04:38:50+09:00",
+  "updatedAt": "2026-12-06T04:47:16+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
-    {
-      "id": "coupang-46135b8799",
-      "shop": "coupang",
-      "product_id": null,
-      "name": "곰곰 신선한 저지방우유, 900ml, 2개ㅣ",
-      "url": "https://link.coupang.com/a/i8csabkhgW",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "rank": null,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null
-    },
-    {
-      "id": "coupang-9740508244",
-      "shop": "coupang",
-      "product_id": "9740508244",
-      "name": "남자 기모 트레이닝바지 와이드팬츠 벌룬 베이잉ㅣ11990ㅣ",
-      "url": "https://link.coupang.com/a/jeSyIzcIYC",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "rank": null,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null
-    },
     {
       "id": "coupang-977e3b0e23",
       "shop": "coupang",
@@ -100,6 +70,13 @@
     "11465763788",
     "url:https://link.coupang.com/a/je71sFomdw",
     "https://link.coupang.com/a/je71sFomdw",
-    "coupang-d1a5ff2d70"
+    "coupang-d1a5ff2d70",
+    "coupang-46135b8799",
+    "https://link.coupang.com/a/i8csabkhgW",
+    "url:https://link.coupang.com/a/i8csabkhgW",
+    "coupang-9740508244",
+    "9740508244",
+    "https://link.coupang.com/a/jeSyIzcIYC",
+    "url:https://link.coupang.com/a/jeSyIzcIYC"
   ]
 }
