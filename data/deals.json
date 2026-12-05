@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:51:51+09:00",
+  "updatedAt": "2026-12-05T20:57:46+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -61,8 +61,8 @@
       "기타": 10
     },
     "linkApi": {
-      "issued": 0,
-      "cached": 59,
+      "issued": 59,
+      "cached": 0,
       "failed": 2
     },
     "unlinkedNames": [
@@ -114,8 +114,7 @@
         "가격혜택",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-168907285",
@@ -144,8 +143,7 @@
         "가격혜택",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-805653095",
@@ -174,8 +172,7 @@
         "가격혜택",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-57470387",
@@ -204,8 +201,7 @@
         "가격혜택",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2529529131",
@@ -234,8 +230,7 @@
         "가격혜택",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2670800893",
@@ -262,8 +257,7 @@
         "인기 BEST",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2236975421",
@@ -290,8 +284,7 @@
         "인기 BEST",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-160599733",
@@ -319,8 +312,7 @@
         "인기 BEST",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2663932035",
@@ -348,8 +340,7 @@
         "가격혜택",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2673117553",
@@ -377,8 +368,7 @@
         "가격혜택",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-856657953",
@@ -406,8 +396,7 @@
         "인기 BEST",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-282531435",
@@ -432,8 +421,7 @@
       "sectionLabel": "선착순특가",
       "sectionRank": 12,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-82589973",
@@ -458,8 +446,7 @@
       "sectionLabel": "선착순특가",
       "sectionRank": 13,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-93164553",
@@ -483,8 +470,7 @@
       "sectionLabel": "선착순특가",
       "sectionRank": 14,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-120869783",
@@ -509,8 +495,7 @@
       "sectionLabel": "선착순특가",
       "sectionRank": 15,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2688487757",
@@ -537,8 +522,7 @@
       "alsoIn": [
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-83703849",
@@ -564,8 +548,7 @@
       "alsoIn": [
         "오늘특가"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-92179205",
@@ -589,8 +572,7 @@
       "sectionLabel": "선착순특가",
       "sectionRank": 18,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-82160145",
@@ -616,8 +598,7 @@
       "alsoIn": [
         "오늘특가"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2684309653",
@@ -644,8 +625,7 @@
         "오늘특가",
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-479096603",
@@ -672,8 +652,7 @@
       "alsoIn": [
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-57073039",
@@ -698,8 +677,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 2,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-179035251",
@@ -727,8 +705,7 @@
       "alsoIn": [
         "가격혜택"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-1437588963",
@@ -753,8 +730,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 5,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2251176543",
@@ -780,8 +756,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 6,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2585207103",
@@ -807,8 +782,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 7,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-37386363",
@@ -835,8 +809,7 @@
       "alsoIn": [
         "가격혜택"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-442040657",
@@ -861,8 +834,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 10,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-986528571",
@@ -888,8 +860,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 11,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2003810255",
@@ -915,8 +886,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 12,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2331162861",
@@ -939,8 +909,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 13,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-81461583",
@@ -965,8 +934,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 15,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-117793765",
@@ -991,8 +959,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 16,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-100684323",
@@ -1017,8 +984,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 17,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-1346142169",
@@ -1044,8 +1010,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 18,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2616767779",
@@ -1070,8 +1035,7 @@
       "sectionLabel": "오늘특가",
       "sectionRank": 20,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2740760833",
@@ -1097,8 +1061,7 @@
       "alsoIn": [
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-1908338943",
@@ -1125,8 +1088,7 @@
       "alsoIn": [
         "TD PICK"
       ],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "pick-535813803",
@@ -1175,8 +1137,7 @@
       "sectionLabel": "인기 BEST",
       "sectionRank": 8,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "pick-130651141",
@@ -1225,8 +1186,7 @@
       "sectionLabel": "인기 BEST",
       "sectionRank": 13,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2714996925",
@@ -1250,8 +1210,7 @@
       "sectionLabel": "인기 BEST",
       "sectionRank": 14,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-973653061",
@@ -1276,8 +1235,7 @@
       "sectionLabel": "인기 BEST",
       "sectionRank": 17,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-82506439",
@@ -1301,8 +1259,7 @@
       "sectionLabel": "인기 BEST",
       "sectionRank": 19,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2293690577",
@@ -1327,8 +1284,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 1,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2274453889",
@@ -1352,8 +1308,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 2,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2274409213",
@@ -1377,8 +1332,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 3,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-649168217",
@@ -1402,8 +1356,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 7,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-1864907685",
@@ -1427,8 +1380,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 8,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-1376749531",
@@ -1452,8 +1404,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 11,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-158589699",
@@ -1478,8 +1429,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 12,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2748756455",
@@ -1503,8 +1453,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 14,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2698876199",
@@ -1529,8 +1478,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 16,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2435242169",
@@ -1555,8 +1503,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 19,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-2505365773",
@@ -1582,8 +1529,7 @@
       "sectionLabel": "가격혜택",
       "sectionRank": 20,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-82517659",
@@ -1607,8 +1553,7 @@
       "sectionLabel": "TD PICK",
       "sectionRank": 9,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-688983499",
@@ -1633,8 +1578,7 @@
       "sectionLabel": "TD PICK",
       "sectionRank": 18,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-282479437",
@@ -1660,8 +1604,7 @@
       "sectionLabel": "TD PICK",
       "sectionRank": 19,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "toss-96327491",
@@ -1686,8 +1629,7 @@
       "sectionLabel": "TD PICK",
       "sectionRank": 20,
       "alsoIn": [],
-      "autoLink": true,
-      "linkCached": true
+      "autoLink": true
     },
     {
       "id": "pick-2427756971",
