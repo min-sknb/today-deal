@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:47:16+09:00",
+  "updatedAt": "2026-12-06T04:50:14+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -3271,11 +3271,11 @@
       "custom": true,
       "pick": false,
       "badges": [],
-      "price": 990,
+      "price": 13180,
       "priceManual": true,
       "priceCheckedAt": "2026-12-06",
-      "originalPrice": null,
-      "discountRate": null,
+      "originalPrice": 25980,
+      "discountRate": 49,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/381736717850587-3b446778-3de8-4ea1-a749-120d96bd0164.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9171562099?itemId=27031173510"
     },

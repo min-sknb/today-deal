@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:47:16+09:00",
+  "updatedAt": "2026-12-06T04:50:14+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
     {
@@ -13,11 +13,11 @@
       "pick": false,
       "rank": null,
       "badges": [],
-      "price": 990,
+      "price": 13180,
       "priceManual": true,
       "priceCheckedAt": "2026-12-06",
-      "originalPrice": null,
-      "discountRate": null,
+      "originalPrice": 25980,
+      "discountRate": 49,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/381736717850587-3b446778-3de8-4ea1-a749-120d96bd0164.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9171562099?itemId=27031173510"
     },
