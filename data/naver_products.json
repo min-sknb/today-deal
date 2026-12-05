@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:14:31+09:00",
+  "updatedAt": "2026-12-06T01:07:13+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
     {
@@ -16,6 +16,59 @@
       "price": null,
       "originalPrice": null,
       "discountRate": null
+    },
+    {
+      "id": "coupang-9740508244",
+      "shop": "coupang",
+      "product_id": "9740508244",
+      "name": "남자 기모 트레이닝바지 와이드팬츠 벌룬 베이잉ㅣ11990ㅣ",
+      "url": "https://link.coupang.com/a/jeSyIzcIYC",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "coupang-977e3b0e23",
+      "shop": "coupang",
+      "product_id": null,
+      "name": "키친아트 뉴 티타늄 코팅 프라이팬, 28cm, 1개 - 일반프라이팬 | 쿠팡",
+      "url": "https://link.coupang.com/a/jeTjlOcRNs",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": 990,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-06",
+      "originalPrice": null,
+      "discountRate": null,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/381736717850587-3b446778-3de8-4ea1-a749-120d96bd0164.jpg",
+      "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9171562099?itemId=27031173510"
+    },
+    {
+      "id": "coupang-d939bfeccb",
+      "shop": "coupang",
+      "product_id": null,
+      "name": "제주삼다수 그린 무라벨, 2L, 6개 - 국산생수 | 쿠팡",
+      "url": "https://link.coupang.com/a/jeTnp3KPL2",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": 6600,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-06",
+      "originalPrice": null,
+      "discountRate": null,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/71396698621347-6ec50130-40d6-4d15-b9be-f5d67c513650.jpg",
+      "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9725928327?itemId=29105043162"
     }
   ],
   "removed": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:49:56+09:00",
+  "updatedAt": "2026-12-06T01:07:13+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -39,19 +39,19 @@
     ]
   },
   "stats": {
-    "collectedTotal": 77,
-    "linkedCount": 76,
-    "unlinkedCount": 1,
-    "autoLinkedCount": 74,
-    "manualInListCount": 2,
+    "collectedTotal": 0,
+    "linkedCount": 0,
+    "unlinkedCount": 0,
+    "autoLinkedCount": 0,
+    "manualInListCount": 0,
     "manualOnlyCount": 10,
     "tossTotal": 86,
     "naverTotal": 20,
-    "coupangTotal": 25,
+    "coupangTotal": 28,
     "otherTotal": 0,
-    "preservedTotal": 45,
-    "storeAdded": 0,
-    "affiliateTotal": 131,
+    "preservedTotal": 48,
+    "storeAdded": 3,
+    "affiliateTotal": 134,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 6,
@@ -59,15 +59,7 @@
       "가격혜택": 19,
       "TD PICK": 11,
       "기타": 10
-    },
-    "linkApi": {
-      "issued": 75,
-      "cached": 0,
-      "failed": 2
-    },
-    "unlinkedNames": [
-      "호정가 하루에너지바, 25g, 20개"
-    ]
+    }
   },
   "shops": {
     "toss": {
@@ -3282,6 +3274,54 @@
       "reviews": 1016,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/03/05/10/6/067e676b-121f-40a9-9787-73c024154fc8.jpeg",
       "note": "와우쿠폰할인 적용가"
+    },
+    {
+      "id": "coupang-9740508244",
+      "shop": "coupang",
+      "product_id": "9740508244",
+      "name": "남자 기모 트레이닝바지 와이드팬츠 벌룬 베이잉ㅣ11990ㅣ",
+      "url": "https://link.coupang.com/a/jeSyIzcIYC",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [],
+      "price": null,
+      "originalPrice": null,
+      "discountRate": null
+    },
+    {
+      "id": "coupang-977e3b0e23",
+      "shop": "coupang",
+      "name": "키친아트 뉴 티타늄 코팅 프라이팬, 28cm, 1개 - 일반프라이팬 | 쿠팡",
+      "url": "https://link.coupang.com/a/jeTjlOcRNs",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [],
+      "price": 990,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-06",
+      "originalPrice": null,
+      "discountRate": null,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/381736717850587-3b446778-3de8-4ea1-a749-120d96bd0164.jpg",
+      "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9171562099?itemId=27031173510"
+    },
+    {
+      "id": "coupang-d939bfeccb",
+      "shop": "coupang",
+      "name": "제주삼다수 그린 무라벨, 2L, 6개 - 국산생수 | 쿠팡",
+      "url": "https://link.coupang.com/a/jeTnp3KPL2",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [],
+      "price": 6600,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-06",
+      "originalPrice": null,
+      "discountRate": null,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/71396698621347-6ec50130-40d6-4d15-b9be-f5d67c513650.jpg",
+      "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9725928327?itemId=29105043162"
     }
   ],
   "hidden": []
