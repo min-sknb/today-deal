@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:21:08+09:00",
+  "updatedAt": "2026-12-06T22:28:02+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -47,11 +47,11 @@
     "manualOnlyCount": 10,
     "tossTotal": 86,
     "naverTotal": 20,
-    "coupangTotal": 29,
+    "coupangTotal": 30,
     "otherTotal": 0,
-    "preservedTotal": 49,
+    "preservedTotal": 50,
     "storeAdded": 0,
-    "affiliateTotal": 135,
+    "affiliateTotal": 136,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 6,
@@ -3346,6 +3346,29 @@
       "discountRate": 67,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/79cb/5ea9a7f955aeb6ca693c03dbf12c929d331ecb6cfac09d0bf7873146ef28.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/78380799?itemId=253010080"
+    },
+    {
+      "id": "coupang-8635299470",
+      "shop": "coupang",
+      "product_id": "8635299470",
+      "item_id": "25054971361",
+      "vendor_item_id": "92059376351",
+      "url": "https://link.coupang.com/a/jgmPWVH1uS",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "badges": [],
+      "name": "CJ제일제당 CJ 꼬마 돈까스 (냉동), 1kg, 1개",
+      "price": 13550,
+      "originalPrice": 13980,
+      "discountRate": 3,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-06",
+      "priceSource": "쿠팡 상품 페이지 2026-12-06 22:24 KST 확인 — 판매가 13,550원·정가 13,980원·3%, 쿠폰적용 12,470원(1,080원 쿠폰), 리뷰 65,027",
+      "reviews": 65027,
+      "category": "food",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/44855784017248-64a3992a-c5a9-41ea-b254-343256d56b0d.jpg",
+      "note": "쿠폰 적용가 12,470원 · 리뷰 6.5만"
     }
   ],
   "hidden": []
