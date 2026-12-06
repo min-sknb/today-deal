@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:25:05+09:00",
+  "updatedAt": "2026-12-06T17:21:08+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -47,11 +47,11 @@
     "manualOnlyCount": 10,
     "tossTotal": 86,
     "naverTotal": 20,
-    "coupangTotal": 30,
+    "coupangTotal": 29,
     "otherTotal": 0,
-    "preservedTotal": 50,
-    "storeAdded": 3,
-    "affiliateTotal": 136,
+    "preservedTotal": 49,
+    "storeAdded": 0,
+    "affiliateTotal": 135,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 6,
@@ -3346,24 +3346,6 @@
       "discountRate": 67,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/79cb/5ea9a7f955aeb6ca693c03dbf12c929d331ecb6cfac09d0bf7873146ef28.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/78380799?itemId=253010080"
-    },
-    {
-      "id": "coupang-9340822274",
-      "shop": "coupang",
-      "product_id": "9340822274",
-      "name": "남자 와이드 청바지 사계절 커브드 컷 청바지 빅사이즈 바지 남성 청바지",
-      "url": "https://link.coupang.com/a/jfSwSjG08y",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "badges": [],
-      "price": 7990,
-      "priceManual": true,
-      "priceCheckedAt": "2026-12-06",
-      "originalPrice": null,
-      "discountRate": null,
-      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/faf8/d667ff12aeff984869b00aea3ff8bae4d933f9c6fb042e7b3d490b1e04ae.png",
-      "note": "직접 입력"
     }
   ],
   "hidden": []
