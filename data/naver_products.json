@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:47:54+09:00",
+  "updatedAt": "2026-12-07T03:48:18+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
     {
@@ -19,41 +19,6 @@
       "originalPrice": null,
       "discountRate": null,
       "image": "https://thumbnail6.coupangcdn.com/x.jpg"
-    },
-    {
-      "id": "coupang-d0fc4cd7de",
-      "shop": "coupang",
-      "product_id": null,
-      "name": "E2E 테스트 상품",
-      "url": "https://link.coupang.com/a/e2e254test",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "rank": null,
-      "badges": [],
-      "price": 12900,
-      "priceManual": true,
-      "priceCheckedAt": "2026-12-07",
-      "originalPrice": 19900,
-      "discountRate": 35,
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/e2e.jpg",
-      "note": "북마클릿 담기 · https://www.coupang.com/vp/products/8635299470"
-    },
-    {
-      "id": "coupang-9d2f70a033",
-      "shop": "coupang",
-      "product_id": null,
-      "name": "직접 넣은 이름",
-      "url": "https://link.coupang.com/a/noname254",
-      "affiliate": true,
-      "custom": true,
-      "pick": false,
-      "rank": null,
-      "badges": [],
-      "price": null,
-      "originalPrice": null,
-      "discountRate": null,
-      "note": "북마클릿 담기 · https://link.coupang.com/a/noname254"
     }
   ],
   "removed": []
