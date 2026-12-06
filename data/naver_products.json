@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:19:32+09:00",
+  "updatedAt": "2026-12-06T15:20:30+09:00",
   "note": "PC 업로더에서 추가한 네이버·쿠팡 등 다른 판매처 상품 목록입니다. 이 파일의 상품은 갱신 스크립트가 지우지 않고 data/deals.json 에 그대로 다시 넣습니다. 지우려면 removed 에 상품 id·url·상품번호를 적습니다.",
   "items": [
     {
@@ -77,6 +77,25 @@
       "discountRate": null,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b617/83f9f273407d6a5a8b246d79a2cef7a4a5742ed8b9339a425fdaadb0df16.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9740508244?itemId=29153771160"
+    },
+    {
+      "id": "coupang-e555cc3661",
+      "shop": "coupang",
+      "product_id": null,
+      "name": "쿡앤베이크 높은 머핀틀 6구, 4.5cm, 1개 - 머핀팬 | 쿠팡",
+      "url": "https://link.coupang.com/a/jfSluYlOAm",
+      "affiliate": true,
+      "custom": true,
+      "pick": false,
+      "rank": null,
+      "badges": [],
+      "price": 2940,
+      "priceManual": true,
+      "priceCheckedAt": "2026-12-06",
+      "originalPrice": 8900,
+      "discountRate": 67,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/79cb/5ea9a7f955aeb6ca693c03dbf12c929d331ecb6cfac09d0bf7873146ef28.jpg",
+      "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/78380799?itemId=253010080"
     }
   ],
   "removed": [
