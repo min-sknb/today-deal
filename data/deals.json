@@ -3391,7 +3391,8 @@
       "reviews": 33046,
       "category": "food",
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/654793846138482-5e365227-4fcc-413c-8d76-8be0cae9797e.jpg",
-      "note": "정가 표기 없는 상품 · 리뷰 3.3만"
+      "note": "정가 표기 없는 상품 · 리뷰 3.3만",
+      "rating": 4.8
     },
     {
       "id": "coupang-1391500073",
@@ -3414,7 +3415,8 @@
       "reviews": 32636,
       "category": "food",
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/37485321608886-38d437db-0a8b-4303-8924-2def29f3269e.jpg",
-      "note": "41% 할인 · 리뷰 3.3만"
+      "note": "41% 할인 · 리뷰 3.3만",
+      "rating": 4.9
     }
   ],
   "hidden": []
