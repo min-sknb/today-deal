@@ -17,6 +17,15 @@ if ! python3 scripts/fetch_toss_best.py; then
   exit 3
 fi
 
+echo "[1b/5] 쿠팡파트너스 Open API 상품 수집 (키가 있을 때만)"
+if [ -n "${COUPANG_ACCESS_KEY:-}" ] && [ -n "${COUPANG_SECRET_KEY:-}" ]; then
+  if ! python3 scripts/fetch_coupang_api.py; then
+    echo "  [경고] 쿠팡 API 수집 실패 — 기존 쿠팡 상품은 그대로 유지"
+  fi
+else
+  echo "  건너뜀: COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY 환경변수 없음"
+fi
+
 echo "[2/5] 변경 확인 및 커밋"
 git add -A data/
 if git diff --cached --quiet; then
