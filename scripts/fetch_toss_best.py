@@ -649,6 +649,9 @@ def build(collected, previous, link_stats=None):
               f"({', '.join(f'{k} {v}개' for k, v in by_shop.items())})")
     visible.extend(keep)
 
+    # 쿠팡 상품은 배열 앞쪽으로 모은다(사이트 기본 추천순과 같은 순서 유지)
+    visible = [d for d in visible if d.get("shop") == "coupang"] + [d for d in visible if d.get("shop") != "coupang"]
+
     sections = {}
     for card in visible:
         label = card.get("sectionLabel") or "기타"

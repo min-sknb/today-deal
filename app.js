@@ -221,6 +221,10 @@ const passCat = (item) => state.cat === "all" || categoryOf(item) === state.cat;
 
 const priceOf = (item) => (isNumber(item.price) && item.price > 0 ? item.price : Infinity);
 
+/* 기본 추천순에서 쿠팡 상품을 토스·네이버보다 먼저 보여준다.
+   판매처 필터(쿠팡·토스·네이버)를 고르면 모두 같은 값이 되어 기존 순서가 그대로 유지된다. */
+const isCoupang = (item) => (item.shop || item.source) === "coupang";
+
 function sortItems(items) {
   const sorted = [...items];
   const sectionRank = (item) => (isNumber(item.sectionRank) ? item.sectionRank : 999);
@@ -237,8 +241,9 @@ function sortItems(items) {
       sorted.sort((a, b) => priceOf(a) - priceOf(b) || (b.discountRate || 0) - (a.discountRate || 0));
       break;
     default:
-      /* 추천순: 운영자가 고른 추천픽 → 각 코너 순위 → 리뷰 많은 순 */
+      /* 추천순: 쿠팡 상품 우선 → 운영자가 고른 추천픽 → 각 코너 순위 → 리뷰 많은 순 */
       sorted.sort((a, b) =>
+        (isCoupang(a) ? 0 : 1) - (isCoupang(b) ? 0 : 1) ||
         (a.pick ? 0 : 1) - (b.pick ? 0 : 1) ||
         sectionRank(a) - sectionRank(b) ||
         (b.reviews || 0) - (a.reviews || 0));

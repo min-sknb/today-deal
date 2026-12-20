@@ -250,6 +250,13 @@ def card_ids(card):
     return pid, iid
 
 
+def prioritize_coupang(deals):
+    """쿠팡 상품을 data/deals.json 배열 앞쪽으로 모은다(각 판매처 안의 상대 순서는 그대로)."""
+    coupang = [d for d in deals if isinstance(d, dict) and d.get("shop") == "coupang"]
+    others = [d for d in deals if not (isinstance(d, dict) and d.get("shop") == "coupang")]
+    return coupang + others
+
+
 def enrich_manual_card(card, clean, now):
     """기존 수기 카드 보강 — productId·itemId가 모두 같고 정가·할인율이 비어 있을 때만 판매가를 갱신한다."""
     old_price = card.get("price")
@@ -382,6 +389,7 @@ def main():
         added += 1
 
     deals.extend(new_cards)
+    deals = prioritize_coupang(deals)
 
     coupang_total = sum(1 for c in deals if isinstance(c, dict) and c.get("shop") == "coupang")
     toss_total = sum(1 for c in deals if isinstance(c, dict) and c.get("shop") == "toss")
