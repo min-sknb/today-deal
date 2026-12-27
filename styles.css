@@ -319,6 +319,54 @@ button { font-family: inherit; cursor: pointer; }
 .source-line { margin: 0; font-size: 12px; color: var(--muted); }
 .source-line a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 
+/* ---------------------------------------------------------------- 쿠팡 검색 위젯 */
+.coupang-search {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 11px 14px 12px;
+  background: linear-gradient(115deg, #fff2ee, #ffffff 70%);
+  border: 1px solid #f6d8d0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+.cs-head { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.cs-icon {
+  flex: 0 0 auto;
+  width: 32px; height: 32px;
+  display: grid; place-items: center;
+  background: #fff;
+  border: 1px solid rgba(13, 35, 64, .07);
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1;
+}
+.cs-copy { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; min-width: 0; }
+.cs-title {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin: 0;
+  font-size: 13.5px; font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -.01em;
+}
+.cs-tag {
+  flex: 0 0 auto;
+  font-size: 10px; font-weight: 700;
+  color: var(--muted);
+  background: rgba(13, 35, 64, .06);
+  border-radius: 5px;
+  padding: 1px 5px;
+}
+.cs-desc { margin: 0; font-size: 11.8px; color: var(--muted); }
+.cs-frame {
+  display: block;
+  width: 100%;
+  height: 36px;
+  border: 0;
+  border-radius: 9px;
+  background: #fff;
+}
+
 /* ---------------------------------------------------------------- 특가 모음 바로가기 */
 .quick-banners {
   display: grid;
@@ -745,6 +793,10 @@ button { font-family: inherit; cursor: pointer; }
   .pick-badge { font-size: 10px; padding: 2px 7px; bottom: 7px; left: 7px; }
   .chip { font-size: 10px; padding: 2px 5px; }
   .panel { padding: 26px 18px; }
+  .coupang-search { padding: 10px 12px 11px; margin-bottom: 12px; }
+  .cs-icon { width: 30px; height: 30px; font-size: 15px; }
+  .cs-title { font-size: 13px; }
+  .cs-desc { font-size: 11.5px; }
   .result-line { margin: 2px 0 12px; }
   .result-sub { display: block; margin: 3px 0 0; }
   .source-line { display: none; }
