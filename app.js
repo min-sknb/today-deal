@@ -447,9 +447,9 @@ function render() {
   /* 검색 초기화 버튼 */
   $("#searchClear").hidden = !state.query;
 
-  /* 토스쇼핑 특가 모음 바로가기: 토스 계열에서만 */
-  const quickBanners = $("#quickBanners");
-  if (quickBanners) quickBanners.hidden = state.shop === "coupang" || state.shop === "naver";
+  /* 토스쇼핑 지면 바로가기: 토스 계열에서만 */
+  const tossShortcuts = $("#tossShortcuts");
+  if (tossShortcuts) tossShortcuts.hidden = state.shop === "coupang" || state.shop === "naver";
 
   renderMeta();
 }

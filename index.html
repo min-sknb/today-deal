@@ -32,7 +32,7 @@
 </script>
 <link rel="preconnect" href="https://shopping.toss.im" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5a3c'/%3E%3Cpath d='M20 26h24l-2.5 20a4 4 0 0 1-4 3.5H26.5a4 4 0 0 1-4-3.5L20 26z' fill='%23fff'/%3E%3Cpath d='M26 26a6 6 0 0 1 12 0' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=20261227-1954">
+<link rel="stylesheet" href="styles.css?v=20261229-1410">
 </head>
 <body>
 <a class="skip-link" href="#deals">상품 목록으로 바로 가기</a>
@@ -114,39 +114,26 @@
     <iframe class="cs-frame" src="https://coupa.ng/crKaSu" width="100%" height="36" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" loading="eager" title="쿠팡 상품 검색"></iframe>
   </section>
 
+  <section class="toss-shortcuts" id="tossShortcuts" aria-labelledby="tossShortcutsTitle">
+    <div class="ts-head">
+      <span class="ts-dot" aria-hidden="true"></span>
+      <h2 class="ts-title" id="tossShortcutsTitle">토스쇼핑 지면 바로가기</h2>
+      <span class="ts-tag">제휴</span>
+    </div>
+    <div class="ts-links" role="group" aria-label="토스쇼핑 지면 바로가기">
+      <a class="ts-link" href="https://toss.shopping/_m/r4gAmovq" target="_blank" rel="noopener noreferrer sponsored">특가</a>
+      <a class="ts-link" href="https://toss.shopping/_m/fJEAAQop" target="_blank" rel="noopener noreferrer sponsored">신선식품</a>
+      <a class="ts-link" href="https://toss.shopping/_m/VZEnoRBf" target="_blank" rel="noopener noreferrer sponsored">뷰티</a>
+    </div>
+    <p class="ts-note">토스쇼핑 쉐어링크로 연결되며, 구매 시 일정액의 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.</p>
+  </section>
+
   <div class="result-line">
     <p id="resultCount" class="result-count">상품을 불러오는 중…</p>
     <div class="result-aside">
       <button class="reset-link" type="button" data-reset hidden>필터 초기화</button>
     </div>
   </div>
-
-  <nav class="quick-banners" id="quickBanners" aria-label="토스쇼핑 특가 모음 바로가기">
-    <a class="quick-banner is-deal" href="https://toss.shopping/_m/r4gAmovq" target="_blank" rel="sponsored noopener noreferrer">
-      <span class="qb-emoji" aria-hidden="true">🔥</span>
-      <span class="qb-text">
-        <span class="qb-title">토스쇼핑 오늘특가 전체보기 <span class="qb-tag">제휴</span></span>
-        <span class="qb-desc">오늘 올라온 특가를 한 번에</span>
-      </span>
-      <svg class="qb-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-    <a class="quick-banner is-fresh" href="https://toss.shopping/_m/fJEAAQop" target="_blank" rel="sponsored noopener noreferrer">
-      <span class="qb-emoji" aria-hidden="true">🥬</span>
-      <span class="qb-text">
-        <span class="qb-title">신선식품 특가 전체보기 <span class="qb-tag">제휴</span></span>
-        <span class="qb-desc">삼겹살·치즈·과일·수산까지</span>
-      </span>
-      <svg class="qb-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-    <a class="quick-banner is-beauty" href="https://toss.shopping/_m/VZEnoRBf" target="_blank" rel="sponsored noopener noreferrer">
-      <span class="qb-emoji" aria-hidden="true">✨</span>
-      <span class="qb-text">
-        <span class="qb-title">뷰티 특가 전체보기 <span class="qb-tag">제휴</span></span>
-        <span class="qb-desc">스킨케어·메이크업 인기 특가</span>
-      </span>
-      <svg class="qb-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </nav>
 
   <section id="deals" class="grid" aria-label="특가 상품 목록" aria-live="polite"></section>
 
@@ -276,6 +263,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=20261221-0310"></script>
+<script src="app.js?v=20261229-1410"></script>
 </body>
 </html>
