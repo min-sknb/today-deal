@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:27:31+09:00",
+  "updatedAt": "2026-12-31T07:25:38+09:00",
   "policy": "affiliate_only",
   "source": {
     "name": "투데모아 토스쇼핑 목록 5종",
@@ -47,11 +47,11 @@
     "manualOnlyCount": 10,
     "tossTotal": 82,
     "naverTotal": 20,
-    "coupangTotal": 431,
+    "coupangTotal": 452,
     "otherTotal": 0,
     "preservedTotal": 52,
     "storeAdded": 0,
-    "affiliateTotal": 533,
+    "affiliateTotal": 554,
     "sections": {
       "선착순특가": 20,
       "오늘특가": 1,
@@ -69,11 +69,11 @@
       "현대농산 국내산 찹쌀, 5kg, 1개"
     ],
     "coupangApi": {
-      "updatedAt": "2026-12-30T07:27:31+09:00",
+      "updatedAt": "2026-12-31T07:25:38+09:00",
       "sources": [
         {
           "source": "goldbox",
-          "count": 24
+          "count": 26
         },
         {
           "source": "bestcategories:1012",
@@ -92,14 +92,14 @@
           "count": 20
         }
       ],
-      "fetched": 104,
-      "uniqueValid": 97,
-      "added": 22,
-      "updated": 66,
+      "fetched": 106,
+      "uniqueValid": 99,
+      "added": 21,
+      "updated": 64,
       "enriched": 0,
-      "preservedExisting": 1,
+      "preservedExisting": 2,
       "skipped": {
-        "itemId 불일치": 8,
+        "itemId 불일치": 12,
         "중복": 7
       }
     }
@@ -718,16 +718,16 @@
       "badges": [],
       "price": 6450,
       "priceManual": true,
-      "priceCheckedAt": "2026-12-29",
+      "priceCheckedAt": "2026-12-31",
       "originalPrice": null,
       "discountRate": null,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/71396698621347-6ec50130-40d6-4d15-b9be-f5d67c513650.jpg",
       "note": "브랜드커넥트 자동 연결 · https://www.coupang.com/vp/products/9725928327?itemId=29105043162",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-29 07:22 KST — 판매가 6,450원(정가·할인율은 API 미제공)",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST — 판매가 6,450원(정가·할인율은 API 미제공)",
       "product_id": "9725928327",
       "item_id": "29105043162",
       "vendor_item_id": "86430112499",
-      "apiEnrichedAt": "2026-12-29T07:22:07+09:00"
+      "apiEnrichedAt": "2026-12-31T07:25:38+09:00"
     },
     {
       "id": "coupang-5d2b628698",
@@ -1666,17 +1666,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image1.coupangcdn.com/image/retail/images/4063320789843989-2f070b18-3886-4b8c-871b-2403227cfec9.jpg",
+      "image": "https://image11.coupangcdn.com/image/retail/images/4063320789843989-2f070b18-3886-4b8c-871b-2403227cfec9.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6528172171&itemId=5911958170&vendorItemId=73210037048&traceid=V0-113-ea3e109dddeaf065&pt=0&slot=1",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
       "apiRank": 1,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1690,17 +1690,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img1a.coupangcdn.com/image/retail/images/1729902560488915-32b55f7e-10fe-43de-bc99-c68510085f87.jpg",
+      "image": "https://image14.coupangcdn.com/image/retail/images/1729902560488915-32b55f7e-10fe-43de-bc99-c68510085f87.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1074470755&itemId=2573048645&vendorItemId=70565380605&traceid=V0-113-faa1a5ef3bec40bf&pt=0&slot=4",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
       "apiRank": 4,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1710,21 +1710,21 @@
       "item_id": "3812413037",
       "vendor_item_id": "71797311591",
       "name": "국내산 알배기",
-      "price": 1980,
+      "price": 1960,
       "badges": [
         "베스트"
       ],
-      "image": "https://image4.coupangcdn.com/image/retail/images/6843631065462347-75b36d8f-5b10-4b8e-a674-cd6e481ce214.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=2233944989&itemId=3812413037&vendorItemId=71797311591&traceid=V0-113-c08de07eceb715c2&pt=0&slot=3",
+      "image": "https://image10.coupangcdn.com/image/retail/images/6843631065462347-75b36d8f-5b10-4b8e-a674-cd6e481ce214.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=2233944989&itemId=3812413037&vendorItemId=71797311591&traceid=V0-113-c08de07eceb715c2&pt=0&slot=2",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 3,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 2,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1762,17 +1762,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img2c.coupangcdn.com/image/retail/images/233351842351776-df7a26c5-d4b8-4870-8646-5751ecddce86.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1232968322&itemId=2189623987&vendorItemId=70187605147&traceid=V0-113-1fc5b0b4f277ae56&pt=0&slot=8",
+      "image": "https://static.coupangcdn.com/image/retail/images/233351842351776-df7a26c5-d4b8-4870-8646-5751ecddce86.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1232968322&itemId=2189623987&vendorItemId=70187605147&traceid=V0-113-1fc5b0b4f277ae56&pt=0&slot=9",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 8,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 9,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1810,17 +1810,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image3.coupangcdn.com/image/retail/images/2112471654513094-f3bc0aeb-bec9-4528-8c5a-505e33d96d6d.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8609429313&itemId=24969634153&vendorItemId=91975230643&traceid=V0-113-ef03359a6263abbe&pt=0&slot=11",
+      "image": "https://image9.coupangcdn.com/image/retail/images/2112471654513094-f3bc0aeb-bec9-4528-8c5a-505e33d96d6d.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8609429313&itemId=24969634153&vendorItemId=91975230643&traceid=V0-113-ef03359a6263abbe&pt=0&slot=13",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 11,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 13,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1858,17 +1858,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image10.coupangcdn.com/image/retail/images/1245521295790002-ba376a2f-873c-467a-937e-2d49dbbb8273.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7548941405&itemId=19861765205&vendorItemId=86962702565&traceid=V0-113-dc2bef9c7b7d5f43&pt=0&slot=7",
+      "image": "https://image7.coupangcdn.com/image/retail/images/1245521295790002-ba376a2f-873c-467a-937e-2d49dbbb8273.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7548941405&itemId=19861765205&vendorItemId=86962702565&traceid=V0-113-dc2bef9c7b7d5f43&pt=0&slot=8",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 7,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 8,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1878,21 +1878,21 @@
       "item_id": "383114021",
       "vendor_item_id": "3930089568",
       "name": "서울우유 목장의 신선함이 살아있는 우유",
-      "price": 3560,
+      "price": 3490,
       "badges": [
         "베스트"
       ],
-      "image": "https://img5c.coupangcdn.com/image/retail/images/167909280387975-44c1164a-31e4-4a7c-811c-8001f01d1366.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=130180788&itemId=383114021&vendorItemId=3930089568&traceid=V0-113-03a9507926a4c52a&pt=0&slot=7",
+      "image": "https://image5.coupangcdn.com/image/retail/images/167909280387975-44c1164a-31e4-4a7c-811c-8001f01d1366.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=130180788&itemId=383114021&vendorItemId=3930089568&traceid=V0-113-03a9507926a4c52a&pt=0&slot=11",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-27",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-27 07:25 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 7,
-      "apiFetchedAt": "2026-12-27T07:25:46+09:00",
+      "apiRank": 11,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1906,17 +1906,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image14.coupangcdn.com/image/retail/images/1052513687379823-df863522-e52c-4f82-8cc7-7a6af214e231.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1275124832&itemId=2281054168&vendorItemId=70278175584&traceid=V0-113-ce2ea187b7556c63&pt=0&slot=9",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/1052513687379823-df863522-e52c-4f82-8cc7-7a6af214e231.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1275124832&itemId=2281054168&vendorItemId=70278175584&traceid=V0-113-ce2ea187b7556c63&pt=0&slot=10",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 9,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 10,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1930,17 +1930,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img4a.coupangcdn.com/image/retail/images/247312445331164-4e48dd58-dce9-4a99-9907-273121e05211.jpg",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/247312445331164-4e48dd58-dce9-4a99-9907-273121e05211.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8985301638&itemId=26313342872&vendorItemId=3930090500&traceid=V0-113-567c3a4e41216bd1&pt=0&slot=12",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
       "apiRank": 12,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -1978,17 +1978,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img4c.coupangcdn.com/image/retail/images/601211273616884-822f2483-06e9-473b-888e-0e529bf45217.jpg",
+      "image": "https://static.coupangcdn.com/image/retail/images/601211273616884-822f2483-06e9-473b-888e-0e529bf45217.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6854321814&itemId=16340254688&vendorItemId=83532122006&traceid=V0-113-481387fbd6d2bd61&pt=0&slot=15",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
       "apiRank": 15,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -2026,17 +2026,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img2a.coupangcdn.com/image/retail/images/2024/06/19/17/6/d5eb7c62-d505-418c-9304-fe55417d3066.jpg",
+      "image": "https://image9.coupangcdn.com/image/retail/images/2024/06/19/17/6/d5eb7c62-d505-418c-9304-fe55417d3066.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8366355412&itemId=23368486877&vendorItemId=90398752493&traceid=V0-113-b216333ece2ff72f&pt=0&slot=1",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 1,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2056,11 +2056,11 @@
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 2,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2074,17 +2074,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image8.coupangcdn.com/image/retail/images/100605017223404-f0bb1a24-6dca-4c2c-9542-9d15cc1ba9ba.jpg",
+      "image": "https://image11.coupangcdn.com/image/retail/images/100605017223404-f0bb1a24-6dca-4c2c-9542-9d15cc1ba9ba.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9775319673&itemId=25274318917&vendorItemId=3000064341&traceid=V0-113-9ac193cf6aa9f19c&pt=0&slot=3",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 3,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2098,17 +2098,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://static.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "image": "https://image12.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=4",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 4,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2122,17 +2122,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image11.coupangcdn.com/image/retail/images/845662615684342-71e8e3ea-eed1-4cd9-a597-ed0bc1075465.jpg",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/845662615684342-71e8e3ea-eed1-4cd9-a597-ed0bc1075465.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8520281997&itemId=154765889&vendorItemId=3361346762&traceid=V0-113-fd869e24ac667329&pt=0&slot=5",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 5,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2170,17 +2170,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image2.coupangcdn.com/image/retail/images/99346191473095-eaaaa26d-051d-4fa7-9a2b-784075161a20.jpg",
+      "image": "https://img4c.coupangcdn.com/image/retail/images/99346191473095-eaaaa26d-051d-4fa7-9a2b-784075161a20.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1352914251&itemId=13330538925&vendorItemId=70184244029&traceid=V0-113-c3d7cd9dbf4c95d9&pt=0&slot=7",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 7,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2194,17 +2194,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img4c.coupangcdn.com/image/retail/images/1660945635374858-f61b1639-c757-47b3-b871-e79d1d8e1043.jpg",
+      "image": "https://image11.coupangcdn.com/image/retail/images/1660945635374858-f61b1639-c757-47b3-b871-e79d1d8e1043.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8510780911&itemId=24635173109&vendorItemId=91646131047&traceid=V0-113-ca43c3b6d0743d1c&pt=0&slot=9",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 9,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2218,17 +2218,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img1a.coupangcdn.com/image/vendor_inventory/image_audit/prod/5f9a0870-a4ff-4db4-819d-673fb1532308_fixing_v2.png",
+      "image": "https://image9.coupangcdn.com/image/vendor_inventory/image_audit/prod/5f9a0870-a4ff-4db4-819d-673fb1532308_fixing_v2.png",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9542460319&itemId=28465253596&vendorItemId=90525179569&traceid=V0-113-b0edd754bc113797&pt=0&slot=10",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 10,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2242,17 +2242,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image9.coupangcdn.com/image/retail/images/1140453514045880-2c658dad-9164-40c8-aa6d-af51131c309b.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8750529335&itemId=24815408091&vendorItemId=79524604109&traceid=V0-113-4cb02d58e44f7c8a&pt=0&slot=14",
+      "image": "https://img1a.coupangcdn.com/image/retail/images/1140453514045880-2c658dad-9164-40c8-aa6d-af51131c309b.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8750529335&itemId=24815408091&vendorItemId=79524604109&traceid=V0-113-4cb02d58e44f7c8a&pt=0&slot=13",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
-      "apiRank": 14,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 13,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2266,17 +2266,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image9.coupangcdn.com/image/vendor_inventory/5884/9c292ae4d847365db85e5a2565bc0e859d7354a5f83a730ef9fd0f081d24.jpg",
+      "image": "https://img2c.coupangcdn.com/image/vendor_inventory/5884/9c292ae4d847365db85e5a2565bc0e859d7354a5f83a730ef9fd0f081d24.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9643335&itemId=42590349&vendorItemId=3066110810&traceid=V0-113-eea98add4b78ec41&pt=0&slot=12",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "패션의류 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 12,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "fashion"
     },
     {
@@ -2290,17 +2290,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image11.coupangcdn.com/image/retail/images/2020/06/10/16/7/bd1bcb53-0aef-4cec-bfc9-7af603a92a9b.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9803295211&itemId=2381492153&vendorItemId=70867629976&traceid=V0-113-b8439f0577f24246&pt=0&slot=16",
+      "image": "https://image14.coupangcdn.com/image/retail/images/2020/06/10/16/7/bd1bcb53-0aef-4cec-bfc9-7af603a92a9b.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9803295211&itemId=2381492153&vendorItemId=70867629976&traceid=V0-113-b8439f0577f24246&pt=0&slot=15",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
-      "apiRank": 16,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 15,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2315,16 +2315,16 @@
         "베스트"
       ],
       "image": "https://image12.coupangcdn.com/image/retail/images/2017/07/06/15/1/9e5330af-9d0e-4c5a-8cd4-eaad0f8ccde8.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=26148164&itemId=101530350&vendorItemId=3188953819&traceid=V0-113-cc1756588e94f457&pt=0&slot=17",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=26148164&itemId=101530350&vendorItemId=3188953819&traceid=V0-113-cc1756588e94f457&pt=0&slot=16",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "패션의류 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
-      "apiRank": 17,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 16,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "fashion"
     },
     {
@@ -2338,17 +2338,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image7.coupangcdn.com/image/retail/images/2018/08/02/17/3/d02e0bbd-4604-4870-a5f8-a4f9fc4ebcb9.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=117235005&itemId=350832708&vendorItemId=3855251040&traceid=V0-113-05f42b25740d56b7&pt=0&slot=15",
+      "image": "https://image6.coupangcdn.com/image/retail/images/2018/08/02/17/3/d02e0bbd-4604-4870-a5f8-a4f9fc4ebcb9.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=117235005&itemId=350832708&vendorItemId=3855251040&traceid=V0-113-05f42b25740d56b7&pt=0&slot=14",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "패션의류 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
-      "apiRank": 15,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 14,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "fashion"
     },
     {
@@ -2410,17 +2410,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img1c.coupangcdn.com/image/retail/images/2026/02/12/18/6/7c2c9d2e-557d-48f2-ada4-d1181815a634.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8750333726&itemId=27825004341&vendorItemId=94784656920&traceid=V0-113-016644289f78ab0b&pt=0&slot=18",
+      "image": "https://img3a.coupangcdn.com/image/retail/images/2026/02/12/18/6/7c2c9d2e-557d-48f2-ada4-d1181815a634.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8750333726&itemId=27825004341&vendorItemId=94784656920&traceid=V0-113-016644289f78ab0b&pt=0&slot=17",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
-      "apiRank": 18,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 17,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2454,21 +2454,21 @@
       "item_id": "6529631478",
       "vendor_item_id": "91289787989",
       "name": "필립스 보풀제거기",
-      "price": 12900,
+      "price": 11900,
       "badges": [
         "베스트"
       ],
-      "image": "https://image4.coupangcdn.com/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4947594003&itemId=6529631478&vendorItemId=91289787989&traceid=V0-113-4d1a6a1e2c6408dd&pt=0&slot=4",
+      "image": "https://image1.coupangcdn.com/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4947594003&itemId=6529631478&vendorItemId=91289787989&traceid=V0-113-4d1a6a1e2c6408dd&pt=0&slot=3",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-29",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-29 07:22 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 4,
-      "apiFetchedAt": "2026-12-29T07:22:07+09:00",
+      "apiRank": 3,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2507,16 +2507,16 @@
         "베스트"
       ],
       "image": "https://image15.coupangcdn.com/image/1025_amir_coupang_oct_80k/243b/566c5e1c6edc04f8a07a96374c7d03275399cb239fbdc3201a3677c73562.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=3",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=4",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 3,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 4,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2530,17 +2530,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img4a.coupangcdn.com/image/retail/images/2026/05/06/10/3/925c3cb7-84e7-4669-afe7-f28456cf98bf.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9506325370&itemId=28325572495&vendorItemId=95375952128&traceid=V0-113-cb89503691f99db1&pt=0&slot=4",
+      "image": "https://image4.coupangcdn.com/image/retail/images/2026/05/06/10/3/925c3cb7-84e7-4669-afe7-f28456cf98bf.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9506325370&itemId=28325572495&vendorItemId=95375952128&traceid=V0-113-cb89503691f99db1&pt=0&slot=5",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 4,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 5,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2550,21 +2550,21 @@
       "item_id": "23756832465",
       "vendor_item_id": "90781295338",
       "name": "브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p",
-      "price": 22720,
+      "price": 22710,
       "badges": [
         "베스트"
       ],
-      "image": "https://image3.coupangcdn.com/image/retail/images/9591836727990-8c6324b4-4e94-4942-a4ea-e2374e1a1289.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9682171979&itemId=23756832465&vendorItemId=90781295338&traceid=V0-113-cf60c26154a52b84&pt=0&slot=5",
+      "image": "https://img5c.coupangcdn.com/image/retail/images/9591836727990-8c6324b4-4e94-4942-a4ea-e2374e1a1289.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9682171979&itemId=23756832465&vendorItemId=90781295338&traceid=V0-113-cf60c26154a52b84&pt=0&slot=6",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 5,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 6,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2578,17 +2578,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img4c.coupangcdn.com/image/retail/images/1185484732024517-f2792875-d5b9-46bc-bc3f-9899ec568ce6.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8803472212&itemId=25636725400&vendorItemId=92626790654&traceid=V0-113-4e0e1cdf04169745&pt=0&slot=9",
+      "image": "https://image13.coupangcdn.com/image/retail/images/1185484732024517-f2792875-d5b9-46bc-bc3f-9899ec568ce6.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8803472212&itemId=25636725400&vendorItemId=92626790654&traceid=V0-113-4e0e1cdf04169745&pt=0&slot=11",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 9,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 11,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2602,17 +2602,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image2.coupangcdn.com/image/retail/images/1739905866850695-52c0e620-29f6-47c8-9f08-66f8f62b67e7.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6784715012&itemId=15967393537&vendorItemId=5493101444&traceid=V0-113-70e181a43b411328&pt=0&slot=7",
+      "image": "https://image13.coupangcdn.com/image/retail/images/1739905866850695-52c0e620-29f6-47c8-9f08-66f8f62b67e7.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6784715012&itemId=15967393537&vendorItemId=5493101444&traceid=V0-113-70e181a43b411328&pt=0&slot=8",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 7,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 8,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2626,17 +2626,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img4a.coupangcdn.com/image/retail/images/879141756526888-61bbb606-8352-4a23-b2b0-2e4980984f62.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=54610901&itemId=190569020&vendorItemId=3452026171&traceid=V0-113-dde80951f4b65c5c&pt=0&slot=11",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/879141756526888-61bbb606-8352-4a23-b2b0-2e4980984f62.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=54610901&itemId=190569020&vendorItemId=3452026171&traceid=V0-113-dde80951f4b65c5c&pt=0&slot=12",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 11,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 12,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2650,17 +2650,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img2c.coupangcdn.com/image/vendor_inventory/286d/effe8d1d558ac7664628020329c5a1dc352cae47c5cc4414c212d2c978ad.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=19136228&itemId=15675464183&vendorItemId=82890936808&traceid=V0-113-de69184e02f550ba&pt=0&slot=8",
+      "image": "https://image15.coupangcdn.com/image/vendor_inventory/286d/effe8d1d558ac7664628020329c5a1dc352cae47c5cc4414c212d2c978ad.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=19136228&itemId=15675464183&vendorItemId=82890936808&traceid=V0-113-de69184e02f550ba&pt=0&slot=10",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "생활용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 8,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 10,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2674,17 +2674,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image9.coupangcdn.com/image/retail/images/11932041733418-2d422f73-d65a-4fd6-9346-67f88b350a6b.jpg",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/11932041733418-2d422f73-d65a-4fd6-9346-67f88b350a6b.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7415163807&itemId=19222022188&vendorItemId=86338760049&traceid=V0-113-693c11efc2bbce39&pt=0&slot=16",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
       "apiRank": 16,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2746,17 +2746,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image7.coupangcdn.com/image/retail/images/47737524173820-f9d32e92-15cb-4def-9df2-ab51c85ccd88.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=5732864713&itemId=23626836611&vendorItemId=90652355481&traceid=V0-113-47c37fb8f7ceb8af&pt=0&slot=17",
+      "image": "https://img4c.coupangcdn.com/image/retail/images/47737524173820-f9d32e92-15cb-4def-9df2-ab51c85ccd88.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=5732864713&itemId=23626836611&vendorItemId=90652355481&traceid=V0-113-47c37fb8f7ceb8af&pt=0&slot=18",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "생활용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 17,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 18,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2842,17 +2842,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img3a.coupangcdn.com/image/retail/images/106545446780646-e6e0211c-4dd6-4fae-9f44-db0044ed1275.png",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/106545446780646-e6e0211c-4dd6-4fae-9f44-db0044ed1275.png",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8194763460&itemId=29043163797&vendorItemId=95970214257&traceid=V0-113-850ad507c68daf96&pt=0&slot=2",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
       "apiRank": 2,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2862,21 +2862,21 @@
       "item_id": "484461411",
       "vendor_item_id": "4220116848",
       "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
-      "price": 6870,
+      "price": 6990,
       "badges": [
         "베스트"
       ],
-      "image": "https://img1c.coupangcdn.com/image/retail/images/77501536142093-e3d45edd-9f61-4817-9073-b527fca4280f.png",
+      "image": "https://image15.coupangcdn.com/image/retail/images/77501536142093-e3d45edd-9f61-4817-9073-b527fca4280f.png",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=169280610&itemId=484461411&vendorItemId=4220116848&traceid=V0-113-4ae8b097aa58b84c&pt=0&slot=1",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "생활용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
       "apiRank": 1,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -2890,17 +2890,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image10.coupangcdn.com/image/retail/images/526942403074766-9f48cebd-764c-49c0-b77a-76a38de541f2.jpg",
+      "image": "https://image3.coupangcdn.com/image/retail/images/526942403074766-9f48cebd-764c-49c0-b77a-76a38de541f2.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8255612928&itemId=23774321269&vendorItemId=90798555812&traceid=V0-113-eedf29f11fed63c4&pt=0&slot=3",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
       "apiRank": 3,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -2938,17 +2938,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image10.coupangcdn.com/image/retail/images/138979856869008-d5bd6d9a-3cb9-45f7-b841-36b5ff9e4d6e.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8582731394&itemId=21364590529&vendorItemId=86459876188&traceid=V0-113-0ba993dea96e3414&pt=0&slot=6",
+      "image": "https://image13.coupangcdn.com/image/retail/images/138979856869008-d5bd6d9a-3cb9-45f7-b841-36b5ff9e4d6e.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8582731394&itemId=21364590529&vendorItemId=86459876188&traceid=V0-113-0ba993dea96e3414&pt=0&slot=5",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 6,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 5,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -3010,17 +3010,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image5.coupangcdn.com/image/retail/images/18729388757488-1b49d1fe-0678-4996-83e9-e9724f137255.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1541104559&itemId=2249520008&vendorItemId=70246910450&traceid=V0-113-b1d4661f7e1becc5&pt=0&slot=10",
+      "image": "https://image13.coupangcdn.com/image/retail/images/18729388757488-1b49d1fe-0678-4996-83e9-e9724f137255.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1541104559&itemId=2249520008&vendorItemId=70246910450&traceid=V0-113-b1d4661f7e1becc5&pt=0&slot=9",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 10,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 9,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -3034,17 +3034,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image4.coupangcdn.com/image/retail/images/1346809547486-d04d6dbe-92ce-4539-9857-a16e1756b25c.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=5471859034&itemId=8410641923&vendorItemId=75698278665&traceid=V0-113-1921e79483ddc1ad&pt=0&slot=17",
+      "image": "https://image15.coupangcdn.com/image/retail/images/1346809547486-d04d6dbe-92ce-4539-9857-a16e1756b25c.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=5471859034&itemId=8410641923&vendorItemId=75698278665&traceid=V0-113-1921e79483ddc1ad&pt=0&slot=16",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 17,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 16,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -3106,17 +3106,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img1c.coupangcdn.com/image/retail/images/438316379637475-73869760-a8ad-4573-b56a-6f35fd6e2445.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8355778781&itemId=24143556509&vendorItemId=91162419771&traceid=V0-113-f6593ad8dc593f43&pt=0&slot=14",
+      "image": "https://image10.coupangcdn.com/image/retail/images/438316379637475-73869760-a8ad-4573-b56a-6f35fd6e2445.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8355778781&itemId=24143556509&vendorItemId=91162419771&traceid=V0-113-f6593ad8dc593f43&pt=0&slot=12",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 14,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 12,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -3154,17 +3154,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image11.coupangcdn.com/image/retail/images/c704c378-2c68-439e-ba98-ecd09526543110742662402505988390.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6771558626&itemId=28281604517&vendorItemId=95234599034&traceid=V0-113-cc54316b51b84b44&pt=0&slot=16",
+      "image": "https://img5c.coupangcdn.com/image/retail/images/c704c378-2c68-439e-ba98-ecd09526543110742662402505988390.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6771558626&itemId=28281604517&vendorItemId=95234599034&traceid=V0-113-cc54316b51b84b44&pt=0&slot=15",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 16,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 15,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -3178,17 +3178,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img3c.coupangcdn.com/image/retail/images/1409102308747777-9fd7bb52-7a7b-4ed6-beed-a4a3efb39e86.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8291072955&itemId=20249868293&vendorItemId=3000018202&traceid=V0-113-9ec2df7cf2ed3451&pt=0&slot=8",
+      "image": "https://image8.coupangcdn.com/image/retail/images/1409102308747777-9fd7bb52-7a7b-4ed6-beed-a4a3efb39e86.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8291072955&itemId=20249868293&vendorItemId=3000018202&traceid=V0-113-9ec2df7cf2ed3451&pt=0&slot=6",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "생활용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 8,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 6,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -3250,17 +3250,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img2a.coupangcdn.com/image/retail/images/238446864521076-cfff6bc5-8d70-4fd3-86b0-6c1dcf0e3e68.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=20",
+      "image": "https://img5a.coupangcdn.com/image/retail/images/238446864521076-cfff6bc5-8d70-4fd3-86b0-6c1dcf0e3e68.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=19",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "생활용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-29",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-29 07:22 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 20,
-      "apiFetchedAt": "2026-12-29T07:22:07+09:00",
+      "apiRank": 19,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -3874,17 +3874,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img2c.coupangcdn.com/image/retail/images/1757031053617334-8b8ddf5b-131c-4109-a471-2fcc92eb4ca3.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6357346236&itemId=13404238888&vendorItemId=80658954948&traceid=V0-113-d593d11826e5f27f&pt=0&slot=17",
+      "image": "https://img4c.coupangcdn.com/image/retail/images/1757031053617334-8b8ddf5b-131c-4109-a471-2fcc92eb4ca3.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6357346236&itemId=13404238888&vendorItemId=80658954948&traceid=V0-113-d593d11826e5f27f&pt=0&slot=16",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 17,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 16,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -3966,21 +3966,21 @@
       "item_id": "3057049578",
       "vendor_item_id": "3466219990",
       "name": "로지텍 무선마우스",
-      "price": 10750,
+      "price": 10770,
       "badges": [
         "베스트"
       ],
-      "image": "https://image7.coupangcdn.com/image/retail/images/492991105074972-4a1d435b-b30b-4282-9d76-aaf033d90cb6.jpg",
+      "image": "https://image1.coupangcdn.com/image/retail/images/492991105074972-4a1d435b-b30b-4282-9d76-aaf033d90cb6.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1796918840&itemId=3057049578&vendorItemId=3466219990&traceid=V0-113-dbeb72b25164ca2a&pt=0&slot=15",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-29",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-29 07:22 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
       "apiRank": 15,
-      "apiFetchedAt": "2026-12-29T07:22:07+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -4018,17 +4018,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image12.coupangcdn.com/image/retail/images/64790272276216-efc75e54-5b82-443e-a7c2-8176e9329575.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8412528497&itemId=27585914597&vendorItemId=91340765364&traceid=V0-113-ed33d597ead95ac8&pt=0&slot=12",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/64790272276216-efc75e54-5b82-443e-a7c2-8176e9329575.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8412528497&itemId=27585914597&vendorItemId=91340765364&traceid=V0-113-ed33d597ead95ac8&pt=0&slot=13",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 12,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 13,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -4114,17 +4114,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image13.coupangcdn.com/image/1025_amir_coupang_oct_80k/2671/5a372705a64e09b63f9811e855d442f3d3558a668e7d49129ec7eda472d5.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7852115435&itemId=21404472211&vendorItemId=4226718248&traceid=V0-113-ea0be9df20a6cca5&pt=0&slot=6",
+      "image": "https://img2a.coupangcdn.com/image/1025_amir_coupang_oct_80k/2671/5a372705a64e09b63f9811e855d442f3d3558a668e7d49129ec7eda472d5.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7852115435&itemId=21404472211&vendorItemId=4226718248&traceid=V0-113-ea0be9df20a6cca5&pt=0&slot=8",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-28",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-28 07:26 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 6,
-      "apiFetchedAt": "2026-12-28T07:26:09+09:00",
+      "apiRank": 8,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -4785,17 +4785,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image8.coupangcdn.com/image/retail/images/25774596768350-7fa2a8ab-1756-444f-9dea-b18f8ebdd167.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8312748844&itemId=23987770488&vendorItemId=91008804768&traceid=V0-113-38e43d9e81550ce6&pt=0&slot=17",
+      "image": "https://image9.coupangcdn.com/image/retail/images/25774596768350-7fa2a8ab-1756-444f-9dea-b18f8ebdd167.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8312748844&itemId=23987770488&vendorItemId=91008804768&traceid=V0-113-38e43d9e81550ce6&pt=0&slot=19",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-29",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-29 07:22 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 17,
-      "apiFetchedAt": "2026-12-29T07:22:07+09:00",
+      "apiRank": 19,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -4905,17 +4905,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image7.coupangcdn.com/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9024163013&itemId=26462308675&vendorItemId=93437588392&traceid=V0-113-848acafd9e852dbc&pt=0&slot=2",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9024163013&itemId=26462308675&vendorItemId=93437588392&traceid=V0-113-848acafd9e852dbc&pt=0&slot=1",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 2,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 1,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -4929,17 +4929,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img4a.coupangcdn.com/image/retail/images/125088100331489-9c389a4c-9d3a-47ea-b93c-b71fd55253a5.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9344838202&itemId=13761827932&vendorItemId=81012487257&traceid=V0-113-0a9564caf484529f&pt=0&slot=3",
+      "image": "https://image3.coupangcdn.com/image/retail/images/125088100331489-9c389a4c-9d3a-47ea-b93c-b71fd55253a5.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9344838202&itemId=13761827932&vendorItemId=81012487257&traceid=V0-113-0a9564caf484529f&pt=0&slot=2",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-29",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-29 07:22 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 3,
-      "apiFetchedAt": "2026-12-29T07:22:07+09:00",
+      "apiRank": 2,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -5001,17 +5001,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image1.coupangcdn.com/image/retail/images/392545394552626-29401e94-bf64-47f1-b757-343fa07496fe.jpg",
+      "image": "https://img4a.coupangcdn.com/image/retail/images/392545394552626-29401e94-bf64-47f1-b757-343fa07496fe.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7825654282&itemId=22919691638&vendorItemId=86693839978&traceid=V0-113-504c52a37707b820&pt=0&slot=7",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
       "apiRank": 7,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -5649,17 +5649,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image15.coupangcdn.com/image/retail/images/4215368233178-d1de6af8-4daf-49ae-a225-d7061754098e.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4778232644&itemId=6106533893&vendorItemId=73402884198&traceid=V0-113-883e43a5368142dd&pt=0&slot=19",
+      "image": "https://image7.coupangcdn.com/image/retail/images/4215368233178-d1de6af8-4daf-49ae-a225-d7061754098e.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4778232644&itemId=6106533893&vendorItemId=73402884198&traceid=V0-113-883e43a5368142dd&pt=0&slot=18",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 19,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 18,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -5817,17 +5817,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img5c.coupangcdn.com/image/retail/images/478766476271349-a6f21d68-c273-4fcf-a196-d14b1ea1f9bf.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7871935346&itemId=26240251921&vendorItemId=88560434953&traceid=V0-113-9dae8819c3f44207&pt=0&slot=20",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/478766476271349-a6f21d68-c273-4fcf-a196-d14b1ea1f9bf.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7871935346&itemId=26240251921&vendorItemId=88560434953&traceid=V0-113-9dae8819c3f44207&pt=0&slot=18",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 20,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 18,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -6465,17 +6465,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image12.coupangcdn.com/image/retail/images/1053590534676745-37ef4d09-b0ed-490c-a9f7-47031b6159a5.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4665612599&itemId=19852973940&vendorItemId=86954124423&traceid=V0-113-55fbad7e6c60f813&pt=0&slot=2",
+      "image": "https://img4a.coupangcdn.com/image/retail/images/1053590534676745-37ef4d09-b0ed-490c-a9f7-47031b6159a5.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4665612599&itemId=19852973940&vendorItemId=86954124423&traceid=V0-113-55fbad7e6c60f813&pt=0&slot=3",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 2,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 3,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -6513,17 +6513,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img2c.coupangcdn.com/image/retail/images/83881685317969-f3aa9953-00e9-4ab7-a67b-b82235373412.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6773488903&itemId=15910179776&vendorItemId=83117757463&traceid=V0-113-109745b5a22c3085&pt=0&slot=10",
+      "image": "https://static.coupangcdn.com/image/retail/images/83881685317969-f3aa9953-00e9-4ab7-a67b-b82235373412.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6773488903&itemId=15910179776&vendorItemId=83117757463&traceid=V0-113-109745b5a22c3085&pt=0&slot=9",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 10,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 9,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -6538,16 +6538,16 @@
         "베스트"
       ],
       "image": "https://img3c.coupangcdn.com/image/retail/images/476890482348998-eb869b70-bee4-4db7-9f0c-4b3ebf6bca2a.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7600179424&itemId=24450268669&vendorItemId=91464121037&traceid=V0-113-a8f45c09fc4dfd16&pt=0&slot=15",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7600179424&itemId=24450268669&vendorItemId=91464121037&traceid=V0-113-a8f45c09fc4dfd16&pt=0&slot=13",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "주방용품 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1013",
-      "apiRank": 15,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 13,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -6849,17 +6849,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image2.coupangcdn.com/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-113-3edcd694e7edecd4&pt=0&slot=13",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-113-3edcd694e7edecd4&pt=0&slot=14",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
-      "apiRank": 13,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 14,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
@@ -7113,17 +7113,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image8.coupangcdn.com/image/retail/images/1482132093671966-acb44d46-3b28-4e28-925c-292da96e7ce1.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4618503633&itemId=5720086446&vendorItemId=73018834165&traceid=V0-113-af0f9a73d6065309&pt=0&slot=6",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/1482132093671966-acb44d46-3b28-4e28-925c-292da96e7ce1.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=4618503633&itemId=5720086446&vendorItemId=73018834165&traceid=V0-113-af0f9a73d6065309&pt=0&slot=7",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 6,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 7,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -7905,17 +7905,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image6.coupangcdn.com/image/retail/images/29400661142120-ead107fa-4ecf-49de-8351-dce264a21edb.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6525861606&itemId=13505288432&vendorItemId=80759387680&traceid=V0-113-e38070a413d77177&pt=0&slot=18",
+      "image": "https://image13.coupangcdn.com/image/retail/images/29400661142120-ead107fa-4ecf-49de-8351-dce264a21edb.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6525861606&itemId=13505288432&vendorItemId=80759387680&traceid=V0-113-e38070a413d77177&pt=0&slot=17",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 18,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiRank": 17,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -8577,17 +8577,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img1c.coupangcdn.com/image/retail/images/671552929137457-2b8c0d22-203e-46e2-a754-8b0f80f16415.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=2234215098&itemId=9055518660&vendorItemId=76341857433&traceid=V0-113-479ed98e4c45c5e9&pt=0&slot=13",
+      "image": "https://img4c.coupangcdn.com/image/retail/images/671552929137457-2b8c0d22-203e-46e2-a754-8b0f80f16415.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=2234215098&itemId=9055518660&vendorItemId=76341857433&traceid=V0-113-479ed98e4c45c5e9&pt=0&slot=14",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-27",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-27 07:25 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
-      "apiRank": 13,
-      "apiFetchedAt": "2026-12-27T07:25:46+09:00",
+      "apiRank": 14,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -8625,17 +8625,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image14.coupangcdn.com/image/retail/images/117ca3c9-0ae6-4363-9823-20451675022b155050709081134146.png",
+      "image": "https://img5a.coupangcdn.com/image/retail/images/117ca3c9-0ae6-4363-9823-20451675022b155050709081134146.png",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8847719903&itemId=28281401998&vendorItemId=95234398902&traceid=V0-113-cf1010a240d197bb&pt=0&slot=20",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "출산/유아 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-29",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-29 07:22 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1014",
       "apiRank": 20,
-      "apiFetchedAt": "2026-12-29T07:22:07+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "living"
     },
     {
@@ -9296,17 +9296,17 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://image4.coupangcdn.com/image/retail/images/63269731477129-2102c7f3-df7d-4026-a5d1-59bbdfc6bd78.jpg",
+      "image": "https://img4a.coupangcdn.com/image/retail/images/63269731477129-2102c7f3-df7d-4026-a5d1-59bbdfc6bd78.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7708594893&itemId=20657657272&vendorItemId=79445011579&traceid=V0-113-84dc2a4dbabb1dc9&pt=0&slot=5",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "로켓프레시 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1012",
       "apiRank": 5,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "food"
     },
     {
@@ -10400,17 +10400,520 @@
       "badges": [
         "베스트"
       ],
-      "image": "https://img5c.coupangcdn.com/image/retail/images/1245089662499397-0596a34e-4427-4481-82d7-770d90b16801.jpg",
+      "image": "https://image12.coupangcdn.com/image/retail/images/1245089662499397-0596a34e-4427-4481-82d7-770d90b16801.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8166693868&itemId=23305465171&vendorItemId=90543283230&traceid=V0-113-2cc8249f8c72fe70&pt=0&slot=20",
       "affiliate": true,
       "custom": false,
       "pick": false,
       "note": "가전디지털 베스트 · 로켓배송",
-      "priceCheckedAt": "2026-12-30",
-      "priceSource": "쿠팡파트너스 Open API 2026-12-30 07:27 KST",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
       "apiSource": "bestcategories:1016",
       "apiRank": 20,
-      "apiFetchedAt": "2026-12-30T07:27:31+09:00",
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "kitchen"
+    },
+    {
+      "id": "coupang-8261290138",
+      "shop": "coupang",
+      "product_id": "8261290138",
+      "item_id": "23799287068",
+      "vendor_item_id": "3008436205",
+      "name": "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지",
+      "price": 21500,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img1c.coupangcdn.com/image/retail/images/156598096570083-90d30e76-0aed-43fc-b63a-dabc28cba1f7.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8261290138&itemId=23799287068&vendorItemId=3008436205&traceid=V0-143-52a81dcb33d04497&pt=0&slot=1",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 1,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "living"
+    },
+    {
+      "id": "coupang-188227098",
+      "shop": "coupang",
+      "product_id": "188227098",
+      "item_id": "537550763",
+      "vendor_item_id": "4403776090",
+      "name": "코멧 오리지널 유아용 아기물티슈 캡형",
+      "price": 10890,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image13.coupangcdn.com/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=188227098&itemId=537550763&vendorItemId=4403776090&traceid=V0-143-91fd29a018dd6edb&pt=0&slot=2",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 2,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "living"
+    },
+    {
+      "id": "coupang-8999956513",
+      "shop": "coupang",
+      "product_id": "8999956513",
+      "item_id": "26384970933",
+      "vendor_item_id": "95916510732",
+      "name": "하루온 포켓 대용량 핫팩 160g",
+      "price": 9900,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img1c.coupangcdn.com/image/retail/images/141396855852389-bff4d6aa-9b57-4336-98bd-b489a1c23e8f.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8999956513&itemId=26384970933&vendorItemId=95916510732&traceid=V0-143-140b82dd2bf8c561&pt=0&slot=3",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 3,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "living"
+    },
+    {
+      "id": "coupang-8544711287",
+      "shop": "coupang",
+      "product_id": "8544711287",
+      "item_id": "26288206323",
+      "vendor_item_id": "3004389595",
+      "name": "펑크린 배수구세정제",
+      "price": 8660,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img1a.coupangcdn.com/image/retail/images/4899781956948-eb1904e3-2513-433e-a8e5-4450d866c453.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8544711287&itemId=26288206323&vendorItemId=3004389595&traceid=V0-143-ded827f95b33909a&pt=0&slot=4",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 4,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "living"
+    },
+    {
+      "id": "coupang-7928220906",
+      "shop": "coupang",
+      "product_id": "7928220906",
+      "item_id": "21800619707",
+      "vendor_item_id": "88849200055",
+      "name": "[로켓프레시] 차돌양지 샤브샤브 (냉동)",
+      "price": 14900,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image6.coupangcdn.com/image/retail/images/253059159295663-92ab1bcf-3ef1-4f2c-87e3-c2abb6cdf514.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7928220906&itemId=21800619707&vendorItemId=88849200055&traceid=V0-143-8920565014d141af&pt=0&slot=5",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 5,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-6131560742",
+      "shop": "coupang",
+      "product_id": "6131560742",
+      "item_id": "19908948306",
+      "vendor_item_id": "87097760248",
+      "name": "신지모루 풀커버 하이브리드 강화유리 액정보호필름 2매입",
+      "price": 8930,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image4.coupangcdn.com/image/vendor_inventory/9520/4dcc37cf5ab334d6245b84c2ef5492a0c7bed277fc8fc12b610b29491568.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6131560742&itemId=19908948306&vendorItemId=87097760248&traceid=V0-143-14f6d5ff563c987b&pt=0&slot=6",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 6,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "kitchen"
+    },
+    {
+      "id": "coupang-8940083030",
+      "shop": "coupang",
+      "product_id": "8940083030",
+      "item_id": "26142754880",
+      "vendor_item_id": "93136832312",
+      "name": "깔창 남자 여성 족저근 푹신한 신발깔창",
+      "price": 9500,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image11.coupangcdn.com/image/vendor_inventory/1682/9d3e699aacb4ebd0335d2f42828d439bb3e1bb3905120ee1c12c6ba39365.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8940083030&itemId=26142754880&vendorItemId=93136832312&traceid=V0-143-85e175c292a610de&pt=0&slot=7",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 7,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "living"
+    },
+    {
+      "id": "coupang-280608869",
+      "shop": "coupang",
+      "product_id": "280608869",
+      "item_id": "890782153",
+      "vendor_item_id": "5241766159",
+      "name": "풀무원 한끼 연두부 + 오리엔탈 유자 소스 6개입",
+      "price": 7900,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image7.coupangcdn.com/image/retail/images/104422158936946-da1fd75b-609a-49fe-b038-ad99ea2d919c.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=280608869&itemId=890782153&vendorItemId=5241766159&traceid=V0-143-db94cfea3dea59f1&pt=0&slot=8",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 8,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-9091557836",
+      "shop": "coupang",
+      "product_id": "9091557836",
+      "item_id": "26718571853",
+      "vendor_item_id": "93690151390",
+      "name": "[로켓프레시] 만능 큐브 삼겹살 (냉동)",
+      "price": 11190,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img1c.coupangcdn.com/image/rs_quotation_api/36lmymoq/161a82cb3cbf43b9803141b634ca7327.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9091557836&itemId=26718571853&vendorItemId=93690151390&traceid=V0-143-d3e35dd05d3f90a6&pt=0&slot=9",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 9,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-7140861339",
+      "shop": "coupang",
+      "product_id": "7140861339",
+      "item_id": "23759904547",
+      "vendor_item_id": "3028839698",
+      "name": "허이펑 스리라차 핫 칠리 시즈닝",
+      "price": 9220,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img4a.coupangcdn.com/image/retail/images/406134798422769-71895e31-3a41-4339-a5fd-74390c626d49.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7140861339&itemId=23759904547&vendorItemId=3028839698&traceid=V0-143-73a5cdff3a535689&pt=0&slot=11",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 11,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-6470133507",
+      "shop": "coupang",
+      "product_id": "6470133507",
+      "item_id": "17552137297",
+      "vendor_item_id": "78412338662",
+      "name": "셀리맥스 어성초 BHA 지우개 필링 패드 125ml",
+      "price": 9000,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image7.coupangcdn.com/image/retail/images/750855380731887-7cfd17c7-4cc2-4859-977c-7ad641e96840.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6470133507&itemId=17552137297&vendorItemId=78412338662&traceid=V0-143-696fa550915dec44&pt=0&slot=12",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 12,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "beauty"
+    },
+    {
+      "id": "coupang-9344126652",
+      "shop": "coupang",
+      "product_id": "9344126652",
+      "item_id": "27714190366",
+      "vendor_item_id": "94675690420",
+      "name": "블루나 본 오리지널 유아물티슈 캡형",
+      "price": 10960,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image13.coupangcdn.com/image/retail/images/2026/01/30/10/9/47fc4de1-fdf1-46be-add8-b83809eabe91.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9344126652&itemId=27714190366&vendorItemId=94675690420&traceid=V0-143-7df0fc9409ddf703&pt=0&slot=13",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 13,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "living"
+    },
+    {
+      "id": "coupang-7679943903",
+      "shop": "coupang",
+      "product_id": "7679943903",
+      "item_id": "24752724094",
+      "vendor_item_id": "91761207113",
+      "name": "델포유 오븐에 구운 십센치 파운드 케이크 50g",
+      "price": 16900,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img1c.coupangcdn.com/image/vendor_inventory/image_audit/prod/ac1af665-5a26-4d16-9162-87e21ecef72c_fixing_v2.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=7679943903&itemId=24752724094&vendorItemId=91761207113&traceid=V0-143-aaf8e38a11c1aab1&pt=0&slot=16",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 16,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-8133102277",
+      "shop": "coupang",
+      "product_id": "8133102277",
+      "item_id": "19073430021",
+      "vendor_item_id": "76144598855",
+      "name": "닥터지 레드 블레미쉬 시카 수딩 크림",
+      "price": 27600,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image9.coupangcdn.com/image/retail/images/180212533531040-8b5701bc-2476-4197-b3e5-9b861f33e425.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8133102277&itemId=19073430021&vendorItemId=76144598855&traceid=V0-143-fbd2cc67981dcdf5&pt=0&slot=17",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 17,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "beauty"
+    },
+    {
+      "id": "coupang-6101789633",
+      "shop": "coupang",
+      "product_id": "6101789633",
+      "item_id": "14276633023",
+      "vendor_item_id": "81521651956",
+      "name": "[로켓프레시] 새벽경매 봉지 단감",
+      "price": 8990,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img1a.coupangcdn.com/image/retail/images/69493988362714-b98dfa8a-e67e-4556-9071-aac6ba108cfd.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6101789633&itemId=14276633023&vendorItemId=81521651956&traceid=V0-143-44ce272de2eaadf4&pt=0&slot=18",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 18,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-1650096839",
+      "shop": "coupang",
+      "product_id": "1650096839",
+      "item_id": "2811353492",
+      "vendor_item_id": "70800900272",
+      "name": "올품 무항생제 인증 자연이키운닭 다리살 (냉장)",
+      "price": 11910,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image11.coupangcdn.com/image/retail/images/86176885498525-ec07e7be-2752-4b51-8612-d559d2bf4268.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=1650096839&itemId=2811353492&vendorItemId=70800900272&traceid=V0-143-6042ce8aae71b17e&pt=0&slot=21",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 21,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-8729022543",
+      "shop": "coupang",
+      "product_id": "8729022543",
+      "item_id": "29007353104",
+      "vendor_item_id": "93630330158",
+      "name": "모던프로 겨울 스포츠 스키장갑 쓰리엠 터치 방한용",
+      "price": 12800,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img1a.coupangcdn.com/image/vendor_inventory/2c63/7126b3be3ce51abbc76a5231b966208d6351d6714ff14dadba47e78a7826.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8729022543&itemId=29007353104&vendorItemId=93630330158&traceid=V0-143-0fbbb6b78258e787&pt=0&slot=22",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 22,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00"
+    },
+    {
+      "id": "coupang-6326733230",
+      "shop": "coupang",
+      "product_id": "6326733230",
+      "item_id": "25566661475",
+      "vendor_item_id": "92557853175",
+      "name": "홈플래닛 HDMI v2.1 UHD 8K 케이블",
+      "price": 11490,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img3c.coupangcdn.com/image/retail/images/292739404160677-036b5c59-3306-4496-bc53-d44e45bae1b2.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6326733230&itemId=25566661475&vendorItemId=92557853175&traceid=V0-143-dd3d4ad38c495fe7&pt=0&slot=23",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 23,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "kitchen"
+    },
+    {
+      "id": "coupang-8466762910",
+      "shop": "coupang",
+      "product_id": "8466762910",
+      "item_id": "24497637174",
+      "vendor_item_id": "91510767618",
+      "name": "엘블로썸 여성 겨울 융기모 히든밴드 스판좋은 와이드 청바지",
+      "price": 23800,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://img3c.coupangcdn.com/image/vendor_inventory/06b4/89e0d9da109a346708465a9cefa04b2d6d8c49a8c7e3ddcd2cbb36d6df35.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=8466762910&itemId=24497637174&vendorItemId=91510767618&traceid=V0-143-524ad0859afa5f70&pt=0&slot=25",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 25,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "fashion"
+    },
+    {
+      "id": "coupang-6497434597",
+      "shop": "coupang",
+      "product_id": "6497434597",
+      "item_id": "14289924180",
+      "vendor_item_id": "81534852735",
+      "name": "[로켓프레시] 한끼통살 그릴드 닭가슴살 5종 x 2p 세트 (냉동)",
+      "price": 25300,
+      "badges": [
+        "골드박스"
+      ],
+      "image": "https://image12.coupangcdn.com/image/retail/images/62503406477557-fd4c0b54-2093-48fe-88f1-8e9561c54e9c.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=6497434597&itemId=14289924180&vendorItemId=81534852735&traceid=V0-143-eaa78a8e934bd29b&pt=0&slot=26",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "쿠팡 골드박스 · 로켓배송",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "goldbox",
+      "apiRank": 26,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
+      "category": "food"
+    },
+    {
+      "id": "coupang-9033913144",
+      "shop": "coupang",
+      "product_id": "9033913144",
+      "item_id": "26500374624",
+      "vendor_item_id": "92121316645",
+      "name": "이지드로잉 어린이 저온 무선 3D펜 쓰리디펜 필라멘트",
+      "price": 66800,
+      "badges": [
+        "베스트"
+      ],
+      "image": "https://image7.coupangcdn.com/image/vendor_inventory/3b6e/e6269021c30d97a35144f202ba17d1edb6182f486e65982e41ab23f907ad.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF2687507&pageKey=9033913144&itemId=26500374624&vendorItemId=92121316645&traceid=V0-113-b9782d13a2c4ea26&pt=0&slot=19",
+      "affiliate": true,
+      "custom": false,
+      "pick": false,
+      "note": "가전디지털 베스트",
+      "priceCheckedAt": "2026-12-31",
+      "priceSource": "쿠팡파트너스 Open API 2026-12-31 07:25 KST",
+      "apiSource": "bestcategories:1016",
+      "apiRank": 19,
+      "apiFetchedAt": "2026-12-31T07:25:38+09:00",
       "category": "kitchen"
     },
     {
